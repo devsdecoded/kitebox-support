@@ -1,0 +1,327 @@
+Absence checks over 322 files (data/help_center, data/products, data/catalog/products.json)
+
+sit-x057  Lives in Denver and would like to walk into a shop to hold the Kite Book laptop before paying for it. Asks whe
+    /physical store/ -> 0 file(s)
+    /retail store/ -> 0 file(s)
+    /showroom/ -> 0 file(s)
+    /storefront/ -> 0 file(s)
+    /brick.and.mortar/ -> 0 file(s)
+    /visit (us|a store)/ -> 0 file(s)
+    /store locat/ -> 0 file(s)
+    /flagship/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x058  Is writing a report for school about online electronics shops and wants to know who runs Kitebox and who the b
+    /chief executive/ -> 0 file(s)
+    /\bCEO\b/ -> 0 file(s)
+    /\bfounder/ -> 0 file(s)
+    /kitebox is owned/ -> 0 file(s)
+    /owner of kitebox/ -> 0 file(s)
+    /parent company/ -> 0 file(s)
+    /leadership team/ -> 0 file(s)
+    /management team/ -> 0 file(s)
+    /board of directors/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x059  Edits video on a laptop and needs to plug in a very fast external drive. Is looking at the Kite Book 14 Pro an
+    /thunderbolt/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x060  Owns a high-end music phone and wants to know which high-quality Bluetooth audio formats the Kite Over-Ear 700
+    /aptx/ -> 0 file(s)
+    /\bldac\b/ -> 0 file(s)
+    /\bAAC\b/ -> 0 file(s)
+    /codec/ -> 0 file(s)
+    /lossless/ -> 0 file(s)
+    /hi-?res/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x061  Her son wants to wear the Kite Over-Ear 700 headphones while playing on his PlayStation 5. Asks if they connec
+    /playstation/ -> 0 file(s)
+    /\bPS[45]\b/ -> 0 file(s)
+    /xbox/ -> 0 file(s)
+    /nintendo/ -> 0 file(s)
+    /game console/ -> 0 file(s)
+    /gaming console/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x062  Wants to buy the big Kite Speaker Max for the kitchen and talk to it to ask Alexa for the weather. Asks if it 
+    /\balexa\b/ -> 0 file(s)
+    /google assistant/ -> 0 file(s)
+    /google home/ -> 0 file(s)
+    /\bsiri\b/ -> 0 file(s)
+    /homekit/ -> 0 file(s)
+    /smartthings/ -> 0 file(s)
+    /voice assistant/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x063  Uses an iPhone and is thinking of Kite Buds 2 Pro. Wants to know if saying hey Siri through the earbuds works,
+    /\bsiri\b/ -> 0 file(s)
+    /voice assistant/ -> 0 file(s)
+    /google assistant/ -> 0 file(s)
+    /\balexa\b/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x064  Compares portable speakers and has everyone's battery size in mAh except the Kite Speaker Max. Asks how many m
+    /speaker[^\n]{0,80}\d[\d,]* ?mAh/ -> 0 file(s)
+    /\d[\d,]* ?mAh[^\n]{0,80}speaker/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x065  Is buying a pair of earbuds as a birthday present and wants the box to arrive already wrapped with a card. Ask
+    /gift.?wrap/ -> 0 file(s)
+    /gift box/ -> 0 file(s)
+    /wrapping/ -> 0 file(s)
+    /gift message/ -> 0 file(s)
+    /gift note/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x066  Works as a high school teacher and wants a cheaper price on a tablet for the classroom. Asks if there is a dis
+    /teacher/ -> 0 file(s)
+    /educator/ -> 0 file(s)
+    /military/ -> 0 file(s)
+    /veteran/ -> 0 file(s)
+    /\bsenior\b/ -> 0 file(s)
+    /first responder/ -> 0 file(s)
+    /nurse/ -> 0 file(s)
+    /healthcare/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x067  Is currently serving in the army and wants to know if there is a special price for soldiers on a Kite Book lap
+    /teacher/ -> 0 file(s)
+    /educator/ -> 0 file(s)
+    /military/ -> 0 file(s)
+    /veteran/ -> 0 file(s)
+    /\bsenior\b/ -> 0 file(s)
+    /first responder/ -> 0 file(s)
+    /nurse/ -> 0 file(s)
+    /healthcare/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x068  Buying a simple tablet for a 72-year-old grandmother and asks whether older people get a cheaper price.
+    /teacher/ -> 0 file(s)
+    /educator/ -> 0 file(s)
+    /military/ -> 0 file(s)
+    /veteran/ -> 0 file(s)
+    /\bsenior\b/ -> 0 file(s)
+    /first responder/ -> 0 file(s)
+    /nurse/ -> 0 file(s)
+    /healthcare/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x069  Wants a Kite Book laptop but the budget is tight now. Will wait for the next big sale after the holidays and a
+    /sale (starts|begins)/ -> 0 file(s)
+    /january sale/ -> 0 file(s)
+    /new year/ -> 0 file(s)
+    /next sale/ -> 0 file(s)
+    /upcoming sale/ -> 0 file(s)
+    /spring sale/ -> 0 file(s)
+    /after the holiday event/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x070  Is deciding between buying now or waiting a year. Asks for the dates of the big end-of-November sale next year
+    /black friday/ -> 0 file(s)
+    /cyber monday/ -> 0 file(s)
+    /2027 holiday event/ -> 0 file(s)
+    /holiday event 2027/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x071  Wants to buy the Kite Watch S and use it to tap and pay at a shop checkout while running. Asks if that is poss
+    /contactless/ -> 0 file(s)
+    /\bNFC\b/ -> 0 file(s)
+    /tap to pay/ -> 0 file(s)
+    /tap-to-pay/ -> 0 file(s)
+    /pay with (the |your )?watch/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x072  Is deciding between the over-ear and the in-ear Kite headphones for the noisy train and wants to know how many
+    /decibel/ -> 0 file(s)
+    /\bdB\b/ -> 0 file(s)
+    /noise.?cancel\w* (strength|level|rating)/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x073  Wants a paper copy of the full terms and conditions in the mail for his records and asks how to order one.
+    /printed cop/ -> 0 file(s)
+    /paper cop/ -> 0 file(s)
+    /hard cop/ -> 0 file(s)
+    /print(ed)? version/ -> 0 file(s)
+    /mail(ed)? (you )?(a )?cop/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x074  About to buy a Kite Book 16 laptop and wants to add the accident protection plan. Asks how many dollars the 2-
+    /care[^\n]{0,80}book 16/ -> 0 file(s)
+    /book 16[^\n]{0,80}care/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x075  Needs 30 Kite Book laptops for new employees and wants each one to arrive with the company's own programs alre
+    /pre-?install/ -> 0 file(s)
+    /custom image/ -> 0 file(s)
+    /imaging service/ -> 0 file(s)
+    /bloat/ -> 0 file(s)
+    /company software/ -> 0 file(s)
+    /deploy\w* (our )?software/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x076  Holds a lot of coins and would like to pay for a monitor with bitcoin. Asks if that is accepted at checkout.
+    /bitcoin/ -> 0 file(s)
+    /crypto/ -> 0 file(s)
+    /ethereum/ -> 0 file(s)
+    /stablecoin/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x077  Always uses Klarna in other shops and asks whether Klarna or Afterpay can be chosen to pay for a tablet here.
+    /klarna/ -> 0 file(s)
+    /affirm/ -> 0 file(s)
+    /afterpay/ -> 0 file(s)
+    /sezzle/ -> 0 file(s)
+    /zip pay/ -> 0 file(s)
+    /paypal credit/ -> 0 file(s)
+    /pay later/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x078  Loves the products and wants to work for the company. Asks where to see open jobs in the customer support team
+    /careers?\b/ -> 0 file(s)
+    /job opening/ -> 0 file(s)
+    /we.re hiring/ -> 0 file(s)
+    /vacanc/ -> 0 file(s)
+    /open positions/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x079  Makes tech videos with about 20,000 followers and wants to earn a commission when viewers buy through a link. 
+    /affiliate/ -> 0 file(s)
+    /influencer/ -> 0 file(s)
+    /ambassador/ -> 0 file(s)
+    /referral (program|bonus|code)/ -> 0 file(s)
+    /refer a friend/ -> 0 file(s)
+    /creator program/ -> 0 file(s)
+    /sponsorship/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x080  Wants to leave the phone at home when jogging and still get calls on the Kite Watch S. Asks whether it can tak
+    /esim/ -> 0 file(s)
+    /\blte\b/ -> 0 file(s)
+    /cellular/ -> 0 file(s)
+    /5g (data|plan|network|mobile)/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x081  Wants to use the Kite Tab 11 on long train rides without wifi. Asks whether there is a version with a SIM card
+    /tab[^\n]{0,80}(\bsim\b|esim|cellular|lte|5g)/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x082  Runs a home server and wants to pull the video stream of the Kite Cam Indoor 2K into it with a standard stream
+    /rtsp/ -> 0 file(s)
+    /onvif/ -> 0 file(s)
+    /\bnas\b/ -> 0 file(s)
+    /ftp/ -> 0 file(s)
+    /home assistant/ -> 0 file(s)
+    /ifttt/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x083  The whole family uses iPhones and the Home app. Asks whether the Kite Cam Outdoor 2K can be added there, or on
+    /homekit/ -> 0 file(s)
+    /\bmatter (standard|certified|support|protocol|over)/ -> 0 file(s)
+    /works with matter/ -> 0 file(s)
+    /google home/ -> 0 file(s)
+    /alexa/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x084  Develops software and wants to wipe the Kite Book 14 Pro and install Linux on it. Asks whether the laptop supp
+    /linux/ -> 0 file(s)
+    /ubuntu/ -> 0 file(s)
+    /dual.?boot/ -> 0 file(s)
+    /boot camp/ -> 0 file(s)
+    /windows 1[01]/ -> 0 file(s)
+    /chromeos/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x085  Wants the Kite Book 14 Pro but may want more memory in two years. Asks if the memory or the disk can be swappe
+    /upgradeable/ -> 0 file(s)
+    /user.upgrad/ -> 0 file(s)
+    /upgrade (the )?(ram|memory|ssd|storage)/ -> 0 file(s)
+    /soldered/ -> 0 file(s)
+    /swap (the )?ssd/ -> 0 file(s)
+    /replace (the )?ssd/ -> 0 file(s)
+    /ram slot/ -> 0 file(s)
+    /memory slot/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x086  Cares about the climate and wants to know how much carbon is released in making and shipping a Kite Tab 11, an
+    /carbon/ -> 0 file(s)
+    /\bco2\b/ -> 0 file(s)
+    /emissions/ -> 0 file(s)
+    /sustainab/ -> 0 file(s)
+    /eco.?friendly/ -> 0 file(s)
+    /recycled (plastic|material)/ -> 0 file(s)
+    /climate/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x087  Is never home on weekdays and asks if a package can be delivered on a Saturday, or in the evening after 6 p.m.
+    /saturday delivery/ -> 0 file(s)
+    /sunday delivery/ -> 0 file(s)
+    /weekend delivery/ -> 0 file(s)
+    /deliver\w* on (a )?(saturday|sunday|weekend)/ -> 0 file(s)
+    /evening delivery/ -> 0 file(s)
+    /delivery window/ -> 0 file(s)
+    /time slot/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x088  The Kite Book 14 screen cracked after the guarantee ran out and there is no protection plan. Asks how many dol
+    /repair (cost|price|fee|quote|charge)/ -> 0 file(s)
+    /out.of.warranty repair/ -> 0 file(s)
+    /paid repair/ -> 0 file(s)
+    /repair service/ -> 0 file(s)
+    /how much[^\n]{0,20}repair/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x089  Has an old 2022 laptop in good condition and asks how many dollars the company would give for it in the trade-
+    /payout for/ -> 0 file(s)
+    /worth \$/ -> 0 file(s)
+    /trade.in values?/ -> 0 file(s)
+    /offer table/ -> 0 file(s)
+    /trade.in price list/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x090  Lives in Austria and finds English difficult. Asks whether support staff can chat with her in German.
+    /support[^\n]{0,60}(language|german|spanish|french|dutch|italian)/ -> 0 file(s)
+    /(language|german|spanish|french|dutch|italian)[^\n]{0,60}(support|chat|agent)/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x091  Wants to listen to local radio stations on the Kite Speaker Max and also plug an old music player into it with
+    /fm radio/ -> 0 file(s)
+    /aux(iliary)? (in|input|jack|port)/ -> 0 file(s)
+    /line-in/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x092  Lives 20 minutes from the Ohio warehouse and wants to drive there and collect the order himself to avoid shipp
+    /pick.?up (at|from) (the )?warehouse/ -> 0 file(s)
+    /warehouse pickup/ -> 0 file(s)
+    /collect (it )?(yourself|in person)/ -> 0 file(s)
+    /in-person pickup/ -> 0 file(s)
+    /click and collect/ -> 0 file(s)
+    /will call/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x093  Notices the Kite Charge 65 Duo on other big websites and asks whether the same charger is sold on Amazon or in
+    /amazon/ -> 0 file(s)
+    /walmart/ -> 0 file(s)
+    /best buy/ -> 0 file(s)
+    /\btarget\b/ -> 0 file(s)
+    /sold (in|at) (other )?(stores|retailers)/ -> 0 file(s)
+    /available at other retailers/ -> 0 file(s)
+    /resell/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+sit-x094  Bought a Kite Charge 65 Duo in the US and will move to Europe soon. Asks if it can be plugged in directly to t
+    /input voltage/ -> 0 file(s)
+    /100.?240 ?v/ -> 0 file(s)
+    /\b240 ?v\b/ -> 0 file(s)
+    /travel adapter/ -> 0 file(s)
+    /plug type/ -> 0 file(s)
+    /mains/ -> 0 file(s)
+    RESULT: ABSENT (0 hits)
+
+Candidates dropped because the corpus DOES answer them (or are ambiguous):
+  - choosing a specific delivery day: ANSWERED: holiday-shipping-cutoffs-2026 'Can I choose the day my gift arrives? No.'
+  - shipping to Canada / UK: ANSWERED: international-orders lists Canada, UK, Switzerland, Norway, Mexico as not delivered
+  - bank transfer payment: ANSWERED for business accounts: business-orders (pay by bank transfer on invoice)
+  - night vision range of Kite Cam: ANSWERED partly: doorbell news states night vision up to 6 m, camera guides mention night vision
+  - employee discount: hits only a forum username and corporate gift text; dropped as too ambiguous

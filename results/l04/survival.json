@@ -1,0 +1,79 @@
+[
+ {
+  "strategy": "fixed 500 chars",
+  "chunks": 1436,
+  "median_chars": 500,
+  "max_chars": 500,
+  "evidence_whole": 0.861
+ },
+ {
+  "strategy": "fixed 1000 chars",
+  "chunks": 778,
+  "median_chars": 1000,
+  "max_chars": 1000,
+  "evidence_whole": 0.944
+ },
+ {
+  "strategy": "fixed 2000 chars",
+  "chunks": 492,
+  "median_chars": 1149,
+  "max_chars": 2000,
+  "evidence_whole": 0.972
+ },
+ {
+  "strategy": "fixed 1000, 200 overlap",
+  "chunks": 967,
+  "median_chars": 1000,
+  "max_chars": 1000,
+  "evidence_whole": 1.0
+ },
+ {
+  "strategy": "recursive 500",
+  "chunks": 1811,
+  "median_chars": 385,
+  "max_chars": 500,
+  "evidence_whole": 1.0
+ },
+ {
+  "strategy": "recursive 1000",
+  "chunks": 856,
+  "median_chars": 819,
+  "max_chars": 999,
+  "evidence_whole": 1.0
+ },
+ {
+  "strategy": "sentences 500",
+  "chunks": 1512,
+  "median_chars": 459,
+  "max_chars": 500,
+  "evidence_whole": 0.993
+ },
+ {
+  "strategy": "sentences 1000",
+  "chunks": 785,
+  "median_chars": 937,
+  "max_chars": 1000,
+  "evidence_whole": 1.0
+ },
+ {
+  "strategy": "markdown sections 1500",
+  "chunks": 1912,
+  "median_chars": 283,
+  "max_chars": 1482,
+  "evidence_whole": 1.0
+ },
+ {
+  "strategy": "parent-child 300 (child)",
+  "chunks": 3035,
+  "median_chars": 207,
+  "max_chars": 321,
+  "evidence_whole": 1.0
+ },
+ {
+  "strategy": "whole document",
+  "chunks": 321,
+  "median_chars": 1031,
+  "max_chars": 16858,
+  "evidence_whole": 1.0
+ }
+]

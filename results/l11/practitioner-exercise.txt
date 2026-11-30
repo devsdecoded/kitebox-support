@@ -1,0 +1,114 @@
+﻿Kitebox exercise 11 with Python 3.12 and pytest 9.0.3
+Captured 2026-11-30 18:19:38 +05:00
+Starter exit 1
+FFFFFFFFFFFFF                                                            [100%]
+================================== FAILURES ===================================
+________ test_each_limit_applies_at_its_own_boundary[work0-False-run] _________
+exercises\11-agent-loop\test_11_agent_loop.py:39: in test_each_limit_applies_at_its_own_boundary
+    assert next_step(work, dispatch=dispatch, max_rounds=2, max_calls=5) == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:25: in next_step
+    raise NotImplementedError
+E   NotImplementedError
+____ test_each_limit_applies_at_its_own_boundary[work1-False-round_limit] _____
+exercises\11-agent-loop\test_11_agent_loop.py:39: in test_each_limit_applies_at_its_own_boundary
+    assert next_step(work, dispatch=dispatch, max_rounds=2, max_calls=5) == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:25: in next_step
+    raise NotImplementedError
+E   NotImplementedError
+_________ test_each_limit_applies_at_its_own_boundary[work2-True-run] _________
+exercises\11-agent-loop\test_11_agent_loop.py:39: in test_each_limit_applies_at_its_own_boundary
+    assert next_step(work, dispatch=dispatch, max_rounds=2, max_calls=5) == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:25: in next_step
+    raise NotImplementedError
+E   NotImplementedError
+___ test_each_limit_applies_at_its_own_boundary[work3-True-dispatch_limit] ____
+exercises\11-agent-loop\test_11_agent_loop.py:39: in test_each_limit_applies_at_its_own_boundary
+    assert next_step(work, dispatch=dispatch, max_rounds=2, max_calls=5) == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:25: in next_step
+    raise NotImplementedError
+E   NotImplementedError
+______ test_each_limit_applies_at_its_own_boundary[work4-True-deadline] _______
+exercises\11-agent-loop\test_11_agent_loop.py:39: in test_each_limit_applies_at_its_own_boundary
+    assert next_step(work, dispatch=dispatch, max_rounds=2, max_calls=5) == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:25: in next_step
+    raise NotImplementedError
+E   NotImplementedError
+______ test_each_limit_applies_at_its_own_boundary[work5-False-deadline] ______
+exercises\11-agent-loop\test_11_agent_loop.py:39: in test_each_limit_applies_at_its_own_boundary
+    assert next_step(work, dispatch=dispatch, max_rounds=2, max_calls=5) == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:25: in next_step
+    raise NotImplementedError
+E   NotImplementedError
+__________________ test_code_can_publish_a_matching_decision __________________
+exercises\11-agent-loop\test_11_agent_loop.py:47: in test_code_can_publish_a_matching_decision
+    assert can_publish(**REQUEST, decision=DECISION)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:37: in can_publish
+    raise NotImplementedError
+E   NotImplementedError
+_________ test_inapplicable_receipt_cannot_authorize_an_answer[None] __________
+exercises\11-agent-loop\test_11_agent_loop.py:62: in test_inapplicable_receipt_cannot_authorize_an_answer
+    assert not can_publish(**REQUEST, decision=decision)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:37: in can_publish
+    raise NotImplementedError
+E   NotImplementedError
+_______ test_inapplicable_receipt_cannot_authorize_an_answer[decision1] _______
+exercises\11-agent-loop\test_11_agent_loop.py:62: in test_inapplicable_receipt_cannot_authorize_an_answer
+    assert not can_publish(**REQUEST, decision=decision)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:37: in can_publish
+    raise NotImplementedError
+E   NotImplementedError
+_______ test_inapplicable_receipt_cannot_authorize_an_answer[decision2] _______
+exercises\11-agent-loop\test_11_agent_loop.py:62: in test_inapplicable_receipt_cannot_authorize_an_answer
+    assert not can_publish(**REQUEST, decision=decision)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:37: in can_publish
+    raise NotImplementedError
+E   NotImplementedError
+_______ test_inapplicable_receipt_cannot_authorize_an_answer[decision3] _______
+exercises\11-agent-loop\test_11_agent_loop.py:62: in test_inapplicable_receipt_cannot_authorize_an_answer
+    assert not can_publish(**REQUEST, decision=decision)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:37: in can_publish
+    raise NotImplementedError
+E   NotImplementedError
+_______ test_inapplicable_receipt_cannot_authorize_an_answer[decision4] _______
+exercises\11-agent-loop\test_11_agent_loop.py:62: in test_inapplicable_receipt_cannot_authorize_an_answer
+    assert not can_publish(**REQUEST, decision=decision)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:37: in can_publish
+    raise NotImplementedError
+E   NotImplementedError
+_____________ test_unknown_opened_state_requires_a_clarification ______________
+exercises\11-agent-loop\test_11_agent_loop.py:66: in test_unknown_opened_state_requires_a_clarification
+    assert not can_publish(**{**REQUEST, "opened": None}, decision=DECISION)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+exercises\11-agent-loop\starter.py:37: in can_publish
+    raise NotImplementedError
+E   NotImplementedError
+=========================== short test summary info ===========================
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_each_limit_applies_at_its_own_boundary[work0-False-run]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_each_limit_applies_at_its_own_boundary[work1-False-round_limit]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_each_limit_applies_at_its_own_boundary[work2-True-run]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_each_limit_applies_at_its_own_boundary[work3-True-dispatch_limit]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_each_limit_applies_at_its_own_boundary[work4-True-deadline]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_each_limit_applies_at_its_own_boundary[work5-False-deadline]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_code_can_publish_a_matching_decision
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_inapplicable_receipt_cannot_authorize_an_answer[None]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_inapplicable_receipt_cannot_authorize_an_answer[decision1]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_inapplicable_receipt_cannot_authorize_an_answer[decision2]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_inapplicable_receipt_cannot_authorize_an_answer[decision3]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_inapplicable_receipt_cannot_authorize_an_answer[decision4]
+FAILED exercises/11-agent-loop/test_11_agent_loop.py::test_unknown_opened_state_requires_a_clarification
+13 failed in 0.17s
+Solution exit 0
+.............                                                            [100%]
+13 passed in 0.03s

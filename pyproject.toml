@@ -1,0 +1,37 @@
+[project]
+name = "kitebox-support"
+version = "0.1.0"
+description = "Build a production AI support agent on your laptop: free local models, every technique proven by a measured failure."
+requires-python = ">=3.12,<3.14"
+# Exact versions on purpose: code in the videos must keep running as libraries change.
+dependencies = [
+    "openai==3.50.0",
+    "httpx==0.28.1",
+    "numpy==2.5.4",
+    "pydantic==2.14.3",
+    "pyyaml==6.0.3",
+    "rich==15.0.0",
+]
+
+[project.optional-dependencies]
+# Install only what the lesson you are on needs, for example: uv sync --extra dev --extra retrieval
+retrieval = ["fastembed", "onnxruntime", "tokenizers", "nltk"]
+agents = [
+    "openai-agents==0.24.0",
+    "langgraph==1.2.21",
+    "langgraph-checkpoint==4.3.1",
+    "langgraph-checkpoint-sqlite==3.1.3",
+]
+pgvector = ["psycopg[binary]"]
+serving = ["starlette", "uvicorn", "anyio"]
+dev = ["pytest==9.2.0", "ruff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+# Only the rules that catch real bugs (syntax errors, undefined names). The lesson code is shown on screen as written.
+select = ["E9", "F63", "F7", "F82"]

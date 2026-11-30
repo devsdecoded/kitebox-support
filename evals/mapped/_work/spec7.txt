@@ -1,0 +1,100 @@
+sit-p178
+  camera-recordings-and-privacy: Kitebox support cannot watch your live video or open your clips
+  camera-recordings-and-privacy: you export it and send it to us yourself
+  camera-recordings-and-privacy: The recording stays on the card in your camera
+  camera-recordings-and-privacy: Clips are kept online for 30 days and then removed
+sit-p179
+  camera-recordings-and-privacy: Cancelling the plan does not delete clips at once; they are removed when their 30 days end
+  camera-recordings-and-privacy: Deleting your Kitebox account deletes your Kite Cloud clips
+sit-p180
+  contact-us: We do not offer phone support in the EU; use chat or email
+  contact-us: European Union | 9:00 to 18:00 Central European Time, Monday to Saturday
+  contact-us: Our AI assistant answers 24 hours a day, 7 days a week
+sit-p181
+  contact-us: United States: 1-800-555-0142, during the hours above
+  contact-us: United States | 8 a.m. to 10 p.m. Eastern Time, 7 days a week
+sit-p182
+  contact-us: United States: 1-800-555-0142, during the hours above
+  contact-us: We do not offer phone support in the EU; use chat or email
+sit-p183
+  contact-us: If you are not happy with how we handled your question, ask for a supervisor in chat or write "complaint" in the subject of your email
+  contact-us: A supervisor replies within 2 business days
+sit-p184
+  accessibility-support: Chat is open 24 hours a day, every day, and works with screen readers
+  accessibility-support: We reply within 1 business day
+  accessibility-support: You can also use a relay service that connects to this number
+  accessibility-support: we note it on the conversation so you do not need to repeat it
+sit-p185
+  recycling-us: We take electronics of any brand
+  recycling-us: The label is free
+  recycling-us: The label is valid for 30 days
+  recycling-us: Recycling does not earn credit or a refund
+sit-p188
+  business-orders: 10 to 24 | 5%
+  business-orders: The discount is taken off the list price at checkout
+sit-p189
+  business-orders: The tier is based on the number of units of the same product in one order
+  business-orders: 5 to 9 | 3%
+  business-orders: Bulk discounts cannot be combined with promo codes
+sit-p190
+  business-orders: A quote is valid for 14 days from the date we send it
+  business-orders: If you place the order after the quote has expired, the current prices apply
+sit-p191
+  tax-exempt-and-invoice-requests-us: Tax-exempt purchasing is available only through a Kitebox for Business account
+  tax-exempt-and-invoice-requests-us: A personal account always pays sales tax
+  tax-exempt-and-invoice-requests-us: We review it within 2 business days and email you the result
+sit-p192
+  order-confirmation-and-invoices: You can correct the name, the company name or the VAT number on an invoice within 30 days of delivery
+  order-confirmation-and-invoices: We cannot change the products, the prices or the tax amount on an invoice
+sit-p193
+  business-orders: EU business customers can add a VAT number to their business account under Company details
+  order-confirmation-and-invoices: You can correct the name, the company name or the VAT number on an invoice within 30 days of delivery
+sit-p194
+  terms-of-sale: You can opt out of the arbitration and class action rules in this Section 10 by emailing optout@kitebox.example within 30 days of your first purchase from Kitebox
+  terms-of-sale: The 30 days are counted from the date of your first purchase, not from the date of a later order
+  terms-of-sale: Include your name and the email address on your account
+sit-p195
+  terms-of-sale: You can bring a claim against us in the courts of the EU country where you live
+  terms-of-sale: Section 10 does not apply to you, so there is no arbitration and no waiver of group claims for EU customers
+sit-x001
+  returns-us: Opened laptops and tablets can be returned within 15 days of delivery
+  policy-updates: Orders delivered before October 1, 2026 keep the 30-day window
+  policy-updates: Opened laptops and tablets can now be returned within 15 days of delivery, down from 30 days
+sit-x002
+  returns-us: Kitebox Plus does not extend the 15-day window
+  returns-us: Opened laptops and tablets can be returned within 15 days of delivery
+sit-x003
+  returns-eu: Opened laptops and tablets can be returned within 15 days of delivery under the store policy
+  returns-eu: In the first 14 days you have the full legal right of withdrawal
+  eu-legal-guarantee: The legal guarantee lasts 2 years for every product and covers any defect that existed at delivery
+sit-x004
+  returns-eu: Within the first 14 days, your right of withdrawal always applies in full
+  returns-eu: There is no restocking fee for customers in the EU
+  returns-eu: prepaid return label for
+sit-x005
+  policy-updates: The US return shipping fee for change-of-mind returns is now $6.95, up from $5.95
+  returns-us: For any other return, a $6.95 return shipping fee is deducted from your refund
+  returns-us: Kitebox Plus members never pay return shipping
+sit-x006
+  policy-updates: The monthly Kitebox Plus price is now $6.99 in the US and €6.99 in the EU, up from $5.99 and €5.99
+  kitebox-plus: Yearly | $59 per year | €59 per year
+sit-x007
+  policy-updates: The monthly Kitebox Plus price is now $6.99 in the US and €6.99 in the EU, up from $5.99 and €5.99
+  kitebox-plus: Yearly | $59 per year | €59 per year
+sit-x008
+  policy-updates: SplitPay is now available in the EU, in 3 monthly payments
+  payment-methods: SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU
+sit-x009
+  payment-methods: In the US you pay in 4 payments, every 2 weeks; in the EU you pay in 3 monthly payments
+  payment-methods: The first payment is taken when the order ships
+  payment-methods: SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU
+  product-kl14p: Price: $1,199 (US) / €1,249 (EU)
+sit-x010
+  policy-updates: We now ship the replacement for an exchange as soon as the carrier scans your return, instead of waiting until the return reaches us
+  exchanges: If the new version costs more, we charge the difference to your original payment method when the replacement ships
+sit-x011
+  exchanges: We ship the replacement by Standard shipping, free of charge, as soon as the carrier scans your return
+  exchanges: You do not have to wait for the return to reach us
+sit-x012
+  policy-updates: Free Standard shipping in the US now starts at $35, up from $25
+  shipping-us: Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99

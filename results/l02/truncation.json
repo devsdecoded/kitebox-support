@@ -1,0 +1,29 @@
+{
+ "page": "terms-of-sale",
+ "characters": 16858,
+ "whole_page_truncate_false": "ok",
+ "tokens_reported_for_whole_page": 3790,
+ "similarity_to_whole": {
+  "2000": 0.8295,
+  "4000": 0.8802,
+  "6000": 0.9042,
+  "8000": 0.9165,
+  "10000": 0.929,
+  "12000": 0.9464,
+  "16000": 0.9945,
+  "16858": 1.0
+ },
+ "similarity_whole_vs_first_half": 0.9199,
+ "huge_input": {
+  "characters": 674360,
+  "truncate_true": {
+   "http": 200,
+   "tokens_read": 4095
+  },
+  "truncate_false": {
+   "http": 400,
+   "body": "{\"error\":\"the input length exceeds the context length\"}"
+  },
+  "similarity_to_first_30000_characters": 1.0
+ }
+}

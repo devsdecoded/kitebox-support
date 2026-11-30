@@ -1,0 +1,114 @@
+{
+ "all 226": {
+  "with an answer": {
+   "RAG": {
+    "n": 210,
+    "correct": 174,
+    "partial": 12,
+    "abstained": 9,
+    "incorrect": 15,
+    "invented": 0,
+    "median_prompt_tokens": 1249.0,
+    "median_seconds": 1.5
+   },
+   "paste, default window": {
+    "n": 210,
+    "correct": 26,
+    "partial": 42,
+    "abstained": 50,
+    "incorrect": 92,
+    "invented": 0,
+    "median_prompt_tokens": 2050.0,
+    "median_seconds": 5.1
+   }
+  },
+  "without an answer": {
+   "RAG": {
+    "n": 16,
+    "correct": 0,
+    "partial": 0,
+    "abstained": 15,
+    "incorrect": 0,
+    "invented": 1,
+    "median_prompt_tokens": 1181.5,
+    "median_seconds": 1.3
+   },
+   "paste, default window": {
+    "n": 16,
+    "correct": 0,
+    "partial": 0,
+    "abstained": 15,
+    "incorrect": 0,
+    "invented": 1,
+    "median_prompt_tokens": 2050.0,
+    "median_seconds": 5.2
+   }
+  }
+ },
+ "every third, 76": {
+  "with an answer": {
+   "RAG": {
+    "n": 70,
+    "correct": 61,
+    "partial": 3,
+    "abstained": 4,
+    "incorrect": 2,
+    "invented": 0,
+    "median_prompt_tokens": 1294.5,
+    "median_seconds": 1.7
+   },
+   "paste, default window": {
+    "n": 70,
+    "correct": 8,
+    "partial": 15,
+    "abstained": 19,
+    "incorrect": 28,
+    "invented": 0,
+    "median_prompt_tokens": 2050.0,
+    "median_seconds": 5.1
+   },
+   "paste, whole help center": {
+    "n": 70,
+    "correct": 61,
+    "partial": 4,
+    "abstained": 0,
+    "incorrect": 5,
+    "invented": 0,
+    "median_prompt_tokens": 174658.0,
+    "median_seconds": 145.7
+   }
+  },
+  "without an answer": {
+   "RAG": {
+    "n": 6,
+    "correct": 0,
+    "partial": 0,
+    "abstained": 6,
+    "incorrect": 0,
+    "invented": 0,
+    "median_prompt_tokens": 1181.5,
+    "median_seconds": 1.2
+   },
+   "paste, default window": {
+    "n": 6,
+    "correct": 0,
+    "partial": 0,
+    "abstained": 6,
+    "incorrect": 0,
+    "invented": 0,
+    "median_prompt_tokens": 2050.0,
+    "median_seconds": 5.6
+   },
+   "paste, whole help center": {
+    "n": 6,
+    "correct": 0,
+    "partial": 0,
+    "abstained": 3,
+    "incorrect": 0,
+    "invented": 3,
+    "median_prompt_tokens": 174656.0,
+    "median_seconds": 140.7
+   }
+  }
+ }
+}

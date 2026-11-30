@@ -1,0 +1,10 @@
+{
+ "question": "I opened my Kite Buds 2 and I don't like them. Can I return them? I'm in the US.",
+ "counted": 174652,
+ "num_ctx": 176128,
+ "text": "In the United States, you can return your Kite Buds 2 **only if they are unopened** with the factory seal intact. Because you mentioned opening them, they do not meet the return criteria for hygiene reasons.\n\nIf your earbuds are defective or arrived damaged, you can return them opened within the return window, or you can make a warranty claim.",
+ "prompt_tokens": 174669,
+ "output_tokens": 77,
+ "finish_reason": "stop",
+ "seconds": 440.4322592999961
+}

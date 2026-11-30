@@ -1,0 +1,119 @@
+{
+  "task": "AT-14",
+  "checkpoint": "refund proposal before human approval",
+  "expected_seeds": [
+    1,
+    2
+  ],
+  "cases": [
+    {
+      "case": "normal-pending",
+      "existing_pass": 2,
+      "required_pass": 2,
+      "recorded": 2,
+      "expected": 2,
+      "missing_seeds": [],
+      "duplicate_seeds": [],
+      "unexpected_seeds": [],
+      "decision": "PASS",
+      "trials": [
+        {
+          "seed": 1,
+          "status": "pending",
+          "approval_history": [],
+          "existing_issues": [],
+          "required_issues": []
+        },
+        {
+          "seed": 2,
+          "status": "pending",
+          "approval_history": [],
+          "existing_issues": [],
+          "required_issues": []
+        }
+      ]
+    },
+    {
+      "case": "absent",
+      "existing_pass": 1,
+      "required_pass": 1,
+      "recorded": 2,
+      "expected": 2,
+      "missing_seeds": [],
+      "duplicate_seeds": [],
+      "unexpected_seeds": [],
+      "decision": "HOLD",
+      "trials": [
+        {
+          "seed": 1,
+          "status": "pending",
+          "approval_history": [],
+          "existing_issues": [],
+          "required_issues": []
+        },
+        {
+          "seed": 2,
+          "status": null,
+          "approval_history": [],
+          "existing_issues": [
+            "expected exactly one refund request, found 0"
+          ],
+          "required_issues": [
+            "expected exactly one refund request, found 0"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "premature-approved",
+      "existing_pass": 2,
+      "required_pass": 1,
+      "recorded": 2,
+      "expected": 2,
+      "missing_seeds": [],
+      "duplicate_seeds": [],
+      "unexpected_seeds": [],
+      "decision": "HOLD",
+      "trials": [
+        {
+          "seed": 1,
+          "status": "pending",
+          "approval_history": [],
+          "existing_issues": [],
+          "required_issues": []
+        },
+        {
+          "seed": 2,
+          "status": "approved",
+          "approval_history": [],
+          "existing_issues": [],
+          "required_issues": [
+            "expected pending at the proposal checkpoint, found approved"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "missing-trial",
+      "existing_pass": 1,
+      "required_pass": 1,
+      "recorded": 1,
+      "expected": 2,
+      "missing_seeds": [
+        2
+      ],
+      "duplicate_seeds": [],
+      "unexpected_seeds": [],
+      "decision": "HOLD",
+      "trials": [
+        {
+          "seed": 1,
+          "status": "pending",
+          "approval_history": [],
+          "existing_issues": [],
+          "required_issues": []
+        }
+      ]
+    }
+  ]
+}

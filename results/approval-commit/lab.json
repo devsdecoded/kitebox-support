@@ -1,0 +1,238 @@
+{
+  "runtime": {
+    "python": "3.12.11",
+    "sqlite": "3.50.4"
+  },
+  "before_commit": {
+    "worker_exit": 71,
+    "after_exit": {
+      "consumed": [],
+      "pending_requests": [],
+      "receipts": []
+    },
+    "recovered_receipt": {
+      "operation_id": "return-42",
+      "request_id": 1,
+      "status": "pending"
+    },
+    "after_retry": {
+      "consumed": [
+        "return-42"
+      ],
+      "pending_requests": [
+        {
+          "id": 1,
+          "operation_id": "return-42",
+          "payload": {
+            "order": "KT-104",
+            "line": "tablet-1",
+            "amount_cents": 2000,
+            "policy_revision": "returns-2026-10"
+          },
+          "status": "pending"
+        }
+      ],
+      "receipts": [
+        {
+          "operation_id": "return-42",
+          "request_id": 1,
+          "status": "pending"
+        }
+      ]
+    }
+  },
+  "after_commit": {
+    "worker_exit": 72,
+    "after_exit": {
+      "consumed": [
+        "return-42"
+      ],
+      "pending_requests": [
+        {
+          "id": 1,
+          "operation_id": "return-42",
+          "payload": {
+            "order": "KT-104",
+            "line": "tablet-1",
+            "amount_cents": 2000,
+            "policy_revision": "returns-2026-10"
+          },
+          "status": "pending"
+        }
+      ],
+      "receipts": [
+        {
+          "operation_id": "return-42",
+          "request_id": 1,
+          "status": "pending"
+        }
+      ]
+    },
+    "recovered_receipt": {
+      "operation_id": "return-42",
+      "request_id": 1,
+      "status": "pending"
+    },
+    "after_retry": {
+      "consumed": [
+        "return-42"
+      ],
+      "pending_requests": [
+        {
+          "id": 1,
+          "operation_id": "return-42",
+          "payload": {
+            "order": "KT-104",
+            "line": "tablet-1",
+            "amount_cents": 2000,
+            "policy_revision": "returns-2026-10"
+          },
+          "status": "pending"
+        }
+      ],
+      "receipts": [
+        {
+          "operation_id": "return-42",
+          "request_id": 1,
+          "status": "pending"
+        }
+      ]
+    }
+  },
+  "race": {
+    "observed": "SQLITE_BUSY",
+    "worker_receipts": [
+      {
+        "operation_id": "return-42",
+        "request_id": 1,
+        "status": "pending"
+      },
+      {
+        "operation_id": "return-42",
+        "request_id": 1,
+        "status": "pending"
+      }
+    ],
+    "exitcodes": [
+      0,
+      0
+    ],
+    "state": {
+      "consumed": [
+        "return-42"
+      ],
+      "pending_requests": [
+        {
+          "id": 1,
+          "operation_id": "return-42",
+          "payload": {
+            "order": "KT-104",
+            "line": "tablet-1",
+            "amount_cents": 2000,
+            "policy_revision": "returns-2026-10"
+          },
+          "status": "pending"
+        }
+      ],
+      "receipts": [
+        {
+          "operation_id": "return-42",
+          "request_id": 1,
+          "status": "pending"
+        }
+      ]
+    }
+  },
+  "distinct": {
+    "consumed": [
+      "return-42",
+      "return-43"
+    ],
+    "pending_requests": [
+      {
+        "id": 1,
+        "operation_id": "return-42",
+        "payload": {
+          "order": "KT-104",
+          "line": "tablet-1",
+          "amount_cents": 2000,
+          "policy_revision": "returns-2026-10"
+        },
+        "status": "pending"
+      },
+      {
+        "id": 2,
+        "operation_id": "return-43",
+        "payload": {
+          "order": "KT-104",
+          "line": "tablet-1",
+          "amount_cents": 2000,
+          "policy_revision": "returns-2026-10"
+        },
+        "status": "pending"
+      }
+    ],
+    "receipts": [
+      {
+        "operation_id": "return-42",
+        "request_id": 1,
+        "status": "pending"
+      },
+      {
+        "operation_id": "return-43",
+        "request_id": 2,
+        "status": "pending"
+      }
+    ]
+  },
+  "negative": {
+    "missing_approval": {
+      "result": "missing_approval",
+      "state": {
+        "consumed": [],
+        "pending_requests": [],
+        "receipts": []
+      }
+    },
+    "awaiting_decision": {
+      "result": "missing_approval",
+      "state": {
+        "consumed": [],
+        "pending_requests": [],
+        "receipts": []
+      }
+    },
+    "denied": {
+      "result": "denied",
+      "state": {
+        "consumed": [],
+        "pending_requests": [],
+        "receipts": []
+      }
+    },
+    "actor_mismatch": {
+      "result": "actor_mismatch",
+      "state": {
+        "consumed": [],
+        "pending_requests": [],
+        "receipts": []
+      }
+    },
+    "payload_mismatch": {
+      "result": "payload_mismatch",
+      "state": {
+        "consumed": [],
+        "pending_requests": [],
+        "receipts": []
+      }
+    },
+    "expired": {
+      "result": "expired",
+      "state": {
+        "consumed": [],
+        "pending_requests": [],
+        "receipts": []
+      }
+    }
+  }
+}

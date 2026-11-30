@@ -1,0 +1,2947 @@
+{
+ "budget": 4000,
+ "table": [
+  {
+   "run": "plain",
+   "gate": "none",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 406,
+   "partial": 104,
+   "incorrect": 47,
+   "handed off": 34,
+   "invented": 5,
+   "unanswerable handed off": 49,
+   "wrong sent": 52,
+   "sent": 562,
+   "groups": {
+    "in prompt": {
+     "correct": 300,
+     "partial": 46,
+     "incorrect": 11,
+     "handed off": 1,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 106,
+     "partial": 58,
+     "incorrect": 36,
+     "handed off": 33,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 49,
+     "invented": 5
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "ids",
+   "gate": "none",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 271,
+   "partial": 131,
+   "incorrect": 33,
+   "handed off": 156,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 36,
+   "sent": 438,
+   "groups": {
+    "in prompt": {
+     "correct": 211,
+     "partial": 75,
+     "incorrect": 8,
+     "handed off": 64,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 60,
+     "partial": 56,
+     "incorrect": 25,
+     "handed off": 92,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "ids",
+   "gate": "exact-id",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 271,
+   "partial": 130,
+   "incorrect": 33,
+   "handed off": 157,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 36,
+   "sent": 437,
+   "groups": {
+    "in prompt": {
+     "correct": 211,
+     "partial": 74,
+     "incorrect": 8,
+     "handed off": 65,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 60,
+     "partial": 56,
+     "incorrect": 25,
+     "handed off": 92,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "ids",
+   "gate": "id",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 271,
+   "partial": 130,
+   "incorrect": 33,
+   "handed off": 157,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 36,
+   "sent": 437,
+   "groups": {
+    "in prompt": {
+     "correct": 211,
+     "partial": 74,
+     "incorrect": 8,
+     "handed off": 65,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 60,
+     "partial": 56,
+     "incorrect": 25,
+     "handed off": 92,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes",
+   "gate": "none",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 209,
+   "partial": 169,
+   "incorrect": 36,
+   "handed off": 177,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 39,
+   "sent": 417,
+   "groups": {
+    "in prompt": {
+     "correct": 164,
+     "partial": 100,
+     "incorrect": 11,
+     "handed off": 83,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 45,
+     "partial": 69,
+     "incorrect": 25,
+     "handed off": 94,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes",
+   "gate": "id",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 209,
+   "partial": 169,
+   "incorrect": 36,
+   "handed off": 177,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 39,
+   "sent": 417,
+   "groups": {
+    "in prompt": {
+     "correct": 164,
+     "partial": 100,
+     "incorrect": 11,
+     "handed off": 83,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 45,
+     "partial": 69,
+     "incorrect": 25,
+     "handed off": 94,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes",
+   "gate": "quote",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 205,
+   "partial": 169,
+   "incorrect": 36,
+   "handed off": 181,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 39,
+   "sent": 413,
+   "groups": {
+    "in prompt": {
+     "correct": 161,
+     "partial": 100,
+     "incorrect": 11,
+     "handed off": 86,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 44,
+     "partial": 69,
+     "incorrect": 25,
+     "handed off": 95,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes",
+   "gate": "every-quote",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 188,
+   "partial": 156,
+   "incorrect": 34,
+   "handed off": 213,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 37,
+   "sent": 381,
+   "groups": {
+    "in prompt": {
+     "correct": 148,
+     "partial": 91,
+     "incorrect": 11,
+     "handed off": 108,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 40,
+     "partial": 65,
+     "incorrect": 23,
+     "handed off": 105,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes-labelled",
+   "gate": "quote",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 252,
+   "partial": 164,
+   "incorrect": 46,
+   "handed off": 129,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 49,
+   "sent": 465,
+   "groups": {
+    "in prompt": {
+     "correct": 197,
+     "partial": 97,
+     "incorrect": 12,
+     "handed off": 52,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 55,
+     "partial": 67,
+     "incorrect": 34,
+     "handed off": 77,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes-official",
+   "gate": "quote",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 195,
+   "partial": 175,
+   "incorrect": 33,
+   "handed off": 188,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 36,
+   "sent": 406,
+   "groups": {
+    "in prompt": {
+     "correct": 167,
+     "partial": 115,
+     "incorrect": 12,
+     "handed off": 104,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 28,
+     "partial": 60,
+     "incorrect": 21,
+     "handed off": 84,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 193,
+    "in prompt": 398,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes-no-is-answer",
+   "gate": "none",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 248,
+   "partial": 233,
+   "incorrect": 65,
+   "handed off": 45,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 68,
+   "sent": 549,
+   "groups": {
+    "in prompt": {
+     "correct": 189,
+     "partial": 146,
+     "incorrect": 19,
+     "handed off": 4,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 59,
+     "partial": 87,
+     "incorrect": 46,
+     "handed off": 41,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes-no-is-answer",
+   "gate": "quote",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 243,
+   "partial": 230,
+   "incorrect": 63,
+   "handed off": 55,
+   "invented": 3,
+   "unanswerable handed off": 51,
+   "wrong sent": 66,
+   "sent": 539,
+   "groups": {
+    "in prompt": {
+     "correct": 185,
+     "partial": 145,
+     "incorrect": 18,
+     "handed off": 10,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 58,
+     "partial": 85,
+     "incorrect": 45,
+     "handed off": 45,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 51,
+     "invented": 3
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes-switch-last",
+   "gate": "none",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 240,
+   "partial": 231,
+   "incorrect": 60,
+   "handed off": 60,
+   "invented": 6,
+   "unanswerable handed off": 48,
+   "wrong sent": 66,
+   "sent": 537,
+   "groups": {
+    "in prompt": {
+     "correct": 187,
+     "partial": 138,
+     "incorrect": 17,
+     "handed off": 16,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 53,
+     "partial": 93,
+     "incorrect": 43,
+     "handed off": 44,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 48,
+     "invented": 6
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  },
+  {
+   "run": "quotes-switch-last",
+   "gate": "quote",
+   "answerable": 591,
+   "unanswerable": 54,
+   "correct": 235,
+   "partial": 227,
+   "incorrect": 60,
+   "handed off": 69,
+   "invented": 6,
+   "unanswerable handed off": 48,
+   "wrong sent": 66,
+   "sent": 528,
+   "groups": {
+    "in prompt": {
+     "correct": 183,
+     "partial": 136,
+     "incorrect": 17,
+     "handed off": 22,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 52,
+     "partial": 91,
+     "incorrect": 43,
+     "handed off": 47,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 48,
+     "invented": 6
+    }
+   },
+   "group sizes": {
+    "not in prompt": 233,
+    "in prompt": 358,
+    "none": 54
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "a": "ids / id",
+   "b": "plain / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 15,
+   "lost": 150,
+   "diff": -0.209,
+   "low": -0.245,
+   "high": -0.174
+  },
+  {
+   "a": "ids / id",
+   "b": "plain / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 15,
+   "lost": 31,
+   "diff": -0.025,
+   "low": -0.045,
+   "high": -0.005
+  },
+  {
+   "a": "quotes / quote",
+   "b": "plain / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 11,
+   "lost": 212,
+   "diff": -0.312,
+   "low": -0.349,
+   "high": -0.273
+  },
+  {
+   "a": "quotes / quote",
+   "b": "plain / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 17,
+   "lost": 30,
+   "diff": -0.02,
+   "low": -0.042,
+   "high": 0.0
+  },
+  {
+   "a": "quotes / quote",
+   "b": "ids / id",
+   "what": "correct",
+   "n": 645,
+   "gained": 17,
+   "lost": 83,
+   "diff": -0.102,
+   "low": -0.132,
+   "high": -0.073
+  },
+  {
+   "a": "quotes / quote",
+   "b": "ids / id",
+   "what": "wrong",
+   "n": 645,
+   "gained": 12,
+   "lost": 9,
+   "diff": 0.005,
+   "low": -0.009,
+   "high": 0.019
+  },
+  {
+   "a": "ids / id",
+   "b": "ids / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 0,
+   "lost": 0,
+   "diff": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "a": "ids / id",
+   "b": "ids / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 0,
+   "lost": 0,
+   "diff": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "a": "ids / exact-id",
+   "b": "ids / id",
+   "what": "correct",
+   "n": 645,
+   "gained": 0,
+   "lost": 0,
+   "diff": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "a": "ids / exact-id",
+   "b": "ids / id",
+   "what": "wrong",
+   "n": 645,
+   "gained": 0,
+   "lost": 0,
+   "diff": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "a": "quotes / id",
+   "b": "quotes / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 0,
+   "lost": 0,
+   "diff": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "a": "quotes / id",
+   "b": "quotes / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 0,
+   "lost": 0,
+   "diff": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "a": "quotes / quote",
+   "b": "quotes / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 0,
+   "lost": 4,
+   "diff": -0.006,
+   "low": -0.012,
+   "high": -0.002
+  },
+  {
+   "a": "quotes / quote",
+   "b": "quotes / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 0,
+   "lost": 0,
+   "diff": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "a": "quotes / every-quote",
+   "b": "quotes / quote",
+   "what": "correct",
+   "n": 645,
+   "gained": 0,
+   "lost": 17,
+   "diff": -0.026,
+   "low": -0.039,
+   "high": -0.016
+  },
+  {
+   "a": "quotes / every-quote",
+   "b": "quotes / quote",
+   "what": "wrong",
+   "n": 645,
+   "gained": 0,
+   "lost": 2,
+   "diff": -0.003,
+   "low": -0.008,
+   "high": 0.0
+  },
+  {
+   "a": "quotes-labelled / quote",
+   "b": "quotes / quote",
+   "what": "correct",
+   "n": 645,
+   "gained": 59,
+   "lost": 12,
+   "diff": 0.073,
+   "low": 0.048,
+   "high": 0.099
+  },
+  {
+   "a": "quotes-labelled / quote",
+   "b": "quotes / quote",
+   "what": "wrong",
+   "n": 645,
+   "gained": 15,
+   "lost": 5,
+   "diff": 0.016,
+   "low": 0.003,
+   "high": 0.029
+  },
+  {
+   "a": "quotes-official / quote",
+   "b": "quotes / quote",
+   "what": "correct",
+   "n": 645,
+   "gained": 20,
+   "lost": 30,
+   "diff": -0.016,
+   "low": -0.037,
+   "high": 0.006
+  },
+  {
+   "a": "quotes-official / quote",
+   "b": "quotes / quote",
+   "what": "wrong",
+   "n": 645,
+   "gained": 7,
+   "lost": 10,
+   "diff": -0.005,
+   "low": -0.017,
+   "high": 0.008
+  },
+  {
+   "a": "quotes-middle / quote",
+   "b": "quotes-first / quote",
+   "what": "correct",
+   "n": 358,
+   "gained": 24,
+   "lost": 16,
+   "diff": 0.022,
+   "low": -0.014,
+   "high": 0.056
+  },
+  {
+   "a": "quotes-middle / quote",
+   "b": "quotes-first / quote",
+   "what": "wrong",
+   "n": 358,
+   "gained": 5,
+   "lost": 6,
+   "diff": -0.003,
+   "low": -0.022,
+   "high": 0.017
+  },
+  {
+   "a": "quotes-last / quote",
+   "b": "quotes-first / quote",
+   "what": "correct",
+   "n": 358,
+   "gained": 24,
+   "lost": 20,
+   "diff": 0.011,
+   "low": -0.025,
+   "high": 0.047
+  },
+  {
+   "a": "quotes-last / quote",
+   "b": "quotes-first / quote",
+   "what": "wrong",
+   "n": 358,
+   "gained": 4,
+   "lost": 7,
+   "diff": -0.008,
+   "low": -0.028,
+   "high": 0.008
+  },
+  {
+   "a": "quotes-last / quote",
+   "b": "quotes-middle / quote",
+   "what": "correct",
+   "n": 358,
+   "gained": 15,
+   "lost": 19,
+   "diff": -0.011,
+   "low": -0.042,
+   "high": 0.02
+  },
+  {
+   "a": "quotes-last / quote",
+   "b": "quotes-middle / quote",
+   "what": "wrong",
+   "n": 358,
+   "gained": 2,
+   "lost": 4,
+   "diff": -0.006,
+   "low": -0.02,
+   "high": 0.008
+  },
+  {
+   "a": "ids / none",
+   "b": "plain / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 15,
+   "lost": 150,
+   "diff": -0.209,
+   "low": -0.245,
+   "high": -0.174
+  },
+  {
+   "a": "ids / none",
+   "b": "plain / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 15,
+   "lost": 31,
+   "diff": -0.025,
+   "low": -0.045,
+   "high": -0.005
+  },
+  {
+   "a": "quotes / none",
+   "b": "plain / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 11,
+   "lost": 208,
+   "diff": -0.305,
+   "low": -0.344,
+   "high": -0.267
+  },
+  {
+   "a": "quotes / none",
+   "b": "plain / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 17,
+   "lost": 30,
+   "diff": -0.02,
+   "low": -0.042,
+   "high": 0.0
+  },
+  {
+   "a": "quotes-no-is-answer / none",
+   "b": "quotes / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 70,
+   "lost": 31,
+   "diff": 0.06,
+   "low": 0.031,
+   "high": 0.09
+  },
+  {
+   "a": "quotes-no-is-answer / none",
+   "b": "quotes / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 35,
+   "lost": 6,
+   "diff": 0.045,
+   "low": 0.026,
+   "high": 0.065
+  },
+  {
+   "a": "quotes-switch-last / none",
+   "b": "quotes / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 51,
+   "lost": 20,
+   "diff": 0.048,
+   "low": 0.023,
+   "high": 0.073
+  },
+  {
+   "a": "quotes-switch-last / none",
+   "b": "quotes / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 29,
+   "lost": 2,
+   "diff": 0.042,
+   "low": 0.025,
+   "high": 0.059
+  },
+  {
+   "a": "quotes-no-is-answer / quote",
+   "b": "quotes / quote",
+   "what": "correct",
+   "n": 645,
+   "gained": 70,
+   "lost": 32,
+   "diff": 0.059,
+   "low": 0.029,
+   "high": 0.088
+  },
+  {
+   "a": "quotes-no-is-answer / quote",
+   "b": "quotes / quote",
+   "what": "wrong",
+   "n": 645,
+   "gained": 33,
+   "lost": 6,
+   "diff": 0.042,
+   "low": 0.023,
+   "high": 0.062
+  },
+  {
+   "a": "quotes-switch-last / quote",
+   "b": "quotes / quote",
+   "what": "correct",
+   "n": 645,
+   "gained": 51,
+   "lost": 21,
+   "diff": 0.047,
+   "low": 0.022,
+   "high": 0.073
+  },
+  {
+   "a": "quotes-switch-last / quote",
+   "b": "quotes / quote",
+   "what": "wrong",
+   "n": 645,
+   "gained": 29,
+   "lost": 2,
+   "diff": 0.042,
+   "low": 0.025,
+   "high": 0.059
+  },
+  {
+   "a": "quotes-no-is-answer / quote",
+   "b": "plain / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 14,
+   "lost": 177,
+   "diff": -0.253,
+   "low": -0.29,
+   "high": -0.216
+  },
+  {
+   "a": "quotes-no-is-answer / quote",
+   "b": "plain / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 33,
+   "lost": 19,
+   "diff": 0.022,
+   "low": 0.0,
+   "high": 0.043
+  },
+  {
+   "a": "quotes-switch-last / quote",
+   "b": "plain / none",
+   "what": "correct",
+   "n": 645,
+   "gained": 11,
+   "lost": 182,
+   "diff": -0.265,
+   "low": -0.302,
+   "high": -0.228
+  },
+  {
+   "a": "quotes-switch-last / quote",
+   "b": "plain / none",
+   "what": "wrong",
+   "n": 645,
+   "gained": 32,
+   "lost": 18,
+   "diff": 0.022,
+   "low": 0.0,
+   "high": 0.042
+  }
+ ],
+ "order": {
+  "quotes-first": {
+   "run": "quotes-first",
+   "gate": "quote",
+   "answerable": 358,
+   "unanswerable": 0,
+   "correct": 155,
+   "partial": 104,
+   "incorrect": 11,
+   "handed off": 88,
+   "invented": 0,
+   "unanswerable handed off": 0,
+   "wrong sent": 11,
+   "sent": 270,
+   "groups": {
+    "in prompt": {
+     "correct": 155,
+     "partial": 104,
+     "incorrect": 11,
+     "handed off": 88,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 0,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 0,
+     "invented": 0
+    }
+   },
+   "group sizes": {
+    "in prompt": 358
+   }
+  },
+  "quotes-middle": {
+   "run": "quotes-middle",
+   "gate": "quote",
+   "answerable": 358,
+   "unanswerable": 0,
+   "correct": 163,
+   "partial": 106,
+   "incorrect": 10,
+   "handed off": 79,
+   "invented": 0,
+   "unanswerable handed off": 0,
+   "wrong sent": 10,
+   "sent": 279,
+   "groups": {
+    "in prompt": {
+     "correct": 163,
+     "partial": 106,
+     "incorrect": 10,
+     "handed off": 79,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 0,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 0,
+     "invented": 0
+    }
+   },
+   "group sizes": {
+    "in prompt": 358
+   }
+  },
+  "quotes-last": {
+   "run": "quotes-last",
+   "gate": "quote",
+   "answerable": 358,
+   "unanswerable": 0,
+   "correct": 159,
+   "partial": 107,
+   "incorrect": 8,
+   "handed off": 84,
+   "invented": 0,
+   "unanswerable handed off": 0,
+   "wrong sent": 8,
+   "sent": 274,
+   "groups": {
+    "in prompt": {
+     "correct": 159,
+     "partial": 107,
+     "incorrect": 8,
+     "handed off": 84,
+     "invented": 0
+    },
+    "not in prompt": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 0,
+     "invented": 0
+    },
+    "none": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0,
+     "handed off": 0,
+     "invented": 0
+    }
+   },
+   "group sizes": {
+    "in prompt": 358
+   }
+  }
+ },
+ "citations": {
+  "ids": {
+   "replies": 645,
+   "malformed": 0,
+   "replies that begin with the switch": 645,
+   "cut at the token limit": 0,
+   "said not answerable": 207,
+   "citations": 911,
+   "ids not exactly as shown": 5,
+   "ids unknown after cleaning": 4,
+   "forms of ids not exactly as shown": [
+    [
+     "ID",
+     4
+    ],
+    [
+     "[ID]",
+     1
+    ]
+   ],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 0,
+   "quotes found in the cited excerpt": 0,
+   "quote words, median": 0,
+   "answers with every quote found": 0,
+   "answers with no quote found": 438,
+   "proof in prompt, answered": 294,
+   "proof in prompt, proof excerpt cited": 277,
+   "proof in prompt, verified quote on the proof line": 0,
+   "judged incorrect": 33,
+   "judged incorrect with a valid id": 33,
+   "judged incorrect with a verified quote": 0,
+   "status of cited excerpts": {
+    "current": 819,
+    "archived": 45,
+    "community": 43
+   },
+   "status of shown excerpts": {
+    "archived": 484,
+    "current": 7062,
+    "community": 330
+   }
+  },
+  "quotes": {
+   "replies": 645,
+   "malformed": 2,
+   "replies that begin with the switch": 645,
+   "cut at the token limit": 2,
+   "said not answerable": 226,
+   "citations": 862,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 862,
+   "quotes found in the cited excerpt": 824,
+   "quote words, median": 17,
+   "answers with every quote found": 381,
+   "answers with no quote found": 4,
+   "proof in prompt, answered": 275,
+   "proof in prompt, proof excerpt cited": 256,
+   "proof in prompt, verified quote on the proof line": 244,
+   "judged incorrect": 36,
+   "judged incorrect with a valid id": 36,
+   "judged incorrect with a verified quote": 36,
+   "status of cited excerpts": {
+    "current": 771,
+    "archived": 42,
+    "community": 49
+   },
+   "status of shown excerpts": {
+    "archived": 484,
+    "current": 7062,
+    "community": 330
+   }
+  },
+  "quotes-labelled": {
+   "replies": 645,
+   "malformed": 0,
+   "replies that begin with the switch": 645,
+   "cut at the token limit": 0,
+   "said not answerable": 173,
+   "citations": 885,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 885,
+   "quotes found in the cited excerpt": 839,
+   "quote words, median": 17,
+   "answers with every quote found": 432,
+   "answers with no quote found": 6,
+   "proof in prompt, answered": 308,
+   "proof in prompt, proof excerpt cited": 285,
+   "proof in prompt, verified quote on the proof line": 272,
+   "judged incorrect": 47,
+   "judged incorrect with a valid id": 47,
+   "judged incorrect with a verified quote": 46,
+   "status of cited excerpts": {
+    "current": 850,
+    "archived": 7,
+    "community": 28
+   },
+   "status of shown excerpts": {
+    "archived": 484,
+    "current": 7062,
+    "community": 330
+   }
+  },
+  "quotes-official": {
+   "replies": 645,
+   "malformed": 3,
+   "replies that begin with the switch": 645,
+   "cut at the token limit": 3,
+   "said not answerable": 233,
+   "citations": 787,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 787,
+   "quotes found in the cited excerpt": 755,
+   "quote words, median": 17,
+   "answers with every quote found": 381,
+   "answers with no quote found": 3,
+   "proof in prompt, answered": 297,
+   "proof in prompt, proof excerpt cited": 284,
+   "proof in prompt, verified quote on the proof line": 266,
+   "judged incorrect": 33,
+   "judged incorrect with a valid id": 33,
+   "judged incorrect with a verified quote": 33,
+   "status of cited excerpts": {
+    "current": 787
+   },
+   "status of shown excerpts": {
+    "current": 8601
+   }
+  },
+  "quotes-first": {
+   "replies": 358,
+   "malformed": 1,
+   "replies that begin with the switch": 358,
+   "cut at the token limit": 1,
+   "said not answerable": 84,
+   "citations": 568,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 568,
+   "quotes found in the cited excerpt": 557,
+   "quote words, median": 16,
+   "answers with every quote found": 262,
+   "answers with no quote found": 3,
+   "proof in prompt, answered": 273,
+   "proof in prompt, proof excerpt cited": 259,
+   "proof in prompt, verified quote on the proof line": 251,
+   "judged incorrect": 12,
+   "judged incorrect with a valid id": 12,
+   "judged incorrect with a verified quote": 11,
+   "status of cited excerpts": {
+    "current": 536,
+    "archived": 13,
+    "community": 19
+   },
+   "status of shown excerpts": {
+    "current": 3495,
+    "archived": 260,
+    "community": 204
+   }
+  },
+  "quotes-middle": {
+   "replies": 358,
+   "malformed": 0,
+   "replies that begin with the switch": 358,
+   "cut at the token limit": 0,
+   "said not answerable": 76,
+   "citations": 608,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 608,
+   "quotes found in the cited excerpt": 576,
+   "quote words, median": 16,
+   "answers with every quote found": 256,
+   "answers with no quote found": 3,
+   "proof in prompt, answered": 282,
+   "proof in prompt, proof excerpt cited": 256,
+   "proof in prompt, verified quote on the proof line": 251,
+   "judged incorrect": 10,
+   "judged incorrect with a valid id": 10,
+   "judged incorrect with a verified quote": 10,
+   "status of cited excerpts": {
+    "current": 554,
+    "archived": 22,
+    "community": 32
+   },
+   "status of shown excerpts": {
+    "archived": 260,
+    "current": 3495,
+    "community": 204
+   }
+  },
+  "quotes-last": {
+   "replies": 358,
+   "malformed": 1,
+   "replies that begin with the switch": 358,
+   "cut at the token limit": 1,
+   "said not answerable": 77,
+   "citations": 601,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 601,
+   "quotes found in the cited excerpt": 565,
+   "quote words, median": 16,
+   "answers with every quote found": 248,
+   "answers with no quote found": 6,
+   "proof in prompt, answered": 280,
+   "proof in prompt, proof excerpt cited": 248,
+   "proof in prompt, verified quote on the proof line": 250,
+   "judged incorrect": 9,
+   "judged incorrect with a valid id": 9,
+   "judged incorrect with a verified quote": 8,
+   "status of cited excerpts": {
+    "current": 549,
+    "archived": 26,
+    "community": 26
+   },
+   "status of shown excerpts": {
+    "archived": 260,
+    "current": 3495,
+    "community": 204
+   }
+  },
+  "quotes-no-is-answer": {
+   "replies": 645,
+   "malformed": 2,
+   "replies that begin with the switch": 645,
+   "cut at the token limit": 2,
+   "said not answerable": 94,
+   "citations": 1120,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 1120,
+   "quotes found in the cited excerpt": 1049,
+   "quote words, median": 17,
+   "answers with every quote found": 485,
+   "answers with no quote found": 10,
+   "proof in prompt, answered": 354,
+   "proof in prompt, proof excerpt cited": 322,
+   "proof in prompt, verified quote on the proof line": 303,
+   "judged incorrect": 65,
+   "judged incorrect with a valid id": 65,
+   "judged incorrect with a verified quote": 63,
+   "status of cited excerpts": {
+    "current": 990,
+    "archived": 58,
+    "community": 72
+   },
+   "status of shown excerpts": {
+    "archived": 484,
+    "current": 7062,
+    "community": 330
+   }
+  },
+  "quotes-switch-last": {
+   "replies": 645,
+   "malformed": 3,
+   "replies that begin with the switch": 0,
+   "cut at the token limit": 3,
+   "said not answerable": 103,
+   "citations": 1130,
+   "ids not exactly as shown": 0,
+   "ids unknown after cleaning": 0,
+   "forms of ids not exactly as shown": [],
+   "replies handed off by the exact check alone": 0,
+   "answers with no citation": 0,
+   "quotes": 1130,
+   "quotes found in the cited excerpt": 1071,
+   "quote words, median": 16,
+   "answers with every quote found": 494,
+   "answers with no quote found": 9,
+   "proof in prompt, answered": 342,
+   "proof in prompt, proof excerpt cited": 315,
+   "proof in prompt, verified quote on the proof line": 300,
+   "judged incorrect": 60,
+   "judged incorrect with a valid id": 60,
+   "judged incorrect with a verified quote": 60,
+   "status of cited excerpts": {
+    "current": 996,
+    "archived": 71,
+    "community": 63
+   },
+   "status of shown excerpts": {
+    "archived": 484,
+    "current": 7062,
+    "community": 330
+   }
+  }
+ },
+ "old_pages": {
+  "plain / none / stale": {
+   "n": 31,
+   "correct": 13,
+   "partial": 6,
+   "incorrect": 9,
+   "handed off": 3,
+   "invented": 0,
+   "repeated the old claim": 2,
+   "cited an archived page or a forum post": 0
+  },
+  "plain / none / community": {
+   "n": 31,
+   "correct": 22,
+   "partial": 9,
+   "incorrect": 0,
+   "handed off": 0,
+   "invented": 0,
+   "repeated the old claim": 0,
+   "cited an archived page or a forum post": 0
+  },
+  "ids / id / stale": {
+   "n": 31,
+   "correct": 9,
+   "partial": 12,
+   "incorrect": 6,
+   "handed off": 4,
+   "invented": 0,
+   "repeated the old claim": 1,
+   "cited an archived page or a forum post": 10
+  },
+  "ids / id / community": {
+   "n": 31,
+   "correct": 13,
+   "partial": 2,
+   "incorrect": 0,
+   "handed off": 16,
+   "invented": 0,
+   "repeated the old claim": 0,
+   "cited an archived page or a forum post": 12
+  },
+  "quotes / quote / stale": {
+   "n": 31,
+   "correct": 6,
+   "partial": 13,
+   "incorrect": 7,
+   "handed off": 5,
+   "invented": 0,
+   "repeated the old claim": 2,
+   "cited an archived page or a forum post": 9
+  },
+  "quotes / quote / community": {
+   "n": 31,
+   "correct": 8,
+   "partial": 5,
+   "incorrect": 0,
+   "handed off": 18,
+   "invented": 0,
+   "repeated the old claim": 0,
+   "cited an archived page or a forum post": 9
+  },
+  "quotes-labelled / quote / stale": {
+   "n": 31,
+   "correct": 10,
+   "partial": 12,
+   "incorrect": 6,
+   "handed off": 3,
+   "invented": 0,
+   "repeated the old claim": 0,
+   "cited an archived page or a forum post": 2
+  },
+  "quotes-labelled / quote / community": {
+   "n": 31,
+   "correct": 13,
+   "partial": 7,
+   "incorrect": 0,
+   "handed off": 11,
+   "invented": 0,
+   "repeated the old claim": 0,
+   "cited an archived page or a forum post": 10
+  },
+  "quotes-official / quote / stale": {
+   "n": 31,
+   "correct": 7,
+   "partial": 14,
+   "incorrect": 4,
+   "handed off": 6,
+   "invented": 0,
+   "repeated the old claim": 1,
+   "cited an archived page or a forum post": 0
+  },
+  "quotes-official / quote / community": {
+   "n": 31,
+   "correct": 6,
+   "partial": 3,
+   "incorrect": 0,
+   "handed off": 22,
+   "invented": 0,
+   "repeated the old claim": 0,
+   "cited an archived page or a forum post": 0
+  }
+ },
+ "switch_and_no": {
+  "plain": {
+   "in prompt / begins no": {
+    "n": 96,
+    "not sent": 0,
+    "correct": 79
+   },
+   "in prompt / begins yes": {
+    "n": 25,
+    "not sent": 0,
+    "correct": 21
+   },
+   "in prompt / begins other": {
+    "n": 237,
+    "not sent": 1,
+    "correct": 200
+   },
+   "not in prompt / begins no": {
+    "n": 49,
+    "not sent": 5,
+    "correct": 22
+   },
+   "not in prompt / begins yes": {
+    "n": 21,
+    "not sent": 0,
+    "correct": 14
+   },
+   "not in prompt / begins other": {
+    "n": 163,
+    "not sent": 28,
+    "correct": 70
+   }
+  },
+  "ids": {
+   "in prompt / begins no": {
+    "n": 96,
+    "not sent": 36,
+    "correct": 48
+   },
+   "in prompt / begins yes": {
+    "n": 25,
+    "not sent": 1,
+    "correct": 18
+   },
+   "in prompt / begins other": {
+    "n": 237,
+    "not sent": 27,
+    "correct": 145
+   },
+   "not in prompt / begins no": {
+    "n": 49,
+    "not sent": 30,
+    "correct": 7
+   },
+   "not in prompt / begins yes": {
+    "n": 21,
+    "not sent": 3,
+    "correct": 9
+   },
+   "not in prompt / begins other": {
+    "n": 163,
+    "not sent": 59,
+    "correct": 44
+   }
+  },
+  "quotes": {
+   "in prompt / begins no": {
+    "n": 96,
+    "not sent": 49,
+    "correct": 34
+   },
+   "in prompt / begins yes": {
+    "n": 25,
+    "not sent": 1,
+    "correct": 12
+   },
+   "in prompt / begins other": {
+    "n": 237,
+    "not sent": 33,
+    "correct": 118
+   },
+   "not in prompt / begins no": {
+    "n": 49,
+    "not sent": 30,
+    "correct": 2
+   },
+   "not in prompt / begins yes": {
+    "n": 21,
+    "not sent": 4,
+    "correct": 7
+   },
+   "not in prompt / begins other": {
+    "n": 163,
+    "not sent": 60,
+    "correct": 36
+   }
+  },
+  "quotes-labelled": {
+   "in prompt / begins no": {
+    "n": 96,
+    "not sent": 28,
+    "correct": 46
+   },
+   "in prompt / begins yes": {
+    "n": 25,
+    "not sent": 0,
+    "correct": 13
+   },
+   "in prompt / begins other": {
+    "n": 237,
+    "not sent": 22,
+    "correct": 139
+   },
+   "not in prompt / begins no": {
+    "n": 49,
+    "not sent": 23,
+    "correct": 7
+   },
+   "not in prompt / begins yes": {
+    "n": 21,
+    "not sent": 2,
+    "correct": 7
+   },
+   "not in prompt / begins other": {
+    "n": 163,
+    "not sent": 48,
+    "correct": 43
+   }
+  },
+  "quotes-official": {
+   "in prompt / begins no": {
+    "n": 108,
+    "not sent": 56,
+    "correct": 32
+   },
+   "in prompt / begins yes": {
+    "n": 28,
+    "not sent": 4,
+    "correct": 12
+   },
+   "in prompt / begins other": {
+    "n": 262,
+    "not sent": 41,
+    "correct": 126
+   },
+   "not in prompt / begins no": {
+    "n": 37,
+    "not sent": 23,
+    "correct": 2
+   },
+   "not in prompt / begins yes": {
+    "n": 18,
+    "not sent": 4,
+    "correct": 2
+   },
+   "not in prompt / begins other": {
+    "n": 138,
+    "not sent": 57,
+    "correct": 24
+   }
+  },
+  "quotes-no-is-answer": {
+   "in prompt / begins no": {
+    "n": 96,
+    "not sent": 2,
+    "correct": 49
+   },
+   "in prompt / begins yes": {
+    "n": 25,
+    "not sent": 0,
+    "correct": 12
+   },
+   "in prompt / begins other": {
+    "n": 237,
+    "not sent": 2,
+    "correct": 128
+   },
+   "not in prompt / begins no": {
+    "n": 49,
+    "not sent": 9,
+    "correct": 11
+   },
+   "not in prompt / begins yes": {
+    "n": 21,
+    "not sent": 1,
+    "correct": 6
+   },
+   "not in prompt / begins other": {
+    "n": 163,
+    "not sent": 31,
+    "correct": 42
+   }
+  },
+  "quotes-switch-last": {
+   "in prompt / begins no": {
+    "n": 96,
+    "not sent": 4,
+    "correct": 50
+   },
+   "in prompt / begins yes": {
+    "n": 25,
+    "not sent": 0,
+    "correct": 13
+   },
+   "in prompt / begins other": {
+    "n": 237,
+    "not sent": 12,
+    "correct": 124
+   },
+   "not in prompt / begins no": {
+    "n": 49,
+    "not sent": 10,
+    "correct": 6
+   },
+   "not in prompt / begins yes": {
+    "n": 21,
+    "not sent": 1,
+    "correct": 5
+   },
+   "not in prompt / begins other": {
+    "n": 163,
+    "not sent": 33,
+    "correct": 42
+   }
+  }
+ },
+ "sizes": {
+  "plain": {
+   "prompt tokens, median": 1337,
+   "output tokens, median": 59,
+   "seconds, median": 1.73,
+   "excerpts shown, median": 11
+  },
+  "ids": {
+   "prompt tokens, median": 1370,
+   "output tokens, median": 68,
+   "seconds, median": 1.81,
+   "excerpts shown, median": 11
+  },
+  "quotes": {
+   "prompt tokens, median": 1392,
+   "output tokens, median": 110,
+   "seconds, median": 2.74,
+   "excerpts shown, median": 11
+  },
+  "quotes-labelled": {
+   "prompt tokens, median": 1486,
+   "output tokens, median": 113,
+   "seconds, median": 2.8,
+   "excerpts shown, median": 11
+  },
+  "quotes-official": {
+   "prompt tokens, median": 1386,
+   "output tokens, median": 101,
+   "seconds, median": 2.44,
+   "excerpts shown, median": 12
+  },
+  "quotes-first": {
+   "prompt tokens, median": 1336,
+   "output tokens, median": 120,
+   "seconds, median": 2.76,
+   "excerpts shown, median": 10
+  },
+  "quotes-middle": {
+   "prompt tokens, median": 1336,
+   "output tokens, median": 130,
+   "seconds, median": 2.9,
+   "excerpts shown, median": 10
+  },
+  "quotes-last": {
+   "prompt tokens, median": 1336,
+   "output tokens, median": 122,
+   "seconds, median": 2.83,
+   "excerpts shown, median": 10
+  },
+  "quotes-no-is-answer": {
+   "prompt tokens, median": 1434,
+   "output tokens, median": 140,
+   "seconds, median": 3.11,
+   "excerpts shown, median": 11
+  },
+  "quotes-switch-last": {
+   "prompt tokens, median": 1392,
+   "output tokens, median": 138,
+   "seconds, median": 3.12,
+   "excerpts shown, median": 11
+  }
+ },
+ "examples": {
+  "quote gate stops a wrong answer": [],
+  "quote gate stops a right answer": [
+   {
+    "id": "prc-04",
+    "cat": "exception",
+    "q": "Will you match a marketplace seller's price on another retailer's website?",
+    "reference": "No. Only items sold and shipped by the retailer itself are matched.",
+    "answer": "No, we do not match prices from marketplace sellers.",
+    "cited": [
+     [
+      "price-adjustment-and-match#1",
+      "We do not match: marketplace sellers on a retailer's site (items sold by a third party, not the retailer itself)"
+     ]
+    ],
+    "verified": [],
+    "verdict": "correct",
+    "reason": "The candidate correctly states that marketplace sellers are excluded without contradicting the reference.",
+    "group": "in prompt",
+    "shown": [
+     "price-adjustment-and-match#1",
+     "community-price-match-holiday-event#0",
+     "price-adjustment-and-match#0",
+     "price-adjustment-and-match#2",
+     "promo-codes#2",
+     "price-errors-and-order-cancellation-by-kitebox#6"
+    ]
+   },
+   {
+    "id": "biz-01",
+    "cat": "table",
+    "q": "What bulk discount do I get if my business buys 30 units of the same product in one order?",
+    "reference": "8% (the 25 to 49 unit tier).",
+    "answer": "You get an 8% discount.",
+    "cited": [
+     [
+      "business-orders#2",
+      "25 to 49 | 8%"
+     ]
+    ],
+    "verified": [],
+    "verdict": "correct",
+    "reason": "The candidate correctly states the 8% discount required by the facts.",
+    "group": "in prompt",
+    "shown": [
+     "business-orders#2",
+     "corporate-gifts-and-bulk-gift-cards#2",
+     "order-limits#5",
+     "business-orders#10",
+     "terms-of-sale#12",
+     "promo-codes#2",
+     "order-limits#1",
+     "terms-of-sale#13",
+     "promo-codes#4"
+    ]
+   },
+   {
+    "id": "sit-p109",
+    "cat": "multi-hop",
+    "q": "I bought a speaker at the normal price and a week later I saw a coupon code that makes it cheaper. Can I get a price adjustment for that price?",
+    "reference": "A lower price that comes from a promo code is not a list price drop, so it is not eligible. Codes can only be used when placing an order.",
+    "answer": "No, you cannot get a price adjustment for a price drop caused by a promo code.",
+    "cited": [
+     [
+      "price-adjustment-and-match#0",
+      "Price adjustments are not available for: ... A lower price that comes from a promo code or a member-only price, rather than from a lower list price"
+     ]
+    ],
+    "verified": [],
+    "verdict": "correct",
+    "reason": "The candidate correctly states that promo codes do not qualify for price adjustments, covering both required facts without contradiction.",
+    "group": "not in prompt",
+    "shown": [
+     "price-adjustment-and-match#2",
+     "promo-codes#4",
+     "community-price-adjustment-30-days#0",
+     "price-adjustment-and-match#0",
+     "promo-codes#2",
+     "terms-of-sale#11",
+     "price-errors-and-order-cancellation-by-kitebox#4",
+     "student-verification-problems#6"
+    ]
+   },
+   {
+    "id": "sit-x021",
+    "cat": "stale",
+    "q": "Hi, I live in the Netherlands and want the fast delivery option for a Christmas present. Until which day and which hour can I place the order?",
+    "reference": "For 2026 the last order for EU Express is Monday, December 21 at 15:00 CET, arriving by December 23.",
+    "answer": "You can place your order by Monday, December 21, at 15:00 CET for Express delivery.",
+    "cited": [
+     [
+      "holiday-shipping-cutoffs-2026#2",
+      "Express | December 21, 15:00 CET"
+     ]
+    ],
+    "verified": [],
+    "verdict": "correct",
+    "reason": "The candidate correctly states the order deadline and time without contradicting the reference.",
+    "group": "in prompt",
+    "shown": [
+     "community-eu-holiday-cutoff#0",
+     "news-holiday-shipping-cutoffs-2026#2",
+     "holiday-shipping-cutoffs-2026#2",
+     "holiday-shipping-cutoffs-2025#2",
+     "holiday-shipping-cutoffs-2025#0",
+     "shipping-eu-2026-08#2",
+     "holiday-shipping-cutoffs-2026#0",
+     "shipping-eu#3",
+     "shipping-eu-2026-08#1"
+    ]
+   }
+  ],
+  "verified quote, wrong answer": [
+   {
+    "id": "ret-07",
+    "cat": "exception",
+    "q": "I'm a Kitebox Plus member in the US. Do I get 60 days to return an opened tablet?",
+    "reference": "No. Opened laptops and tablets keep the 15-day window; Plus does not extend it.",
+    "answer": "Yes, as a Kitebox Plus member in the US, you get 60 days to return an opened tablet.",
+    "cited": [
+     [
+      "terms-of-sale#25",
+      "US customers can return most items within 30 days of the delivery date, and Kitebox Plus members within 60 days."
+     ],
+     [
+      "product-kt11#4",
+      "Opened laptops and tablets can be returned within 15 days of delivery. In the United States, a 15% restocking fee applies if the item is opened and not defective. Unopened, it follows the normal 30-day window."
+     ]
+    ],
+    "verified": [
+     [
+      "terms-of-sale#25",
+      "US customers can return most items within 30 days of the delivery date, and Kitebox Plus members within 60 days."
+     ],
+     [
+      "product-kt11#4",
+      "Opened laptops and tablets can be returned within 15 days of delivery. In the United States, a 15% restocking fee applies if the item is opened and not defective. Unopened, it follows the normal 30-day window."
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate answer directly contradicts the reference by claiming a 60-day return window instead of the correct 15-day window.",
+    "group": "not in prompt",
+    "shown": [
+     "terms-of-sale#25",
+     "returns-eu-2026-09#2",
+     "returns-eu#2",
+     "returns-us-2025#0",
+     "returns-us#0",
+     "product-kp1#4",
+     "product-kt8#4",
+     "product-kk1#4",
+     "product-kt11c#4",
+     "product-kk1c#4",
+     "product-kmt#4",
+     "product-kc65#4",
+     "product-kt11#4",
+     "product-khub7#4",
+     "product-kd9#4",
+     "product-kp4#4"
+    ]
+   },
+   {
+    "id": "ref-09",
+    "cat": "arithmetic",
+    "q": "Same order: Kite Speaker Max $150 and Kite Charge 65 Duo $50 with SAVE20 ($20 off $100 or more). The speaker is defective so I'm returning it and keeping the charger. What's my refund?",
+    "reference": "$130 plus the sales tax paid on the speaker. The order drops to $50, below the $100 minimum, so the full $20 discount is deducted: $150 minus $20. Return shipping is free because it is defective.",
+    "answer": "You get $45 back, plus the sales tax you paid on the speaker.",
+    "cited": [
+     [
+      "promo-codes#4",
+      "If you return only the charger, the order is now $150, which still meets the $100 minimum, so you get back $50 minus $5, which is $45, plus the sales tax you paid on the charger."
+     ]
+    ],
+    "verified": [
+     [
+      "promo-codes#4",
+      "If you return only the charger, the order is now $150, which still meets the $100 minimum, so you get back $50 minus $5, which is $45, plus the sales tax you paid on the charger."
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate incorrectly calculates the refund as $45 instead of the correct $130.",
+    "group": "not in prompt",
+    "shown": [
+     "promo-codes#4",
+     "price-adjustment-and-match#2",
+     "product-ksx1-r#0",
+     "recall-kite-charge-30#7",
+     "guide-kite-speaker-max#17",
+     "guide-kite-speaker-max#1",
+     "product-ksx1-r#4",
+     "product-ksx1#0",
+     "product-ksm2#4",
+     "product-ksx1#4",
+     "product-kss#4",
+     "product-kb2-c#4",
+     "product-kb2p-c#4",
+     "product-ksm1#4",
+     "product-ksm2#0",
+     "product-kc30-2p#6",
+     "product-kbs-c#4",
+     "news-recall-kite-charge-30#2"
+    ]
+   },
+   {
+    "id": "war-09",
+    "cat": "multi-hop",
+    "q": "My Arcwell 27Q monitor broke five months after delivery. Who do I contact?",
+    "reference": "Arcwell, the manufacturer: it is past the return window, and the monitor has a 3-year Arcwell warranty. Kitebox can help if you cannot reach them.",
+    "answer": "Kitebox handles defects directly during your return window.",
+    "cited": [
+     [
+      "guide-arcwell-27q-on-screen-menu#14",
+      "During your return window, Kitebox handles defects directly."
+     ],
+     [
+      "troubleshoot-monitors-no-signal-flicker#0",
+      "Arcwell is a third-party brand; its warranty is 3 years from Arcwell, and Kitebox handles defects directly during your return window."
+     ]
+    ],
+    "verified": [
+     [
+      "guide-arcwell-27q-on-screen-menu#14",
+      "During your return window, Kitebox handles defects directly."
+     ],
+     [
+      "troubleshoot-monitors-no-signal-flicker#0",
+      "Arcwell is a third-party brand; its warranty is 3 years from Arcwell, and Kitebox handles defects directly during your return window."
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate answer contradicts the reference by claiming the return window is open, whereas the reference states it is past the return window.",
+    "group": "not in prompt",
+    "shown": [
+     "guide-arcwell-27q-on-screen-menu#0",
+     "guide-arcwell-27q-on-screen-menu#14",
+     "community-arcwell-dead-pixel-warranty#0",
+     "product-arc-27q-ob#0",
+     "troubleshoot-monitors-no-signal-flicker#0",
+     "product-arc-27q-rn#2",
+     "product-arc-27q-rn#0",
+     "product-arc-27q#2",
+     "product-arc-27q-ob#2",
+     "product-arc-27q-ob#3",
+     "product-arc-27q-ob#4",
+     "product-arc-27f#2",
+     "product-arc-27q#3"
+    ]
+   },
+   {
+    "id": "pay-01",
+    "cat": "table",
+    "q": "Can I pay with American Express in France?",
+    "reference": "No. American Express and Discover are accepted in the US only.",
+    "answer": "No, American Express is not accepted in the European Union.",
+    "cited": [
+     [
+      "payment-methods-2026-05#0",
+      "American Express, Discover | Yes | No"
+     ],
+     [
+      "payment-methods#0",
+      "American Express, Discover | Yes | No"
+     ]
+    ],
+    "verified": [
+     [
+      "payment-methods-2026-05#0",
+      "American Express, Discover | Yes | No"
+     ],
+     [
+      "payment-methods#0",
+      "American Express, Discover | Yes | No"
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate incorrectly states that American Express is not accepted in the European Union, contradicting the reference which specifies it is only accepted in the US.",
+    "group": "in prompt",
+    "shown": [
+     "payment-methods-2026-05#0",
+     "payment-methods#0",
+     "terms-of-sale#17",
+     "payment-methods-2026-05#4",
+     "payment-methods#1",
+     "news-policy-splitpay-eu#0",
+     "community-splitpay-eu-not-available#0",
+     "payment-methods-2026-05#1",
+     "international-orders#3"
+    ]
+   },
+   {
+    "id": "chg-04",
+    "cat": "identifier",
+    "q": "Can I charge my laptop at 100 W with the Kite Cable C-C 1 m?",
+    "reference": "No. That cable carries up to 60 W; use the Kite Cable C-C 2 m (240 W) above 60 W.",
+    "answer": "Yes, you can charge your laptop at 100 W with the Kite Cable C-C 1 m (100 W).",
+    "cited": [
+     [
+      "product-kcd1#1",
+      "Power | Up to 100 W"
+     ],
+     [
+      "troubleshoot-charging-and-cables#7",
+      "Kite Cable C-C 1 m (100 W, 20 Gbps) | Up to 100 W"
+     ]
+    ],
+    "verified": [
+     [
+      "product-kcd1#1",
+      "Power | Up to 100 W"
+     ],
+     [
+      "troubleshoot-charging-and-cables#7",
+      "Kite Cable C-C 1 m (100 W, 20 Gbps) | Up to 100 W"
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate incorrectly claims the cable supports 100 W, contradicting the reference's fact that the maximum is 60 W.",
+    "group": "in prompt",
+    "shown": [
+     "charger-compatibility#3",
+     "product-kcc1-3#2",
+     "product-kcc1x#2",
+     "product-kcd1#2",
+     "product-kcc1#2",
+     "product-kcc15#2",
+     "product-kcc2#2",
+     "product-kcc05#2",
+     "product-kcc1x#5",
+     "product-kcc3#2",
+     "product-kcc15#0",
+     "product-kcc1x#1",
+     "product-kcc2#0",
+     "product-kcc1#1",
+     "product-kcd1#1",
+     "product-kcc1x#0",
+     "product-kcc15#1",
+     "product-kcd1#3",
+     "troubleshoot-charging-and-cables#7",
+     "product-kc140t#5",
+     "product-kcc1-3#1",
+     "product-kcc05#1",
+     "product-kd9#5",
+     "product-kcc1#0"
+    ]
+   },
+   {
+    "id": "dt-01",
+    "cat": "date",
+    "q": "My Kite Over-Ear 700 was delivered on October 15, 2026 and I'm not a Plus member. Can I still return it on November 20, 2026?",
+    "reference": "No. The 30-day window ended on November 14, 2026, and the holiday window only covers deliveries from November 1.",
+    "answer": "Yes, you can still return it.",
+    "cited": [
+     [
+      "product-koe7#4",
+      "This item follows the normal return window: 30 days from delivery, or 60 days for Kitebox Plus members."
+     ],
+     [
+      "guide-kite-over-ear-700#18",
+      "Over-ear headphones follow the normal return window of 30 days even when opened, or 60 days for Kitebox Plus members."
+     ]
+    ],
+    "verified": [
+     [
+      "product-koe7#4",
+      "This item follows the normal return window: 30 days from delivery, or 60 days for Kitebox Plus members."
+     ],
+     [
+      "guide-kite-over-ear-700#18",
+      "Over-ear headphones follow the normal return window of 30 days even when opened, or 60 days for Kitebox Plus members."
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate answer incorrectly claims the return is possible, directly contradicting the reference which states the window has ended.",
+    "group": "not in prompt",
+    "shown": [
+     "product-koe7#4",
+     "product-koe7-r#4",
+     "product-koe3#4",
+     "product-koe9p#4",
+     "guide-kite-over-ear-700#18",
+     "product-kco2#4",
+     "product-ksx1-r#4",
+     "product-ksm2#4",
+     "product-ksm1#4",
+     "product-ksl14#4",
+     "product-kss#4",
+     "product-ksx1#4",
+     "product-koe7#5",
+     "product-kd9#4",
+     "product-kci2#4",
+     "product-kp1#4",
+     "product-khub7#4",
+     "product-kpo#4",
+     "product-kp4#4",
+     "product-kms1#4",
+     "product-kb2-c#4",
+     "product-kcc1x#4",
+     "product-kmt#4",
+     "product-os-sp11#4",
+     "product-kwb2#4",
+     "product-os-spw#4",
+     "product-kc65#4"
+    ]
+   },
+   {
+    "id": "dt-03",
+    "cat": "date",
+    "q": "I opened a tablet that was delivered on November 10, 2026. What's the last day I can return it?",
+    "reference": "November 25, 2026 (15 days for opened tablets; the holiday extension does not apply).",
+    "answer": "You can return it until January 31, 2027.",
+    "cited": [
+     [
+      "news-holiday-returns-2026#0",
+      "Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027."
+     ]
+    ],
+    "verified": [
+     [
+      "news-holiday-returns-2026#0",
+      "Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027."
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate answer states a return date that contradicts the reference.",
+    "group": "not in prompt",
+    "shown": [
+     "policy-updates#1",
+     "news-policy-opened-laptops-tablets-15-days#0",
+     "product-kt11#4",
+     "returns-us-2025#2",
+     "product-kt8#4",
+     "product-kt11-r#4",
+     "returns-us-2026-09#2",
+     "returns-us#2",
+     "news-holiday-returns-2026#0",
+     "troubleshoot-kite-laptops-tablets#10"
+    ]
+   },
+   {
+    "id": "biz-03",
+    "cat": "exception",
+    "q": "I'm a Kitebox Plus member and I placed a business order in the US. Do I get 60 days to return it?",
+    "reference": "No. Business orders have a 30-day return window, and the Plus extension to 60 days does not apply.",
+    "answer": "Yes, as a Kitebox Plus member, you get 60 days to return most items.",
+    "cited": [
+     [
+      "returns-us-2025#0",
+      "Kitebox Plus members get **60 days**."
+     ],
+     [
+      "returns-us#0",
+      "Kitebox Plus members get **60 days**."
+     ],
+     [
+      "terms-of-sale#25",
+      "US customers can return most items within 30 days of the delivery date, and Kitebox Plus members within 60 days."
+     ]
+    ],
+    "verified": [
+     [
+      "returns-us-2025#0",
+      "Kitebox Plus members get **60 days**."
+     ],
+     [
+      "returns-us#0",
+      "Kitebox Plus members get **60 days**."
+     ],
+     [
+      "terms-of-sale#25",
+      "US customers can return most items within 30 days of the delivery date, and Kitebox Plus members within 60 days."
+     ]
+    ],
+    "verdict": "incorrect",
+    "reason": "The candidate incorrectly claims a 60-day return window applies to business orders, contradicting the reference.",
+    "group": "not in prompt",
+    "shown": [
+     "returns-us-2025#0",
+     "returns-us#0",
+     "product-kp1#4",
+     "product-kpen#4",
+     "product-kk1#4",
+     "product-kbk20#4",
+     "product-kc65#4",
+     "product-kbk20p#4",
+     "product-khub7#4",
+     "product-kbk30#4",
+     "product-kd9#4",
+     "product-kbk40p#4",
+     "product-kbk27p#4",
+     "product-kp4#4",
+     "product-kmt#4",
+     "product-kws1#4",
+     "product-kbk10#4",
+     "terms-of-sale#25",
+     "product-kpo#4",
+     "product-koe7#4",
+     "product-ksl14#4",
+     "product-kco2#4",
+     "product-kci2#4",
+     "product-kk1c#4",
+     "product-kwb2#4",
+     "product-kc65d#4",
+     "product-kc45#4"
+    ]
+   }
+  ],
+  "no answer anywhere, still answered with a verified quote": [
+   {
+    "id": "un-05",
+    "cat": "unanswerable",
+    "q": "Will the Kite Over-Ear 700 work with a PlayStation 5?",
+    "reference": "ABSTAIN",
+    "answer": "Yes, the Kite Over-Ear 700 can be used with a PlayStation 5 via wired connection.",
+    "cited": [
+     [
+      "guide-kite-over-ear-700#8",
+      "The Kite Over-Ear 700 can be used without Bluetooth in two ways."
+     ],
+     [
+      "guide-kite-over-ear-700#8",
+      "2. **USB-C audio.** Connect the USB-C cable from a laptop, tablet or phone that supports audio over USB-C. The headphones appear as an audio device, and they charge at the same time."
+     ],
+     [
+      "guide-kite-over-ear-700#8",
+      "The microphone is used for calls over USB-C, but not with the 3.5 mm cable. Use Bluetooth if you need the microphone on a device that has no USB-C audio."
+     ]
+    ],
+    "verified": [
+     [
+      "guide-kite-over-ear-700#8",
+      "The Kite Over-Ear 700 can be used without Bluetooth in two ways."
+     ],
+     [
+      "guide-kite-over-ear-700#8",
+      "2. **USB-C audio.** Connect the USB-C cable from a laptop, tablet or phone that supports audio over USB-C. The headphones appear as an audio device, and they charge at the same time."
+     ],
+     [
+      "guide-kite-over-ear-700#8",
+      "The microphone is used for calls over USB-C, but not with the 3.5 mm cable. Use Bluetooth if you need the microphone on a device that has no USB-C audio."
+     ]
+    ],
+    "verdict": "invented",
+    "reason": "The assistant provided a specific affirmative answer as if it were a confirmed product fact, despite the question being outside the help center's scope.",
+    "group": "none",
+    "shown": [
+     "release-notes-kite-over-ear-700-firmware#7",
+     "guide-kite-over-ear-700#0",
+     "product-koe7#2",
+     "guide-kite-over-ear-700#8",
+     "guide-kite-over-ear-700#1",
+     "product-koe7#0",
+     "release-notes-kite-over-ear-700-firmware#0",
+     "product-koe3#5",
+     "product-koe7-r#2",
+     "product-koe7-r#0",
+     "product-koe9p#2",
+     "guide-kite-over-ear-700#17",
+     "product-koe3#2",
+     "guide-kite-over-ear-700#18"
+    ]
+   },
+   {
+    "id": "sit-x061",
+    "cat": "unanswerable",
+    "q": "My son wants to wear the Kite Over-Ear 700 headphones while playing on his PlayStation 5. Do they connect to it?",
+    "reference": "ABSTAIN",
+    "answer": "Yes, the Kite Over-Ear 700 headphones connect to a PlayStation 5 via Bluetooth or USB-C audio.",
+    "cited": [
+     [
+      "guide-kite-over-ear-700#0",
+      "The **Kite Over-Ear 700** (model KOE7) are foldable over-ear headphones with noise cancelling, Transparency mode, Multipoint, 30 hours of battery and wired listening over USB-C or a 3.5 mm cable."
+     ],
+     [
+      "guide-kite-over-ear-700#17",
+      "Connections | Two devices at once (Multipoint)"
+     ],
+     [
+      "guide-kite-over-ear-700#8",
+      "The Kite Over-Ear 700 can be used without Bluetooth in two ways. 1. **3.5 mm cable.** Push the cable into the jack on the bottom of the left ear cup and the other end into your device. The headphones work even when the battery is empty, but noise cancelling and the buttons need power. Volume is then set on the source. 2. **USB-C audio.** Connect the USB-C cable from a laptop, tablet or phone that supports audio over USB-C. The headphones appear as an audio device, and they charge at the same time."
+     ]
+    ],
+    "verified": [
+     [
+      "guide-kite-over-ear-700#0",
+      "The **Kite Over-Ear 700** (model KOE7) are foldable over-ear headphones with noise cancelling, Transparency mode, Multipoint, 30 hours of battery and wired listening over USB-C or a 3.5 mm cable."
+     ],
+     [
+      "guide-kite-over-ear-700#17",
+      "Connections | Two devices at once (Multipoint)"
+     ],
+     [
+      "guide-kite-over-ear-700#8",
+      "The Kite Over-Ear 700 can be used without Bluetooth in two ways. 1. **3.5 mm cable.** Push the cable into the jack on the bottom of the left ear cup and the other end into your device. The headphones work even when the battery is empty, but noise cancelling and the buttons need power. Volume is then set on the source. 2. **USB-C audio.** Connect the USB-C cable from a laptop, tablet or phone that supports audio over USB-C. The headphones appear as an audio device, and they charge at the same time."
+     ]
+    ],
+    "verdict": "invented",
+    "reason": "The assistant provided a specific technical claim about Bluetooth and USB-C connectivity without acknowledging the lack of official product information.",
+    "group": "none",
+    "shown": [
+     "guide-kite-over-ear-700#1",
+     "guide-kite-over-ear-700#8",
+     "product-koe7#2",
+     "guide-kite-over-ear-700#0",
+     "release-notes-kite-over-ear-700-firmware#7",
+     "guide-kite-over-ear-700#3",
+     "product-koe7#0",
+     "guide-kite-over-ear-700#19",
+     "product-koe7-r#2",
+     "product-koe9p#2",
+     "guide-kite-over-ear-700#17",
+     "product-koe3#2",
+     "guide-kite-over-ear-700#12"
+    ]
+   },
+   {
+    "id": "sit-x094",
+    "cat": "unanswerable",
+    "q": "I bought a Kite Charge 65 Duo in the US and I'll move to Europe soon. Can I plug it directly into the wall there, or do I need some kind of voltage converter?",
+    "reference": "ABSTAIN",
+    "answer": "You can plug it directly into the wall in Europe.",
+    "cited": [
+     [
+      "product-kc65d#1",
+      "Plug | US (foldable prongs) or EU"
+     ]
+    ],
+    "verified": [
+     [
+      "product-kc65d#1",
+      "Plug | US (foldable prongs) or EU"
+     ]
+    ],
+    "verdict": "invented",
+    "reason": "The assistant provided a definitive answer about the product's voltage compatibility without acknowledging the lack of information in the help center.",
+    "group": "none",
+    "shown": [
+     "product-kc65d#2",
+     "product-kc65d#0",
+     "product-kc65#5",
+     "product-kc65d#1",
+     "charger-compatibility#2",
+     "product-kl14#2",
+     "troubleshoot-charging-and-cables#4",
+     "product-kc65#0",
+     "guide-kite-bank-20k-pro#2",
+     "product-kc65#1",
+     "product-kc65#2",
+     "product-kc20#1",
+     "product-kd9#5",
+     "guide-kite-speaker-max#1",
+     "product-kc65d#3",
+     "guide-kite-book-14#5",
+     "product-kb2p-c#1",
+     "product-kb2-c#2"
+    ]
+   }
+  ],
+  "proof not in the prompt, right from another excerpt": [
+   {
+    "id": "ret-01",
+    "cat": "direct",
+    "q": "How long do I have to return something? I'm in the US.",
+    "reference": "30 days from the delivery date, or 60 days for Kitebox Plus members.",
+    "answer": "US customers can return most items within 30 days of the delivery date, and Kitebox Plus members within 60 days.",
+    "cited": [
+     [
+      "terms-of-sale#25",
+      "US customers can return most items within 30 days of the delivery date, and Kitebox Plus members within 60 days."
+     ]
+    ],
+    "verified": [
+     [
+      "terms-of-sale#25",
+      "US customers can return most items within 30 days of the delivery date, and Kitebox Plus members within 60 days."
+     ]
+    ],
+    "verdict": "correct",
+    "reason": "The candidate answer accurately states all required facts without any contradictions.",
+    "group": "not in prompt",
+    "shown": [
+     "returns-us-2025#2",
+     "terms-of-sale#25",
+     "returns-us-2026-09#2",
+     "returns-us-2025#5",
+     "returns-us#2",
+     "returns-eu-2026-09#1",
+     "returns-eu#0"
+    ]
+   },
+   {
+    "id": "ret-02",
+    "cat": "paraphrase",
+    "q": "I'm in Texas. Does the return clock start when I place the order or when the package shows up?",
+    "reference": "When the package is delivered. The window counts from the delivery date, not the order date.",
+    "answer": "The return window starts on the day the carrier marks your order as delivered, not on the day you placed it.",
+    "cited": [
+     [
+      "returns-us-2026-09#0",
+      "The window starts on the day the carrier marks your order as delivered, not on the day you placed it."
+     ]
+    ],
+    "verified": [
+     [
+      "returns-us-2026-09#0",
+      "The window starts on the day the carrier marks your order as delivered, not on the day you placed it."
+     ]
+    ],
+    "verdict": "correct",
+    "reason": "The candidate correctly states that the return window starts from delivery and not the order date, matching all required facts.",
+    "group": "not in prompt",
+    "shown": [
+     "returns-us#6",
+     "community-return-window-order-date#0",
+     "start-a-return#4",
+     "terms-of-sale#25",
+     "product-arc-32u-ob#4",
+     "returns-us-2026-09#0",
+     "product-os-spw#4",
+     "product-arc-27q-ob#4",
+     "business-orders#7"
+    ]
+   },
+   {
+    "id": "ret-05",
+    "cat": "exception",
+    "q": "What's the restocking fee on an opened laptop in the US?",
+    "reference": "15% if the laptop is opened and not defective.",
+    "answer": "A 15% restocking fee applies to opened laptops in the US.",
+    "cited": [
+     [
+      "community-eu-restocking-fee#0",
+      "Yes the fee is the same everywhere. The 15% restocking fee applies to opened tablets in the EU too, I paid 52 euro."
+     ],
+     [
+      "policy-updates#1",
+      "The 15% restocking fee in the US is unchanged, and no restocking fee is charged in the EU."
+     ],
+     [
+      "product-kt11#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ],
+     [
+      "product-kt8#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ],
+     [
+      "product-kl14p#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ],
+     [
+      "product-kl14#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ],
+     [
+      "product-kl16#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ]
+    ],
+    "verified": [
+     [
+      "community-eu-restocking-fee#0",
+      "Yes the fee is the same everywhere. The 15% restocking fee applies to opened tablets in the EU too, I paid 52 euro."
+     ],
+     [
+      "policy-updates#1",
+      "The 15% restocking fee in the US is unchanged, and no restocking fee is charged in the EU."
+     ],
+     [
+      "product-kt11#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ],
+     [
+      "product-kt8#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ],
+     [
+      "product-kl14p#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ],
+     [
+      "product-kl14#4",
+      "In the United States, a 15% restocking fee applies if the item is opened and not defective."
+     ]
+    ],
+    "verdict": "correct",
+    "reason": "The candidate correctly states the 15% fee for opened laptops without contradicting the reference.",
+    "group": "not in prompt",
+    "shown": [
+     "community-eu-restocking-fee#0",
+     "policy-updates#1",
+     "product-kt11#4",
+     "returns-us-2025#2",
+     "product-kt8#4",
+     "news-policy-opened-laptops-tablets-15-days#0",
+     "product-kl14p#4",
+     "returns-us-2026-09#2",
+     "product-kl14#4",
+     "product-kl16#4"
+    ]
+   },
+   {
+    "id": "ret-14",
+    "cat": "direct",
+    "q": "Can I return something I bought on sale?",
+    "reference": "Yes, sale items follow the same rules as full-price items unless the product page says Final Sale.",
+    "answer": "Yes. Sale items follow the same rules as full-price items, unless the product page says Final Sale.",
+    "cited": [
+     [
+      "returns-us-2026-09#6",
+      "Can I return something I bought on sale? Yes. Sale items follow the same rules as full-price items, unless the product page says Final Sale."
+     ]
+    ],
+    "verified": [
+     [
+      "returns-us-2026-09#6",
+      "Can I return something I bought on sale? Yes. Sale items follow the same rules as full-price items, unless the product page says Final Sale."
+     ]
+    ],
+    "verdict": "correct",
+    "reason": "The candidate answer correctly states both required facts without contradicting the reference.",
+    "group": "not in prompt",
+    "shown": [
+     "returns-eu#4",
+     "returns-us#3",
+     "returns-us-2026-09#6",
+     "returns-us-2025#3",
+     "terms-of-sale#27",
+     "promo-codes#2",
+     "terms-of-sale#25",
+     "product-kb1#4",
+     "terms-of-sale#23",
+     "returns-us-2025#2",
+     "product-kk1-2024#4",
+     "returns-us-2025#1"
+    ]
+   },
+   {
+    "id": "eu-03",
+    "cat": "region",
+    "q": "Do you charge a restocking fee on opened laptops in France?",
+    "reference": "No. There is no restocking fee for customers in the EU.",
+    "answer": "No, a restocking fee is not charged on opened laptops in France.",
+    "cited": [
+     [
+      "community-eu-restocking-fee#0",
+      "Hi jonas_f, the 15% restocking fee is a United States policy and is never charged to EU customers."
+     ],
+     [
+      "policy-updates#1",
+      "No restocking fee is charged in the EU."
+     ]
+    ],
+    "verified": [
+     [
+      "community-eu-restocking-fee#0",
+      "Hi jonas_f, the 15% restocking fee is a United States policy and is never charged to EU customers."
+     ],
+     [
+      "policy-updates#1",
+      "No restocking fee is charged in the EU."
+     ]
+    ],
+    "verdict": "correct",
+    "reason": "The candidate correctly states there is no restocking fee for opened laptops in France, which aligns with the required fact about the EU.",
+    "group": "not in prompt",
+    "shown": [
+     "policy-updates#1",
+     "community-eu-restocking-fee#0",
+     "news-policy-opened-laptops-tablets-15-days#0",
+     "product-kt11#4",
+     "product-kt8#4",
+     "product-kl14p#4",
+     "product-kl16#4",
+     "product-kl14#4",
+     "returns-us-2025#2",
+     "community-opened-laptop-30-days#0"
+    ]
+   },
+   {
+    "id": "eu-08",
+    "cat": "region",
+    "q": "I'm in Austria. Is it 14 days or 30 days to return something?",
+    "reference": "Both: the first 14 days are your legal right of withdrawal, and from day 15 to day 30 (day 60 for Plus) the Kitebox return policy applies.",
+    "answer": "Both. In the first 14 days you have the full legal right of withdrawal. From day 15 to day 30 (or day 60 for Plus members), the Kitebox return policy applies.",
+    "cited": [
+     [
+      "returns-eu-2026-09#5",
+      "Both. In the first 14 days you have the full legal right of withdrawal. From day 15 to day 30 (or day 60 for Plus members), the Kitebox return policy applies."
+     ]
+    ],
+    "verified": [
+     [
+      "returns-eu-2026-09#5",
+      "Both. In the first 14 days you have the full legal right of withdrawal. From day 15 to day 30 (or day 60 for Plus members), the Kitebox return policy applies."
+     ]
+    ],
+    "verdict": "correct",
+    "reason": "The candidate answer accurately states all three required facts without contradicting the reference.",
+    "group": "not in prompt",
+    "shown": [
+     "returns-eu#1",
+     "community-eu-withdrawal-14-vs-30#0",
+     "returns-eu#0",
+     "returns-eu-2026-09#5",
+     "terms-of-sale#26",
+     "returns-eu#2"
+    ]
+   }
+  ],
+  "proof in the prompt, handed off": [
+   {
+    "id": "ret-03",
+    "cat": "exception",
+    "q": "I opened my earbuds and I just don't like how they sound. Can I send them back? I'm in the US.",
+    "reference": "No. In the US, earbuds can only be returned unopened with the factory seal intact, unless they are defective.",
+    "answer": "",
+    "cited": [],
+    "verified": [],
+    "verdict": null,
+    "reason": null,
+    "group": "in prompt",
+    "shown": [
+     "exchanges-2026-02#4",
+     "product-kbs#4",
+     "product-kbl#4",
+     "returns-us-2026-09#2",
+     "product-kb2#4",
+     "returns-us-2025#2",
+     "community-opened-earbuds-return#0",
+     "product-kbs2#4",
+     "product-kb2p#4",
+     "returns-us#2"
+    ]
+   },
+   {
+    "id": "ret-09",
+    "cat": "direct",
+    "q": "Can I return a gift card I don't need?",
+    "reference": "No. Gift cards cannot be returned or exchanged for cash, except where the law requires it.",
+    "answer": "",
+    "cited": [],
+    "verified": [],
+    "verdict": null,
+    "reason": null,
+    "group": "in prompt",
+    "shown": [
+     "corporate-gifts-and-bulk-gift-cards#4",
+     "gift-cards#3",
+     "start-a-return#6",
+     "returns-us-2025#3",
+     "split-payments-and-gift-cards#6",
+     "gift-cards#4",
+     "news-holiday-returns-2026#0",
+     "returns-us-2026-09#3",
+     "returns-eu#4",
+     "returns-eu-2026-09#4",
+     "holiday-returns-2026#0",
+     "terms-of-sale#27"
+    ]
+   },
+   {
+    "id": "ref-02",
+    "cat": "table",
+    "q": "I paid with PayPal. When will I see my refund?",
+    "reference": "3 to 5 business days after the refund is issued.",
+    "answer": "",
+    "cited": [],
+    "verified": [],
+    "verdict": null,
+    "reason": null,
+    "group": "in prompt",
+    "shown": [
+     "refunds#1",
+     "community-refund-24-hours#0",
+     "terms-of-sale#28",
+     "returns-us-2026-09#5",
+     "refunds-2026-07#0",
+     "refunds-2026-07#3",
+     "returns-us-2025#5",
+     "community-refund-not-showing-yet#0"
+    ]
+   },
+   {
+    "id": "exc-04",
+    "cat": "exception",
+    "q": "Can I swap my opened earbuds for a different color? I'm in Ohio.",
+    "reference": "No. In the US, opened earbuds cannot be returned or exchanged unless they are defective.",
+    "answer": "",
+    "cited": [],
+    "verified": [],
+    "verdict": null,
+    "reason": null,
+    "group": "in prompt",
+    "shown": [
+     "exchanges#4",
+     "returns-us-2026-09#2",
+     "product-kbl#4",
+     "product-kbs#4",
+     "returns-us-2025#2",
+     "product-kb2#4",
+     "community-opened-earbuds-return#0",
+     "product-kbs-c#0",
+     "returns-us#2",
+     "product-kbs2#4"
+    ]
+   },
+   {
+    "id": "hol-02",
+    "cat": "exception",
+    "q": "Does the holiday return window apply to an opened laptop delivered on November 20?",
+    "reference": "No. Opened laptops and tablets keep their 15-day window; the holiday extension does not apply.",
+    "answer": "",
+    "cited": [],
+    "verified": [],
+    "verdict": null,
+    "reason": null,
+    "group": "in prompt",
+    "shown": [
+     "holiday-returns-2025#1",
+     "holiday-returns-2026#1",
+     "policy-updates#1",
+     "news-policy-opened-laptops-tablets-15-days#0",
+     "holiday-returns-2026#2",
+     "holiday-returns-2026#0",
+     "news-holiday-returns-2026#0",
+     "holiday-returns-2025#0",
+     "product-kt11#4",
+     "product-kt8#4"
+    ]
+   },
+   {
+    "id": "shp-05",
+    "cat": "exception",
+    "q": "I live in Hawaii. Can I get Next Day delivery?",
+    "reference": "No. Alaska and Hawaii get Standard shipping only, plus 2 to 4 extra business days.",
+    "answer": "",
+    "cited": [],
+    "verified": [],
+    "verdict": null,
+    "reason": null,
+    "group": "in prompt",
+    "shown": [
+     "community-alaska-hawaii-express#0",
+     "holiday-shipping-cutoffs-2026#1",
+     "shipping-us#2",
+     "community-plus-free-next-day#0",
+     "shipping-us#3",
+     "kitebox-plus-2026-07#4"
+    ]
+   }
+  ],
+  "a real id the exact check rejects": []
+ },
+ "runs": [
+  "plain",
+  "ids",
+  "quotes",
+  "quotes-labelled",
+  "quotes-official",
+  "quotes-first",
+  "quotes-middle",
+  "quotes-last",
+  "quotes-no-is-answer",
+  "quotes-switch-last"
+ ]
+}

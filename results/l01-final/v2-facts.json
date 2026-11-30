@@ -1,0 +1,96 @@
+{
+ "languages": {
+  "English": {
+   "text": "Can I return opened earbuds in the United States?",
+   "characters": 49,
+   "tokens": 12
+  },
+  "Spanish": {
+   "text": "¿Puedo devolver unos auriculares abiertos en Estados Unidos?",
+   "characters": 60,
+   "tokens": 14
+  },
+  "German": {
+   "text": "Kann ich geöffnete Ohrhörer in den Vereinigten Staaten zurückgeben?",
+   "characters": 67,
+   "tokens": 16
+  },
+  "Hindi": {
+   "text": "क्या मैं खोले हुए ईयरबड्स अमेरिका में वापस कर सकता हूँ?",
+   "characters": 55,
+   "tokens": 26
+  },
+  "Urdu": {
+   "text": "کیا میں امریکہ میں کھولے ہوئے ایئربڈز واپس کر سکتا ہوں؟",
+   "characters": 55,
+   "tokens": 28
+  }
+ },
+ "tools": {
+  "tools": 11,
+  "tokens_of_json": 1592,
+  "characters": 6020
+ },
+ "history": {
+  "turns": [
+   {
+    "question": "Can I return opened earbuds? I'm in the US.",
+    "tokens_read": 50,
+    "tokens_written": 55,
+    "finish": "stop",
+    "tokens_read_so_far": 50
+   },
+   {
+    "question": "And what if they are defective?",
+    "tokens_read": 121,
+    "tokens_written": 47,
+    "finish": "stop",
+    "tokens_read_so_far": 171
+   },
+   {
+    "question": "How long do I have to send them back?",
+    "tokens_read": 187,
+    "tokens_written": 18,
+    "finish": "stop",
+    "tokens_read_so_far": 358
+   },
+   {
+    "question": "Does the return cost me anything?",
+    "tokens_read": 221,
+    "tokens_written": 50,
+    "finish": "stop",
+    "tokens_read_so_far": 579
+   },
+   {
+    "question": "Can I get a replacement instead of a refund?",
+    "tokens_read": 290,
+    "tokens_written": 36,
+    "finish": "stop",
+    "tokens_read_so_far": 869
+   },
+   {
+    "question": "Does the same apply to a charger?",
+    "tokens_read": 343,
+    "tokens_written": 45,
+    "finish": "stop",
+    "tokens_read_so_far": 1212
+   },
+   {
+    "question": "Is the return label prepaid?",
+    "tokens_read": 403,
+    "tokens_written": 34,
+    "finish": "stop",
+    "tokens_read_so_far": 1615
+   },
+   {
+    "question": "Thanks. Is there anything else I should know?",
+    "tokens_read": 456,
+    "tokens_written": 34,
+    "finish": "stop",
+    "tokens_read_so_far": 2071
+   }
+  ],
+  "total_tokens_read": 2071,
+  "tokens_in_the_chat_itself_roughly": 391
+ }
+}

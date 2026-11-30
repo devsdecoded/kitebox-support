@@ -1,0 +1,74 @@
+sit-p120
+  order-limits: Normal products, personal account | Up to 10 units of the same product in one order
+  business-orders: Business accounts can order more than 10 units of the same product in one order, which a personal account cannot
+  order-limits: Limited items and Holiday Event items | 3 units per customer
+  order-limits: Buying 3 units in one order and 3 more in a second order counts as 6 units for a product with a limit of 3
+sit-p121
+  kitebox-plus: Monthly | $6.99 per month | €6.99 per month
+  kitebox-plus: Yearly | $59 per year | €59 per year
+sit-p122
+  kitebox-plus: Yearly plan: if you cancel within 14 days of being charged and you have not used any Plus benefit in that time, we refund the full yearly fee
+  kitebox-plus: Otherwise, your benefits continue until the end of the year you paid for, and we do not refund it
+sit-p123
+  policy-updates: The monthly Kitebox Plus price is now $6.99 in the US and €6.99 in the EU, up from $5.99 and €5.99
+  policy-updates: Existing monthly members pay the new price from their first renewal after September 1, 2026
+  policy-updates: The yearly price has not changed
+sit-p124
+  kitebox-plus-for-families: Plus benefits apply to orders placed from the member's account only
+  kitebox-plus-for-families: A family member who ordered from another account is not covered
+sit-p126
+  rewards: Kitebox Plus members earn 2 points
+  rewards: You do not earn points on shipping, taxes, gift cards or Kitebox Care plans
+  rewards: Every time you reach 500 points, we automatically turn them into a $5 reward
+sit-p127
+  rewards: A reward expires 60 days after we issue it
+sit-p129
+  rewards: Points expire 12 months after the end of the month in which you earned them
+  rewards: Rewards cannot be used to buy gift cards
+sit-p130
+  student-discount: Students get 10% off Kite-brand products
+  student-discount: The discount does not apply to other brands, gift cards, Kitebox Care or Kitebox Plus
+sit-p131
+  student-discount: The student discount cannot be combined with promo codes or Flash Deals
+  student-discount: It can be combined with Kitebox Rewards
+sit-p132
+  student-discount: Verification lasts 12 months; after that, verify again
+  student-verification-problems: After that, you need to be enrolled to verify again
+sit-p133
+  student-discount: You must be at least 16 years old and enrolled at a university, college or vocational school
+  student-discount: The student discount is available in the US and the EU
+  student-discount: You can use the student discount on up to 4 orders per calendar year
+sit-p135
+  trade-in: We pay trade-in credit as a Kitebox gift card only
+  trade-in: We do not pay cash
+  trade-in: we pay your credit as a Kitebox gift card within 2 business days of the inspection
+sit-p136
+  trade-in: Ship the device within 14 days of accepting
+  trade-in: The quote is valid for 30 days
+sit-p137
+  wipe-device-before-return: We cannot accept a trade-in device that is still locked
+  trade-in: We cannot accept devices that are still locked to an account, and we will return them to you
+sit-p138
+  trade-in: We inspect the device within 5 business days of receiving it
+  trade-in: we pay your credit as a Kitebox gift card within 2 business days of the inspection
+sit-p139
+  kitebox-care: You must buy Kitebox Care within 30 days of buying the product
+  kitebox-care: After 30 days, the product can no longer be covered
+sit-p140
+  kitebox-care: Every accidental damage claim has a deductible, which you pay when the claim is approved
+  kitebox-care: $200 to $999.99 | $49
+sit-p142
+  kitebox-care: You can make up to 2 accidental damage claims in any 12 months
+  kitebox-care-terms: A third accidental damage claim within the same 12 months is not covered
+  kitebox-care-terms: $1,000 or more | $99
+sit-p143
+  kitebox-care: Kitebox Care is an optional protection plan for products bought from Kitebox in the United States
+  kitebox-care: It is not available to customers in the EU
+sit-p144
+  kitebox-care: Kitebox Care is an optional protection plan for products bought from Kitebox in the United States
+  kitebox-care: It is not available to customers in the EU
+  kitebox-care: You must buy Kitebox Care within 30 days of buying the product
+sit-p145
+  warranty-kite: Kite products with Pro in the name, such as Kite Buds 2 Pro | 2 years
+  kitebox-care-terms: During the manufacturer's warranty, a failure is handled by the warranty and not by the plan
+  kitebox-care-terms: For Kite products with Pro in the name, it starts after year 2

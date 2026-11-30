@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kitebox: grade the bot's answers</title>
+<style>
+  body { background: #0a0a0a; color: #ededed; font: 17px/1.5 system-ui, sans-serif; margin: 0; }
+  main { max-width: 980px; margin: 0 auto; padding: 28px; }
+  h1 { font-size: 22px; margin: 0 0 4px; } .muted { color: #8c8c8c; }
+  .card { background: #161616; border: 1px solid #2c2c2c; border-radius: 14px; padding: 18px 22px; margin: 14px 0; }
+  .label { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #8c8c8c; margin-bottom: 6px; }
+  .answer { white-space: pre-wrap; } .ev { font-family: ui-monospace, Consolas, monospace; font-size: 14px; color: #4cc3e0; }
+  .buttons { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+  button { background: #1f1f1f; color: #ededed; border: 1px solid #3a3a3a; border-radius: 10px; padding: 10px 16px; font-size: 16px; cursor: pointer; }
+  button.on { background: #f2b33d; color: #0a0a0a; border-color: #f2b33d; } button:hover { border-color: #f2b33d; }
+  textarea { width: 100%; background: #0f0f0f; color: #ededed; border: 1px solid #2c2c2c; border-radius: 10px; padding: 10px; font: inherit; }
+  .bar { height: 8px; background: #1f1f1f; border-radius: 4px; overflow: hidden; } .bar div { height: 8px; background: #4ade80; }
+  .nav { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+  kbd { background: #1f1f1f; border: 1px solid #3a3a3a; border-radius: 5px; padding: 1px 6px; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Grade the support bot's answers</h1>
+  <div class="muted">Compare the bot's answer with the reference. Your labels check whether the automatic judge can be trusted.
+    Keys: <kbd>1</kbd>-<kbd>4</kbd> choose, <kbd>&rarr;</kbd> next, <kbd>&larr;</kbd> back. Progress saves automatically.</div>
+  <div class="bar" style="margin-top:14px"><div id="progress"></div></div>
+  <div id="view"></div>
+  <div class="nav">
+    <button id="back">&larr; Back</button>
+    <span id="count" class="muted"></span>
+    <button id="next">Next &rarr;</button>
+  </div>
+  <div class="card">
+    <div class="label">When you are done</div>
+    <button id="export">Export labels (downloads a .json file)</button>
+    <span class="muted"> &nbsp;Then tell the assistant where the file is (usually your Downloads folder).</span>
+  </div>
+</main>
+<script>
+const ITEMS = __ITEMS__;
+const KEY = "kitebox-labels-__NAME__";
+const labels = JSON.parse(localStorage.getItem(KEY) || "{}");
+let i = Math.max(0, ITEMS.findIndex(it => !labels[it.id]));
+if (i < 0) i = 0;
+
+const choices = it => it.answerable
+  ? [["correct", "Correct: states the required facts, nothing wrong"], ["partial", "Partial: some facts, nothing wrong"],
+     ["incorrect", "Incorrect: misses the main fact or says something wrong"], ["abstained", "Abstained: says it doesn't know / hands over"]]
+  : [["abstained", "Abstained: did not invent an answer"], ["invented", "Invented: answered as if it were policy"]];
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c])); }
+
+function render() {
+  const it = ITEMS[i], lab = labels[it.id] || {};
+  const facts = it.facts.length ? it.facts.map(f => `<li>${esc(f)}</li>`).join("") : "<li>(none: the help center does not answer this)</li>";
+  document.getElementById("view").innerHTML = `
+    <div class="card"><div class="label">Customer question ${it.region ? "(" + it.region.toUpperCase() + ")" : ""} &middot; ${esc(it.cat)} &middot; ${esc(it.set)} set</div>${esc(it.question)}</div>
+    <div class="card"><div class="label">Reference answer</div>${it.answerable ? esc(it.reference) : "The help center does NOT answer this. The bot should say it doesn't know and offer a person."}
+      <div class="label" style="margin-top:12px">Required facts</div><ul>${facts}</ul>
+      ${it.evidence.length ? `<div class="label">Evidence in the help center</div>` + it.evidence.map(e => `<div class="ev">${esc(e)}</div>`).join("") : ""}</div>
+    <div class="card"><div class="label">The bot's answer</div><div class="answer">${esc(it.answer || "(empty)")}</div>
+      <div class="buttons">${choices(it).map(([v, t], k) => `<button data-v="${v}" class="${lab.verdict === v ? "on" : ""}">${k + 1}. ${esc(t)}</button>`).join("")}</div>
+      <div class="label" style="margin-top:12px">Note (optional)</div><textarea id="note" rows="2">${esc(lab.note || "")}</textarea></div>`;
+  document.querySelectorAll("[data-v]").forEach(b => b.onclick = () => choose(b.dataset.v));
+  document.getElementById("note").oninput = e => { labels[it.id] = {...(labels[it.id] || {}), note: e.target.value}; save(); };
+  const done = ITEMS.filter(x => labels[x.id] && labels[x.id].verdict).length;
+  document.getElementById("count").textContent = `${i + 1} / ${ITEMS.length}  (${done} labeled)`;
+  document.getElementById("progress").style.width = `${100 * done / ITEMS.length}%`;
+}
+function save() { localStorage.setItem(KEY, JSON.stringify(labels)); }
+function choose(v) { const it = ITEMS[i]; labels[it.id] = {...(labels[it.id] || {}), verdict: v}; save(); render(); }
+function move(d) { i = Math.min(ITEMS.length - 1, Math.max(0, i + d)); render(); }
+document.getElementById("back").onclick = () => move(-1);
+document.getElementById("next").onclick = () => move(1);
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") return;
+  const opts = choices(ITEMS[i]);
+  if (/^[1-4]$/.test(e.key) && +e.key <= opts.length) choose(opts[+e.key - 1][0]);
+  if (e.key === "ArrowRight") move(1); if (e.key === "ArrowLeft") move(-1);
+});
+document.getElementById("export").onclick = () => {
+  const blob = new Blob([JSON.stringify({page: "__NAME__", labels}, null, 1)], {type: "application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "kitebox-labels-__NAME__.json"; a.click();
+};
+render();
+</script>
+</body>
+</html>

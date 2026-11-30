@@ -1,0 +1,100 @@
+sit-p146
+  kitebox-care: Cancel within 30 days of buying the plan for a full refund
+sit-p147
+  kitebox-care-terms: Loss or theft of the product
+sit-p148
+  kitebox-care-terms: You must report an incident within 30 days of the date it happened
+  kitebox-care-terms: We may deny a claim that is reported later if the delay makes it hard to tell what happened
+sit-p150
+  warranty-kite: Kite products with Pro in the name, such as Kite Buds 2 Pro | 2 years
+  warranty-kite: Every product sold under our own Kite brand comes with a limited warranty against defects in materials and workmanship, starting on the delivery date
+sit-p151
+  warranty-kite: Kite products | 1 year
+  warranty-kite: Every product sold under our own Kite brand comes with a limited warranty against defects in materials and workmanship, starting on the delivery date
+sit-p152
+  warranty-kite: Batteries: a battery is covered if its capacity drops below 70% of its original capacity within the warranty period
+  warranty-kite: Losing some capacity with use is normal and is not a defect
+sit-p153
+  warranty-kite: The warranty does not cover lost parts, but you can buy a replacement
+  warranty-kite: Kite Buds 2 Pro | $59 / €59 | $69 / €69
+  warranty-kite: Order replacements through chat
+  warranty-kite: You will need the serial number of the part you still have
+sit-p154
+  warranty-kite: The warranty does not cover lost parts, but you can buy a replacement
+  warranty-kite: Order replacements through chat
+sit-p155
+  warranty-kite: Kite Buds 2 and Kite Buds 2 Pro are rated IPX4, which means they resist sweat and splashes, not swimming or showers
+  warranty-kite: Water damage beyond the product's rating
+sit-p157
+  warranty-other-brands: These products are covered by their manufacturer's warranty
+  warranty-other-brands: After the return window: contact the manufacturer directly
+  warranty-other-brands: Download your invoice from the order page: open the order and select Download invoice
+sit-p158
+  warranty-accessories: Wear from normal use: frayed or bent connectors, scratches, worn fabric or faded colour
+  warranty-accessories: a cable that stops working without being bent, cut or crushed
+sit-p159
+  warranty-accessories: The Kite Cable C-C 2 m (240 W) is a 240 W cable, not a Pro product, so it has 1 year
+  warranty-kite: Kite products | 1 year
+sit-p160
+  eu-legal-guarantee: The legal guarantee lasts 2 years for every product and covers any defect that existed at delivery
+  eu-legal-guarantee: If a defect shows up within 1 year of delivery, the law presumes it was already there at delivery
+  eu-legal-guarantee: First, you can ask us to repair the product or replace it, free of charge
+  eu-legal-guarantee: Open Warranty claim in your account and choose EU legal guarantee as the reason
+sit-p161
+  eu-legal-guarantee: If a defect shows up within 1 year of delivery, the law presumes it was already there at delivery
+  eu-legal-guarantee: Using the Kite warranty never reduces your legal rights
+sit-p162
+  warranty-kite: Kite Renewed products | 1 year
+  renewed-and-open-box: Renewed products from other brands have a 90-day warranty from Kitebox
+sit-p164
+  recall-kite-charge-30: Date codes: chargers with a date code from 2519 to 2528 (both numbers included)
+  recall-kite-charge-30: Stop using it and unplug it
+  recall-kite-charge-30: We ship a replacement with a date code of 2640 or later within 3 business days of confirming your code
+sit-p165
+  recall-kite-charge-30: Date codes: chargers with a date code from 2519 to 2528 (both numbers included)
+  recall-kite-charge-30: Only 2519 to 2528 are affected
+sit-p166
+  recall-kite-charge-30: If you do not have the order number or you got the charger as a gift or in a bundle, the photo is enough
+  recall-kite-charge-30: You do not pay for shipping, and the return label is free
+  recall-kite-charge-30: The replacement is free in every case
+sit-p167
+  recall-kite-charge-30: Write to recall@kitebox.example and ask for a refund
+  recall-kite-charge-30: We refund the price you paid to your original payment method
+  recall-kite-charge-30: Contacting us about the recall does not reduce your warranty
+sit-p168
+  recall-kite-charge-30: If you prefer, you can recycle it through the recycling program, but please keep the photo of the label
+  recall-kite-charge-30: We email you a prepaid label to return the old charger
+sit-p170
+  product-safety-reporting: Stop using the product and unplug it
+  product-safety-reporting: Write to recall@kitebox.example, or open chat
+  product-safety-reporting: A safety report is not a normal warranty claim, so there is no deductible, and you do not need to be inside a return window
+  product-safety-reporting: You do not need to try the troubleshooting steps first
+  product-safety-reporting: Return shipping for a safety case is free
+sit-p171
+  account-and-security: After 5 failed sign-in attempts, your account is locked for 30 minutes to protect it
+  account-and-security: Wait 30 minutes, or reset your password to unlock it straight away
+  account-and-security: We send a reset link that works for 60 minutes and can be used once
+sit-p172
+  contact-us: For your security, we cannot change the email address on your account, turn off two-step verification, or change an order's payment method over chat
+  account-and-security: If you lose access to both, contact us; we will verify your identity before we turn two-step verification off, which can take up to 2 business days
+sit-p173
+  account-takeover-and-suspicious-emails: Reset your password with Forgot password on the sign-in page
+  account-takeover-and-suspicious-emails: Turn on two-step verification under Account > Security
+  account-takeover-and-suspicious-emails: If an order you did not place is not yet Packed, cancel it
+  account-takeover-and-suspicious-emails: Contact us in chat or at support@kitebox.example with the order numbers
+  account-takeover-and-suspicious-emails: When you report a takeover, we secure the account, cancel unshipped orders you did not place and refund payments for orders you did not authorize
+sit-p174
+  account-takeover-and-suspicious-emails: We do not charge fees by text to release a package
+  account-takeover-and-suspicious-emails: Check the real status under Orders
+sit-p175
+  account-and-security: You cannot delete your account while you have an open order, return or warranty claim
+  account-and-security: We delete it within 30 days
+  account-and-security: We keep order and payment records for 7 years because tax and accounting laws require it
+sit-p176
+  privacy: Under Account > Privacy > Download my data, you can ask for a copy of the personal data we hold about you
+  privacy: We send it within 30 days
+  privacy: For customers in the EU, the time limit set by the GDPR applies: one month, which can be extended for complex requests
+sit-p177
+  privacy: We keep chat transcripts for 18 months
+  privacy: We may use transcripts to improve the assistant
+  privacy: You can opt out under Account > Privacy > Improve our assistant

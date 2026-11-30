@@ -1,0 +1,58 @@
+{
+  "scope": "synthetic single-host replay; no model, deployed service, or refund settlement",
+  "smoke_ticket": {
+    "days_after_delivery": 20,
+    "expected": "outside_window"
+  },
+  "candidate": {
+    "revisions": {
+      "app": "app-2",
+      "policy": "policy-1",
+      "index": "index-2",
+      "ledger_schema": 1
+    },
+    "decision_if_served": "within_window",
+    "admission": "hold"
+  },
+  "app_only_rollback": {
+    "revisions": {
+      "app": "app-1",
+      "policy": "policy-1",
+      "index": "index-2",
+      "ledger_schema": 1
+    },
+    "decision_if_served": "within_window",
+    "admission": "hold"
+  },
+  "manifest_recovery": {
+    "revisions": {
+      "app": "app-1",
+      "policy": "policy-1",
+      "index": "index-1",
+      "ledger_schema": 1
+    },
+    "decision_if_served": "outside_window",
+    "admission": "serve"
+  },
+  "old_release_on_incompatible_schema": {
+    "revisions": {
+      "app": "app-1",
+      "policy": "policy-1",
+      "index": "index-1",
+      "ledger_schema": 1
+    },
+    "decision_if_served": "outside_window",
+    "admission": "hold"
+  },
+  "ledger": {
+    "lost_reply_receipt": {
+      "operation_id": "tablet-return-104",
+      "status": "pending"
+    },
+    "retried_receipt": {
+      "operation_id": "tablet-return-104",
+      "status": "pending"
+    },
+    "pending_row_count": 1
+  }
+}

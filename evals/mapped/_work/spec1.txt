@@ -1,0 +1,140 @@
+sit-p001
+  returns-us: For hygiene reasons
+  returns-us: If your earbuds are defective
+sit-p002
+  returns-eu: In the EU you can return earbuds
+  returns-eu: prepaid return label for
+  returns-eu: Kitebox Plus members never pay for return labels
+sit-p003
+  returns-us: For hygiene reasons
+  returns-us: If your earbuds are defective
+  returns-eu: In the EU you can return earbuds
+sit-p004
+  returns-us: Opened laptops and tablets can be returned within 15 days
+  returns-us: Kitebox Plus does not extend the 15-day window
+  returns-us: A 15% restocking fee applies to opened
+  returns-us: Kitebox Plus members never pay return shipping
+sit-p005
+  returns-us: Opened laptops and tablets can be returned within 15 days
+  holiday-returns-2026: Opened laptops and tablets keep their 15-day return window
+  holiday-returns-2026: The holiday extension does not apply to them
+sit-p006
+  returns-eu: In the first 14 days you have the full legal right of withdrawal
+  returns-eu: Opened laptops and tablets can be returned within 15 days of delivery under the store policy
+  holiday-returns-2026: The holiday extension does not apply to them
+sit-p007
+  returns-us: Unopened laptops and tablets follow the normal 30-day window with no fee
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+  returns-us: For any other return, a $6.95 return shipping fee
+  returns-us: Kitebox Plus members never pay return shipping
+sit-p008
+  returns-us: Kitebox Plus members get 60 days
+  returns-us: Over-ear and on-ear headphones follow the normal 30-day window
+  returns-us: Kitebox Plus members never pay return shipping
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+sit-p009
+  returns-us: Most items bought from Kitebox can be returned within 30 days of the delivery date
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+sit-p010
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+  start-a-return: Select Return a gift on the returns page
+  start-a-return: If someone sent you a gift, you can return it for a Kitebox gift card
+sit-p011
+  kitebox-plus: 60-day returns instead of 30 days
+  holiday-returns-2026: If your normal return window ends later than January 31, the later date applies
+  holiday-returns-2026: a Kitebox Plus member's speaker can be returned until February 8, 2027
+sit-p012
+  A: No, it is not too late. It was delivered during the holiday period, so she can return it until 2027-01-31. She pays the 4.95 euro prepaid return label, deducted from the refund. Starting the return is done from the order with Return items.
+  NOTE: answer now opens with "No, it is not too late" (it opened with "Yes" to the question "Is it too late?")
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+  returns-eu: prepaid return label for
+  start-a-return: Find the order and select Return items
+sit-p013
+  returns-us: Items marked Final Sale on the product page
+sit-p014
+  returns-eu: Items marked Final Sale can still be returned within your 14-day right of withdrawal
+  returns-eu: The 30-day Kitebox return policy does not apply to them
+sit-p015
+  gift-cards: Gift cards cannot be returned or exchanged for cash
+  returns-us: Gift cards
+sit-p016
+  returns-eu: Digital gift card codes, once you have revealed the code
+sit-p017
+  returns-us: Custom-engraved items
+sit-p018
+  kitebox-care: If you return the product itself, the plan is cancelled automatically and refunded in full
+  kitebox-care-terms: Kitebox Care plans cannot be returned in the usual way
+  returns-us: Kitebox Care protection plans
+sit-p019
+  returns-us: Bundles must be returned complete
+sit-p020
+  wipe-device-before-return: We cannot process a return for a device that is still locked to an account
+  wipe-device-before-return: Contact us with the order number
+  wipe-device-before-return: For a locked device, we may ask you to remove the lock remotely
+sit-p021
+  start-a-return: Pick how you want to send it back
+  start-a-return: No printer is needed for the QR code
+sit-p022
+  start-a-return: Guest orders are returned through chat
+sit-p023
+  start-a-return: the order has not been delivered yet
+  cancel-or-change-order: Return it after it arrives
+  cancel-or-change-order: When it comes back to us, we refund you in full, including shipping
+sit-p024
+  start-a-return: Your return authorization is valid for 14 days
+  start-a-return: If we have not received a carrier scan within 14 days of starting the return
+  returns-us: Most items bought from Kitebox can be returned within 30 days of the delivery date
+sit-p026
+  start-a-return: Select Return a gift on the returns page
+  start-a-return: If someone sent you a gift, you can return it for a Kitebox gift card
+  start-a-return: The buyer is not told about the return
+sit-p028
+  renewed-and-open-box: The restocking fee is never charged on Renewed products
+  renewed-and-open-box: Renewed products follow the normal return window, including the 15-day window
+sit-p029
+  renewed-and-open-box: open-box products can be returned within 15 days of delivery
+  renewed-and-open-box: Kitebox Plus does not extend this window, and neither does the holiday return window
+  holiday-returns-2026: Open-box items keep their 15-day return window
+sit-p030
+  business-orders: Business orders can be returned within 30 days of the delivery date
+  business-orders: The Kitebox Plus extension to 60 days does not apply to business orders
+  business-orders: Opened laptops and tablets can be returned within 15 days of delivery
+  business-orders: A 15% restocking fee applies to opened laptops and tablets that are not defective
+sit-p031
+  refunds: Once we have received and inspected your return, we issue the refund to the original payment method
+  refunds: We cannot send a refund to a different card or account
+sit-p032
+  refunds: PayPal, Apple Pay or Google Pay | 3 to 5 business days
+  refunds: Count business days from the refund date
+  refunds: If the time in the table has passed, contact us with your order number
+sit-p033
+  refunds: Credit or debit card | 5 to 10 business days
+  refunds: Count business days from the refund date
+  refunds: If the time in the table has passed, contact us with your order number
+sit-p034
+  refunds: SplitPay installments | Your plan is adjusted within 3 business days
+  refunds: For SplitPay, the refund first reduces the installments you still owe
+  refunds: If the refund is larger than what you still owe, the rest goes back to the card
+sit-p035
+  split-payments-and-gift-cards: the amount you paid with gift cards is refunded to a new gift card
+  split-payments-and-gift-cards: The amount you paid with a card goes back to the card
+sit-p036
+  refunds: Points you earned on returned items are removed from your account
+  refunds: If you have already turned those points into a reward, we deduct the reward's value from your refund
+sit-p037
+  returns-us: For any other return, a $6.95 return shipping fee is deducted from your refund
+  refunds: Any sales tax you paid on a returned item is refunded with it
+  refunds: We refund the original shipping cost only when the return is our mistake
+sit-p038
+  returns-eu: prepaid return label for
+sit-p039
+  shipping-eu: Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95
+  returns-eu: If you withdraw from the whole order, we refund standard delivery too
+  returns-eu: If you chose a delivery method more expensive than standard delivery, such as Express
+sit-p040
+  returns-eu: If you send back only part of your order
+sit-p041
+  delivery-problems: When it comes back, we refund the order, minus the original shipping cost
+sit-p042
+  promo-codes: If you return enough items that the order no longer meets the code's minimum spend, the full discount is deducted from your refund
+  returns-us: Kitebox Plus members never pay return shipping

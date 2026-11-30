@@ -1,0 +1,101 @@
+[
+ {
+  "num_ctx": 4096,
+  "prompt_tokens": 2050,
+  "prefill_tok_per_s": 2295.2,
+  "gen_tok_per_s": 55.3,
+  "load_s": 6.2,
+  "total_s": 9.0,
+  "placement": "100% GPU",
+  "gpu_mib": 3749,
+  "answer": "Yes, you can return opened Kite Buds (earbuds) in the US, but there are specific conditions you must meet:\n\n1.  **Return Window:** You must return the item within **14 days** of delivery.\n2.  **Condition:** The earbuds must be in"
+ },
+ {
+  "num_ctx": 8192,
+  "prompt_tokens": 4098,
+  "prefill_tok_per_s": 2727.4,
+  "gen_tok_per_s": 54.2,
+  "load_s": 4.9,
+  "total_s": 8.4,
+  "placement": "100% GPU",
+  "gpu_mib": 3969,
+  "answer": "Based on the warranty and return policy information provided:\n\n**Yes, you can return opened earbuds in the US**, but there are specific conditions regarding the **return window** and **accidental damage**.\n\nHere are the details:\n\n*   **Return Window:** You must return the item within your standard return"
+ },
+ {
+  "num_ctx": 16384,
+  "prompt_tokens": 8194,
+  "prefill_tok_per_s": 2787.8,
+  "gen_tok_per_s": 52.5,
+  "load_s": 4.8,
+  "total_s": 9.8,
+  "placement": "100% GPU",
+  "gpu_mib": 4145,
+  "answer": "Yes, you can return opened earbuds in the US, but there are specific conditions and steps you need to follow:\n\n1.  **Return Window:** You must return the item within the standard return window (typically 15 days for open-box or new items, though specific policies may vary slightly by region"
+ },
+ {
+  "num_ctx": 32768,
+  "prompt_tokens": 16386,
+  "prefill_tok_per_s": 2119.0,
+  "gen_tok_per_s": 21.9,
+  "load_s": 6.3,
+  "total_s": 17.8,
+  "placement": "77% GPU",
+  "gpu_mib": 4325,
+  "answer": "Yes, you can return opened earbuds in the US, but there are specific conditions and time limits you need to be aware of:\n\n1.  **Return Window:** Opened laptops and tablets can be returned within **15 days** of delivery. While the provided text does not explicitly state a 1"
+ },
+ {
+  "num_ctx": 49152,
+  "prompt_tokens": 24578,
+  "prefill_tok_per_s": 1587.6,
+  "gen_tok_per_s": 8.0,
+  "load_s": 6.5,
+  "total_s": 30.9,
+  "placement": "63% GPU",
+  "gpu_mib": 4123,
+  "answer": "Yes, you can return opened earbuds in the US, but there are specific conditions and time limits you need to be aware of based on the **Return policy for the United States** (Section 7.2 of your Terms of Sale).\n\nHere are the key details:\n\n*   **Time Limit:**"
+ },
+ {
+  "num_ctx": 65536,
+  "prompt_tokens": 32770,
+  "prefill_tok_per_s": 1429.7,
+  "gen_tok_per_s": 6.0,
+  "load_s": 6.8,
+  "total_s": 41.1,
+  "placement": "60% GPU",
+  "gpu_mib": 4367,
+  "answer": "Yes, you can return opened earbuds in the US, but there is an important condition: **they must be returned unopened with the factory seal intact** for hygiene reasons.\n\nHere are the specific rules for returning earbuds in the US:\n\n*   **Unopened:** You can return them within"
+ },
+ {
+  "num_ctx": 98304,
+  "prompt_tokens": 49154,
+  "prefill_tok_per_s": 1136.7,
+  "gen_tok_per_s": 3.0,
+  "load_s": 7.8,
+  "total_s": 73.5,
+  "placement": "47% GPU",
+  "gpu_mib": 4149,
+  "answer": "Yes, you can return opened earbuds in the US, but there is an important condition:\n\n**Earbuds and in-ear headphones can only be returned unopened, with the factory seal intact.**\n\nIf your earbuds are defective, you can return them **opened** within the return window ("
+ },
+ {
+  "num_ctx": 131072,
+  "prompt_tokens": 65538,
+  "prefill_tok_per_s": 956.1,
+  "gen_tok_per_s": 2.1,
+  "load_s": 8.8,
+  "total_s": 109.2,
+  "placement": "38% GPU",
+  "gpu_mib": 3999,
+  "answer": "**No, you cannot return opened earbuds** in the US.\n\nAccording to the **Return policy (United States)**:\n*   **In-ear headphones and earbuds** can only be returned **unopened**, with the factory seal intact.\n*   This is due to hygiene reasons."
+ },
+ {
+  "num_ctx": 176128,
+  "prompt_tokens": 174656,
+  "prefill_tok_per_s": 574.1,
+  "gen_tok_per_s": 0.8,
+  "load_s": 10.7,
+  "total_s": 397.9,
+  "placement": "29% GPU",
+  "gpu_mib": 3719,
+  "answer": "In the United States, opened earbuds and in-ear headphones can **only be returned unopened**, with the factory seal intact, unless they are defective.\n\nIf your earbuds are defective or arrived damaged, you can return them opened within the return window, or make a warranty claim.\n\n**Exceptions"
+ }
+]

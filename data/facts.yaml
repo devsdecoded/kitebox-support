@@ -1,0 +1,268 @@
+# Kitebox facts registry: the single source of truth for every policy number.
+# Rule for writers: use these values exactly. A new fact gets a new entry here (with the doc id that states it)
+# BEFORE it appears in any document. Archived pages and community posts may state OLD or WRONG values on purpose;
+# current official pages never contradict this file. Product specs live in data/catalog/products.json.
+
+store:
+  name: Kitebox
+  today: 2026-11-20
+  regions: {us: "50 states, Washington D.C., APO/FPO; warehouse in Ohio; USD", eu: "27 EU member states; warehouse in the Netherlands; EUR, prices include VAT"}
+  sellers: {us: "Kitebox Commerce Inc.", eu: "Kitebox Europe B.V."}
+  order_number: "KB- followed by six digits"
+  rma_number: "RMA- prefix; valid 14 days"
+  support_email: support@kitebox.example
+  phone_us: "1-800-555-0142 (no phone support in the EU)"
+  human_hours: {us: "8 a.m. to 10 p.m. ET, 7 days", eu: "9:00 to 18:00 CET, Monday to Saturday"}
+  chat_transcripts_kept: 18 months
+
+returns:
+  window_days: 30            # from delivery date [returns-us, returns-eu]
+  plus_window_days: 60
+  opened_laptop_tablet_days: 15   # since 2026-10-01; deliveries before keep 30 [policy-updates]
+  us_restocking_fee: "15% on opened, non-defective laptops and tablets; never in the EU; never on Renewed"
+  us_in_ear: "returnable only unopened unless defective; EU: opened earbuds returnable"
+  us_return_label_fee: 6.95  # change of mind; free for Plus and for defective/damaged/wrong; was 5.95 before 2026-01-15
+  eu_return_label_fee: 4.95  # prepaid label, consumer bears direct cost
+  eu_withdrawal_days: 14
+  non_returnable: [gift cards (EU: revealed digital codes), revealed software keys, Final Sale, custom-engraved, Kitebox Care plans (cancel instead)]
+  eu_final_sale: "14-day withdrawal still applies; the 30-day store policy does not"  # returns-eu
+  open_box_plus: "Plus and the holiday window do not extend the 15-day open-box window"  # renewed-and-open-box
+  refused_vs_uncollected: "refused after Packed: full refund incl. shipping; uncollected: refund minus original shipping"  # refunds
+  inspection_business_days: "3 to 5"
+  holiday_window: "delivered 2026-11-01..2026-12-24 -> return until 2027-01-31; not opened laptops/tablets; not open-box"
+  open_box_days: 15
+  bundles: "returned whole"
+
+refunds:
+  card_business_days: "5 to 10"
+  wallet_business_days: "3 to 5"   # PayPal, Apple Pay, Google Pay
+  gift_card: immediately as a new gift card
+  splitpay: "plan adjusted within 3 business days; reduces remaining installments first"
+  tax: "sales tax paid on a returned item is refunded with it"
+  original_shipping: "refunded only if our mistake; EU whole-order withdrawal refunds standard delivery"
+
+shipping_us: {standard: "3-7 business days; free from $35 else $4.99", express: "1-3 business days; $12.99; free for Plus", next_day: "$24.99; order by 1 p.m. ET Mon-Fri", signature_option: 2.50, po_box_apo: standard only, alaska_hawaii: "standard only, +2-4 business days", monitors_32_plus: "standard, signature required"}
+shipping_eu: {standard: "2-5 business days; free from EUR 40 else EUR 4.95", express: "1-2 business days; EUR 11.95; free for Plus", next_day: none, islands: "+2-6 business days, no express", parcel_locker_max_length_cm: 60}
+batteries: {any_method_max_wh: 100, ground_only: "over 100 up to 160 Wh", not_sold: "over 160 Wh"}
+delivery_day: "customer chooses the shipping method; the carrier decides the day"  # holiday-shipping-cutoffs-2026
+orders: {cancel_until: Packed (about 1 hour), address_change: "before Packed, same country, via chat", backorder_slip: "over 30 days -> email, cancelled unless confirmed within 7 days", charge_at: shipment}
+delivery_problems: {wait_hours: 48, report_within_days_of_delivery: 14, investigation_business_days: 5, stuck_standard_business_days: 7, stuck_express_business_days: 3, damage_report_hours: 48, wrong_item_report_days: 30}
+
+warranty:
+  kite: 1 year
+  kite_pro: 2 years
+  kite_renewed: 1 year
+  third_party_renewed: 90 days
+  battery_defect: "capacity below 70% within warranty"
+  replacement_coverage: "rest of original warranty or 90 days, whichever is longer"
+  eu_legal_guarantee: "2 years; presumption 1 year unless shown otherwise"
+  lost_parts: {kite_buds_2: {earbud: 39, case: 49}, kite_buds_2_pro: {earbud: 59, case: 69}, kite_buds_sport: {earbud: 45, case: 45}}
+kitebox_care: {regions: us only, plans: [2 years, 3 years], buy_within_days: 30, deductibles: {under_200: 19, "200_to_999.99": 49, "1000_plus": 99}, accidental_claims: "2 per 12 months", cancel_full_refund_days: 30, administrator: Brightline Protection Services}
+
+payments: {splitpay_us: "4 payments every 2 weeks; $50-$1,500", splitpay_eu: "3 monthly payments; EUR 50-1,500", amex_discover: us only, max_gift_cards_per_order: 5}
+pricing: {price_adjustment_days: 14, price_match: "US only; not marketplace; paused during Holiday Event 2026-11-26..2026-12-01", one_promo_code_per_order: true}
+gift_cards: {us_expiry: never, eu_validity_years: 5, range: "10-500"}
+plus: {yearly: "$59 / EUR 59", monthly: "$6.99 / EUR 6.99 (was 5.99 before 2026-08-01)", trial_days: 30, annual_refund: "within 14 days of charge if no benefit used"}
+rewards: {earn: "1 point per $1/EUR 1 on products; Plus 2", reward: "500 points = $5/EUR 5", reward_expiry_days: 60, points_expiry: "12 months after end of earning month", appear_after_days: 30}
+student: {discount: "10% Kite-brand only", orders_per_year: 4, verify_every_months: 12, no_promo_stacking: true}
+trade_in: {quote_valid_days: 30, ship_within_days: 14, inspection_business_days: 5, payout: "Kitebox gift card within 2 business days; no cash"}
+account: {reset_link_minutes: 60, lockout: "5 failed attempts -> 30 minutes", deletion_days: 30, records_kept_years: 7}
+kite_cloud: {price: "$2.99 / EUR 2.99 per month", history_days: 30}
+
+# Facts added with the expanded help center (the doc id that states each one is in the comment).
+invoices: {name_change_days: 30}                       # order-confirmation-and-invoices: company name/VAT number can be corrected on an invoice within 30 days of delivery
+fraud_check: {reply_within_hours: 48}                  # orders-held-for-fraud-checks: no reply -> order cancelled and authorization released
+splitpay_with_gift_cards: "not allowed in the same order"   # split-payments-and-gift-cards
+kite_app_sharing: {max_members_per_device: 5, owner_only: "removing the device, firmware updates, deleting recordings, billing"}   # kite-app-account-and-device-sharing
+kite_cloud_billing: {scope: "one plan per camera", billed: "monthly on the day you subscribed", cancel: "access until the end of the paid month, no partial refund", billing_error_days: 60}   # kite-cloud-billing-and-cancellation
+recycling: {label: "free prepaid label, mail-in, any brand", label_valid_days: 30, credit: none}   # recycling-us, recycling-eu, battery-recycling
+recall_kite_charge_30: {announced: 2026-11-12, model: "Kite Charge 30 (white, one USB-C port)", date_codes: "2519 to 2528 (YYWW, printed as DC on the underside label)", sold: "2025-05 to 2026-09, US and EU", replacement_codes: "2640 or later", replacement_ships_business_days: 3, remedy_until: 2027-06-30, contact: recall@kitebox.example}   # recall-kite-charge-30
+holiday_cutoffs_2026: {us_standard: 2026-12-10, us_express: "2026-12-18, 3 p.m. ET", us_next_day: "2026-12-23, 1 p.m. ET", us_alaska_hawaii_apo_fpo: 2026-12-07, eu_standard: 2026-12-14, eu_express: "2026-12-21, 15:00 CET", eu_islands: 2026-12-07, battery_over_100wh: 2026-12-07, arrive_by: 2026-12-24}   # holiday-shipping-cutoffs-2026 (archived 2025 version: holiday-shipping-cutoffs-2025)
+replacement_parts: {ear_tips_set: "$6 / EUR 6", watch_puck: "$19 / EUR 19", watch_strap_20mm: "$25 / EUR 25"}   # replacement-parts-ear-tips-pucks-straps
+gift_cards_bulk: {quote_from_units: 20, bulk_discount_tiers: "do not apply to gift cards"}   # corporate-gifts-and-bulk-gift-cards
+student_verification: {id_review_business_days: 2}     # student-verification-problems
+accessories_warranty: {kite_cables_cases: "1 year, same as other Kite products", cable_wear: "frayed or bent connectors from use are normal wear"}   # warranty-accessories
+shipping_eu_parcel_lockers: "monitors of 27 inches and more are longer than 60 cm and cannot go to a parcel locker (product pages of Arcwell 27F, 27Q, 27U and 32U and their Open-box and Renewed versions)"
+shipping_eu_signature: "not offered at checkout; use a parcel locker or pickup point"   # delivery-apartments-and-signature
+orders_shipping_one_address: "one order ships to one address"   # corporate-gifts-and-bulk-gift-cards
+
+# Third-party brands sold in the catalog (all fictional). Kite is the house brand; its warranty is under `warranty`.
+# manufacturer_warranty is the default for new products of that brand; individual products may differ in products.json.
+brands:
+  arcwell: {category: monitors, manufacturer_warranty: "3 years"}
+  novaro: {category: networking, manufacturer_warranty: "2 years (3 years on the switch)"}
+  quellin: {category: e-readers, manufacturer_warranty: "1 year"}
+  halvane: {category: "webcams and USB-C hubs", manufacturer_warranty: "2 years"}
+  torvik: {category: "portable storage (SSDs, memory cards)", manufacturer_warranty: "3 years (5 years on memory cards)"}
+  ostrel: {category: "laptop sleeves, screen protectors and organizers", manufacturer_warranty: "1 year"}
+  renewed_third_party: "90 days from Kitebox on any third-party Renewed product (see warranty.third_party_renewed)"
+
+# Topics that MUST stay unanswerable (the golden set tests that the bot admits it does not know):
+unanswerable_topics:
+  - physical stores or store locations
+  - the company's executives or owners
+  - Thunderbolt support on any Kite laptop
+  - Bluetooth codecs (aptX, LDAC, AAC) of any Kite audio product
+  - game console compatibility (PlayStation, Xbox, Switch) of Kite audio
+  - voice assistants (Alexa, Google Assistant, Google Home, Siri) for any Kite device
+  - battery capacity in mAh of Kite speakers
+  - gift wrapping
+  - teacher, military or senior discounts
+  - dates of future sales after the 2026 Holiday Event
+  - paying in stores with the Kite Watch S
+  - noise-cancelling strength in decibels
+  - printed copies of the terms (tos-08), Kitebox Care price for a specific laptop (care2-07), pre-installing company software (biz-05)
+
+# Product documentation facts: numbers and rules that only the guides, troubleshooting articles and release notes state.
+# The key is the doc id that states them. Specs that also appear in products.json are not repeated here.
+product_docs:
+  guide-kite-book-14-pro:
+    ports: "3 x USB-C (2 left, 1 right; all charge), HDMI 2.1, USB-A, SD card reader, 3.5 mm jack"
+    external_displays: "up to 3, each 4K at 60 Hz"
+    charging: "100 W on C1 or C2 of the Kite Charge 100 Quad; full charge about 1.5 hours; 50% about 30 minutes; 65 W with a Kite Charge 65 Duo"
+    battery_care: "limit 80% or 90%; Charge to full once"
+    refresh_rate: "Adaptive, 60 Hz or 120 Hz; Fn+F11 toggles 60/120"
+    force_restart_seconds: "10 on the Pro (15 on the Kite Book 14)"
+    first_update_minutes: 25
+    webcam: "1440p with privacy shutter"
+    wireless: "Wi-Fi and Bluetooth 5.4"
+    charge_light_pulsing_amber: "reduced charging speed because the laptop is warm"
+  guide-kite-buds-2-pro:
+    touch_controls: "1 tap play/pause, 2 taps next, 3 taps previous, hold 2 seconds cycles Noise cancelling/Transparency/Off"
+    charge_times: "earbuds in case from empty about 1 hour; case USB-C about 2 hours; case wireless about 3.5 hours; 10 minutes in the case about 1.5 hours of listening"
+    reset: "close lid 5 seconds, open, hold case button 15 seconds, light pulses white twice (same as troubleshoot-kite-buds)"
+    ear_tip_fit_test: "in the Kite app"
+    find_earbuds: "Kite app, plays a tone from one earbud at a time"
+  guide-kite-over-ear-700:
+    controls: "power button hold 2 s on/off, hold 5 s pairing; multi-function press 1/2/3 times; noise cancelling button cycles modes"
+    remembered_devices: 8
+    battery_noise_cancelling_off: "40 hours (30 hours with noise cancelling on, from products.json)"
+    charge_times: "full charge about 3 hours; empty headphones wait about 10 minutes before turning on"
+    low_battery_light: "slow flashing amber below 15%"
+    reset: "hold power + noise cancelling buttons 10 seconds, light flashes red twice"
+    wired: "3.5 mm jack on left cup, USB-C port on right cup; microphone works over USB-C audio, not over the 3.5 mm cable; cushions removable"
+  guide-kite-speaker-max:
+    controls: "power hold 2 s; play/pause press 1/2/3 times; Bluetooth button hold 3 s pairing; Party button; rubber cover on the USB-C port"
+    charging: "full charge about 4 hours with a 30 W charger; charge out to a phone stops below 15% battery; low battery light below 15%"
+    party_mode: "host speaker connected to the phone; links Kite Speaker Max only; about 10 m range; all speakers need the same firmware; leave by holding Party 2 seconds"
+    ip67: "dust tight, up to 1 m of water for 30 minutes"
+    reset: "hold power + Bluetooth buttons 8 seconds"
+  guide-kite-tab-11-and-pen:
+    force_restart_seconds: 12
+    power_menu_seconds: 3
+    charging: "30 W; full charge about 2 hours"
+    pen: "attaches to the magnetic strip on the right edge; full charge about 30 minutes on the tablet; double press the button for a new note"
+    storage: "no memory card slot; 128 GB or 256 GB only"
+    update_needs: "plugged in or above 40% battery (same as LT-402 in troubleshoot-kite-laptops-tablets); about 15 minutes"
+    keyboard_cover: "backlight turns off after 30 seconds without typing; shortcuts Fn+F1..F7 and Fn+Esc"
+    folio_case: "model KT11C, no contact pins"
+  guide-kite-dock-9-in-1:
+    status_light: "solid white working; solid amber powered but no laptop; flashing amber USB-A overdraw; off no power"
+    pass_through: "100 W charger -> up to 85 W; 65 W charger -> about 50 W; 30 W charger -> about 15 W"
+    displays: "one display 4K at 60 Hz; two displays 4K at 30 Hz or 1080p at 60 Hz each"
+    ports: "Ethernet 1 Gbps; USB-A 5 Gbps shared, 4.5 W per port"
+  guide-kite-cam-outdoor-2k:
+    charging: "about 6 hours from empty with a 15 W or larger charger; charge port under a rubber cover; low battery warning at 20%"
+    mounting: "2.5 to 3 m above the ground; mounting plate; signal check of at least 2 bars"
+    operating_temperature_c: "-20 to 45"
+    power_modes: "Balanced (default), Battery saver (shorter clips, 60 seconds between events), Continuous"
+    detection_types: "People, Vehicles, Animals, All motion; up to 4 motion zones"
+    reset: "reset hole next to the microSD slot 10 seconds; power button 5 seconds"
+  guide-kite-plug-outdoor:
+    ip44: "splashes only, not hoses or standing water; works -20 to 40 degrees Celsius"
+    schedules: "up to 10 per plug; countdown 1 minute to 24 hours; sunrise/sunset; away mode"
+    energy: "history kept 12 months; live watts, kWh today and this month, cost with a price per kWh"
+    button_reset: "hold 6 seconds (same as the Kite Plug in troubleshoot-kite-home); update takes about 5 minutes"
+    overload: "output switches off and the light flashes red quickly; wait 10 minutes"
+  guide-kite-strip-light:
+    cutting: "marked points only, every 10 cm on the 2 m strip; cut-off piece does not light"
+    controller_button: "press once on/off; hold 2 seconds cycles white, red, green, blue; hold 6 seconds factory reset"
+    adhesive: "press 10 seconds; clip every 50 cm; wait 24 hours before pulling"
+    wake_up_light: "brightens over 30 minutes"
+  guide-kite-sensors:
+    hub: "range about 10 m; one hub connects up to 8 sensors; one hub at a time"
+    pairing: "hold sensor button 3 seconds within 3 m of the hub; reset hold 10 seconds, light flashes red twice"
+    door_gap_mm: "under 15"
+    motion: "cone about 100 degrees, reports at most every 30 seconds"
+    battery_warning: "below 15%"
+  guide-novaro-ax3000-quick-start:
+    admin_address: "192.168.8.1"
+    ports: "WAN blue 2.5 GbE, LAN 1-4 black 1 GbE; reset button, WPS button, LED button"
+    setup: "modem off 30 seconds, modem on and wait 2 minutes, router restarts about 90 seconds"
+    reset: "hold reset button 10 seconds, status light pulses white; firmware update restarts the router after about 4 minutes; automatic updates between 3 a.m. and 5 a.m."
+    lights: "solid white online; pulsing white starting (2 minutes); solid amber no internet; flashing amber updating; solid red no WAN; flashing red hardware error; blue WPS active 2 minutes"
+    guest_network: "time limit 1 hour to 7 days"
+    separate_bands: "Advanced > Wireless, turn off Smart Connect"
+  guide-arcwell-27q-on-screen-menu:
+    hdmi_refresh: "up to 144 Hz at 2560 x 1440 over HDMI 2.0; 165 Hz over DisplayPort 1.4"
+    joystick: "power button hold 3 seconds; menu lock hold joystick 10 seconds; menu timeout 5 to 60 seconds (default 20)"
+    stand: "height 110 mm, tilt -5 to 20 degrees, VESA 100 x 100 mm, M4 screws"
+    overdrive: "Off, Normal, Fast, Extreme"
+    firmware_example: "V1.04"
+  guide-kite-bank-20k-pro:
+    ports: "C1 (65 W output and input), C2 (30 W output); no USB-A; both ports together about 45 W + 20 W"
+    recharge: "about 2 hours with a charger of 65 W or more (Kite Bank 20K: about 3 hours, same as power-banks-guide)"
+    reset: "hold the button 10 seconds, lights chase quickly for 3 seconds, then off (same as troubleshoot-kite-power-banks)"
+    temperature_c: "use between 0 and 40"
+  guide-kite-keys-and-mouse:
+    keyboard: "pair a slot by holding Fn + F1/F2/F3 for 3 seconds; receiver uses slot F3; full charge about 3 hours; sleeps after 10 minutes; low battery below 15%; factory reset Fn + Esc + R for 5 seconds"
+    mouse: "DPI levels 800, 1600 (default), 2400, 4000; Bluetooth pairing hold the bottom button 3 seconds; sleeps after 5 minutes; reset DPI + right button 5 seconds"
+    receivers: "separate for keyboard and mouse, not interchangeable"
+  guide-kite-buds-2:
+    remembered_devices: 4
+    touch_controls: "1/2/3 taps; hold 2 seconds rejects a call or changes volume (left down, right up); no noise cancelling mode"
+    charge_times: "earbuds in case about 1 hour; case about 2 hours; 10 minutes about 1 hour of listening"
+    reset: "lid open, hold case button 10 seconds, amber three times (same as troubleshoot-kite-buds)"
+  troubleshoot-kite-audio-sound:
+    codes: "AU-101 link lost; AU-102 audio data slow; AU-110 two sources (Multipoint); AU-120 earbuds out of sync; AU-130 microphone blocked; AU-140 wired input without signal; AU-150 Party mode firmware mismatch; AU-160 battery too low for noise cancelling; shown in the Kite app under Device info > Diagnostics"
+  troubleshoot-charging-and-cables:
+    codes: "CH-201 charger too weak; CH-202 cable limits power; CH-203 repeated reconnects; CH-210 too hot; CH-211 too cold; CH-220 port fault; CH-230 charger shares power; shown under Settings > Battery > Charging diagnostics (last 10 events)"
+    magpad_light: "solid white powered; flashing amber means a foreign object"
+  troubleshoot-kite-power-banks:
+    patterns: "all lights flashing twice then off = protection stop (wait 10 minutes); lights chase 3 seconds = reset complete; reset hold button 10 seconds"
+    models: "Kite Bank 40K Pro 140 W C1 / 65 W C2 / 18 W USB-A, input 100 W (from products.json); 30K and 40K Pro ship by ground only"
+  troubleshoot-kite-outdoor-cameras-doorbell:
+    codes: "OD-301 weak Wi-Fi; OD-302 slow connect; OD-310 battery below 20%; OD-311 too cold; OD-312 too hot to charge; OD-320 card not writable; OD-321 card full of locked clips; OD-330 camera moved on its plate; OD-340 update failed; shown under Settings > Device info > Diagnostics"
+    doorbell: "pre-order, ships around 2027-01-15, wired 12 to 24 V, Kite Cloud only"
+  troubleshoot-kite-laptops-tablets:
+    force_restart: "Kite Book 14 15 seconds; Kite Book 14 Pro 10 seconds; Kite Tab 11 12 seconds (same as the guides)"
+    codes: "LT-401 firmware update failed; LT-402 update paused below 40% battery; LT-410 storage health warning; LT-411 less than 10% storage free; LT-420 external display not detected; LT-430 Wi-Fi adapter did not respond; LT-440 heat slowdown; LT-450 did not wake from sleep; Kite Book: Kite Update > Diagnostics; Kite Tab 11: Settings > System > Diagnostics (last 10 events)"
+  troubleshoot-kite-wearables:
+    codes: "WR-501 sync failed; WR-502 notifications blocked on phone; WR-510 dirty or misaligned contacts; WR-511 battery empty and switched off; WR-520 no GPS after 60 seconds (Kite Watch S); WR-521 phone location off (Kite Band 2); WR-530 heart-rate sensor loose; WR-540 water lock on; WR-550 update failed; shown under Device info > Diagnostics in the Kite app"
+    band_2: "uses the phone GPS, up to 14 days, magnetic charging clip, 5 ATM (from products.json)"
+  troubleshoot-monitors-no-signal-flicker:
+    codes: "AW-10 no signal; AW-11 input out of range; AW-12 cable not connected; AW-20 overheat protection (wait 10 minutes); AW-30 firmware update failed; power light white = picture, amber = standby, flashing white = firmware update"
+  troubleshoot-slow-wifi-and-mesh:
+    codes: "NW-101 no WAN link; NW-102 DNS failure; NW-201 mesh unit lost link; NW-202 mesh unit weak link; NW-210 extender WPS pairing timeout (2 minutes); NW-301 crowded channel; shown in the admin page under Home > Status"
+    mesh_lights: "pulsing white starting; flashing white looking for main unit; solid blue good link; solid amber weak link; solid red no link"
+  troubleshoot-keyboards-and-mice:
+    keys_lights: "fast flashing white above F1-F3 pairing; slow flashing red below 15%; all three device lights flash red after factory reset; Fn + O for 3 seconds Windows mode, Fn + P for 3 seconds Mac mode"
+  troubleshoot-storage-ssd-microsd:
+    ssd_cables: "USB-C to USB-C 0.3 m at 20 Gbps; USB-C to USB-A 0.3 m at 10 Gbps (from products.json); 2 TB reaches 2000 MB/s only on a 20 Gbps port with the USB-C to USB-C cable"
+    codes: "ST-601 not recognized; ST-602 keeps reconnecting; ST-610 read-only; ST-611 needs formatting; ST-620 camera does not accept card; ST-621 card above 256 GB; ST-630 slow write; shown under Settings > Storage > Drives (Kite Book) or Settings > Storage > External (Kite Tab 11)"
+    cables: "the 1 TB SSD box has USB-C to USB-C and USB-C to USB-A cables, 0.3 m each (from products.json)"
+
+  power-banks-guide:
+    two_ports_at_once: "16K Slim USB-C 20 W + USB-A 10 W; 20K USB-C 30 W + USB-A 12 W; 20K Pro C1 45 W + C2 20 W; 27K Pro and 30K C1 70 W + C2 25 W, or with USB-A 60 W + 20 W + 15 W; 40K Pro C1 100 W + C2 35 W, or with USB-A 90 W + 30 W + 15 W; Mag 5K wireless 10 W + USB-C 10 W; totals never above the model's fastest output"
+  troubleshoot-kite-home:
+    e07: "Kite Plug overheating stop; most common cause is a load above the limit (US 15 A 1800 W, EU 10 A 2300 W); the Kite Plug Outdoor shows the same stop as a fast flashing red light, with no E07 code (guide-kite-plug-outdoor)"
+  setup-new-device-kite-app:
+    kite_app: "Kite Buds 1, Buds Lite, Buds Sport 2, Buds 3 Pro, Over-Ear 300, Over-Ear 900 Pro, Speaker Mini 2, Speaker Shower, Band 2, Watch S2 (plus the products already listed)"
+    kite_home: "Kite Plug Outdoor, Bulb White, Strip Light, Cam Outdoor 2K, Doorbell 2K, Sensor Door, Sensor Motion (plus the products already listed); sensors have no Wi-Fi and connect through a Kite Cam or Kite Plug"
+  guide-kite-book-14:
+    charge_light: "no pulsing amber state; pulsing amber is a Kite Book 14 Pro behavior"
+# Firmware and software versions (latest first). Dates are on or before the store date. Doc ids: release-notes-<product>.
+# Each release-notes document also lists older versions with their own dates and change ids; those older entries are history only.
+firmware_releases:
+  release-notes-kite-buds-2-pro-firmware: {latest: "2.4.1", date: 2026-11-05, history: "1.0.4 2025-09-03; 1.2.0 2025-11-18; 2.0.0 2026-02-10; 2.3.0 2026-07-14; 2.4.0 2026-09-29; 2.4.1 2026-11-05", update_needs: "case battery above 30%"}
+  release-notes-kite-watch-s-firmware: {latest: "1.5.0", date: 2026-10-27, history: "1.0.2 2025-11-04; 1.1.0 2026-01-20; 1.3.0 2026-04-14; 1.4.2 2026-08-18; 1.5.0 2026-10-27", update_needs: "30% battery or on the puck"}
+  release-notes-kite-cam-indoor-2k-firmware: {latest: "3.4.0", date: 2026-10-21, history: "3.0.1 2025-05-05; 3.1.0 2025-09-09; 3.2.0 2026-01-27; 3.3.1 2026-06-30; 3.4.0 2026-10-21", reconnect_after_router_restart: "about 20 seconds from 3.4.0"}
+  release-notes-kite-plug-firmware: {latest_kite_plug: "1.3.2", date_kite_plug: 2026-10-14, latest_kite_plug_outdoor: "2.1.1", date_kite_plug_outdoor: 2026-09-22, history: "KP1 1.0.5 2024-10-01; 1.1.0 2025-03-11; 1.2.3 2025-10-07; 1.3.0 2026-05-12; 1.3.2 2026-10-14. KPO 2.0.0 2025-05-19; 2.0.2 2025-12-09; 2.1.0 2026-06-02; 2.1.1 2026-09-22", update_minutes: 5}
+  release-notes-kite-book-firmware: {latest_kite_book_14: "1.8.0", latest_kite_book_14_pro: "2.1.0", date: 2026-11-10, history: "KL14 1.0.0 2025-09-23; 1.2.1 2025-11-11; 1.4.0 2026-02-24; 1.6.0 2026-06-09; 1.7.2 2026-09-15; 1.8.0 2026-11-10. KL14P 2.0.0 2026-09-23; 2.0.1 2026-10-13; 2.1.0 2026-11-10", update_needs: "charger or battery above 40%; about 15 minutes"}
+  release-notes-kite-app: {latest: "6.2.1", date: 2026-11-12, history: "5.9.3 2026-01-13; 6.0.0 2026-04-21; 6.1.0 2026-07-28; 6.2.0 2026-10-06 (Diagnostics with AU- and WR- codes); 6.2.1 2026-11-12"}
+  release-notes-kite-home-app: {latest: "3.9.2", date: 2026-11-18, history: "3.5.0 2025-09-16; 3.6.0 2026-01-27; 3.7.0 2026-03-17; 3.8.0 2026-07-07; 3.9.0 2026-10-14; 3.9.2 2026-11-18", error_codes: "E01 to E07 unchanged in every version"}
+  release-notes-arcwell-monitor-firmware: {latest_27q: "V1.06", date_27q: 2026-10-30, latest_32u: "V2.03", date_32u: 2026-09-17, history: "27Q V1.00 2025-02-17; V1.02 2025-09-30; V1.04 2026-03-24; V1.05 2026-08-12; V1.06 2026-10-30. 32U V2.00 2025-06-30; V2.01 2026-02-04; V2.03 2026-09-17", update_method: "FAT32 USB drive of 32 GB or less in the service port on the back, about 3 minutes"}
+  release-notes-kite-over-ear-700-firmware: {latest: "1.5.0", date: 2026-10-20, history: "1.0.0 2025-10-15; 1.1.2 2026-01-13; 1.3.0 2026-04-28; 1.4.1 2026-08-04; 1.5.0 2026-10-20", update_needs: "30% battery or charger"}
+  release-notes-kite-cam-outdoor-2k-firmware: {latest: "1.2.3", date: 2026-11-03, history: "1.0.0 2026-03-17; 1.0.4 2026-04-21; 1.1.0 2026-06-16; 1.2.0 2026-09-08; 1.2.3 2026-11-03", update_needs: "30% battery or charger; an update uses about 1% of the battery; detection types need Kite Home app 3.8.0 or later"}
+  release-notes-kite-speaker-max-firmware: {latest: "1.3.2", date: 2026-10-13, history: "1.0.0 2025-06-10; 1.1.0 2025-10-21; 1.2.1 2026-03-03; 1.3.0 2026-07-22; 1.3.2 2026-10-13", update_needs: "30% battery or charger; Party mode needs the same version on every speaker"}
+  release-notes-novaro-ax3000-firmware: {latest: "1.4.2", date: 2026-10-06, history: "1.0.9 2024-08-12; 1.1.0 2025-02-11; 1.2.0 2025-08-26; 1.3.1 2026-01-20; 1.4.0 2026-06-23; 1.4.2 2026-10-06", restart_after_update: "about 4 minutes"}

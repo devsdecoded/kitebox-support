@@ -1,0 +1,74 @@
+sit-p043
+  promo-codes: the discount is shared across all the items in proportion to their price
+  promo-codes: If you return enough items that the order no longer meets the code's minimum spend
+  returns-us: For any other return, a $6.95 return shipping fee is deducted from your refund
+  refunds: Any sales tax you paid on a returned item is refunded with it
+sit-p045
+  exchanges: An exchange swaps an item for the same product in a different color or capacity
+  exchanges: Exchanges follow the same deadlines as returns
+  exchanges: We ship the replacement by Standard shipping, free of charge
+sit-p046
+  exchanges: In the United States, opened earbuds and in-ear headphones cannot be returned
+  exchanges: In the EU, opened earbuds can be exchanged within the return period
+sit-p047
+  exchanges: If the new version costs more
+  exchanges: If it costs less, we refund the difference
+sit-p048
+  exchanges: If the color or capacity you picked runs out before we ship it
+sit-p050
+  delivery-problems: Wait 48 hours after the delivered scan
+  delivery-problems: If it still has not turned up, contact us within 14 days of the delivery date
+  delivery-problems: We open an investigation with the carrier, which takes up to 5 business days
+  delivery-problems: If the carrier cannot find the package, we send a replacement or refund you
+sit-p051
+  delivery-problems: Wait 48 hours after the delivered scan
+  delivery-problems: Check the delivery photo
+  delivery-problems: Check around your home
+sit-p052
+  delivery-problems: If tracking has not changed for 7 business days on a Standard shipment
+  delivery-problems: Contact us and we will either reship your order or refund you
+  delivery-problems: You do not need to wait for the carrier's own investigation
+sit-p053
+  damaged-packaging-vs-damaged-product: If the package is visibly damaged when the carrier hands it to you, you can refuse the delivery
+  damaged-packaging-vs-damaged-product: When it returns to us, we refund you in full, including shipping
+  damaged-packaging-vs-damaged-product: If you accept it, report the damage within 48 hours
+sit-p054
+  damaged-packaging-vs-damaged-product: If you find a problem with the product more than 48 hours after delivery, it is treated as a defect
+  damaged-or-wrong-item: Within the return window: return it as defective
+  damaged-or-wrong-item: You get a replacement or a full refund, including the original shipping cost
+  damaged-or-wrong-item: In every case below, return shipping is free
+sit-p055
+  damaged-or-wrong-item: If you received the wrong item, or an item is missing from your order, tell us within 30 days of delivery
+  damaged-or-wrong-item: We send you a prepaid return label
+  damaged-or-wrong-item: For a wrong item, we send you a prepaid label and ship the right item as soon as the carrier scans the return
+sit-p057
+  damaged-or-wrong-item: Within the return window: return it as defective
+  damaged-or-wrong-item: After the return window: the warranty covers it
+  warranty-kite: Kite products | 1 year
+sit-p058
+  delivery-problems: If you entered the wrong address and the package was delivered there, we cannot treat it as lost
+  delivery-problems: Contact us quickly; if the package is still in transit, we will ask the carrier to stop it
+sit-p059
+  cancel-or-change-order: If the button is gone, the order has been packed and can no longer be cancelled
+  cancel-or-change-order: Once an order is Packed, we cannot stop it
+  cancel-or-change-order: When it comes back to us, we refund you in full, including shipping
+sit-p060
+  cancel-or-change-order: We can change the address only before the order is Packed, and only to an address in the same country
+sit-p061
+  cancel-or-change-order: You cannot add items to an order that has already been placed
+  cancel-or-change-order: Cancel the order (if it is not Packed yet) and place a new one
+sit-p063
+  order-status: We authorize your payment when you place the order and charge it when the order ships
+sit-p064
+  order-status: If an order stays in Placed for more than 2 hours
+  order-status: We email you if we need anything
+sit-p065
+  order-status: If the estimated ship date moves by more than 30 days
+sit-p066
+  preorders: If the price of a pre-ordered item drops between the day you order and the day it ships, you pay the lower price
+  preorders: We apply it automatically
+sit-p067
+  orders-held-for-fraud-checks: If we do not hear from you within 48 hours, we cancel the order and release the payment authorization
+  orders-held-for-fraud-checks: Do not send the full card number, the security code or your password
+sit-p069
+  preorders: You can cancel a pre-order at any time before it ships, from the order page

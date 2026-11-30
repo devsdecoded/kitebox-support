@@ -1,0 +1,16 @@
+[
+ {
+  "method": "qwen3-embedding 0.6b, instruction on queries",
+  "queries": 699,
+  "ndcg@10": 0.5379,
+  "recall@10": 0.6492,
+  "recall@100": 0.8596
+ },
+ {
+  "method": "qwen3-embedding 0.6b, instruction on both sides",
+  "queries": 699,
+  "ndcg@10": 0.5236,
+  "recall@10": 0.6439,
+  "recall@100": 0.8661
+ }
+]

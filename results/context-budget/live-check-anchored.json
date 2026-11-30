@@ -1,0 +1,118 @@
+{
+  "runtime_version": "0.40.18",
+  "model": "kitebox-qwen3.5-4b-16k:latest",
+  "model_digest": "9bbe8af8de8bc5401883d7b6806a0e60a54c0eec5c83eef2df21746c7d6860b1",
+  "options": {
+    "num_ctx": 16384,
+    "seed": 42,
+    "temperature": 0,
+    "num_predict": 225,
+    "presence_penalty": 0
+  },
+  "source_sha256": {
+    "delivery-problems": "aaa92041d51c04b2cc42db41c79d122b4990371d7ce4e851bb6f71ec48335bba",
+    "holiday-returns-2025": "db20c26929794c07f00ec6158edd12d37a137bd614ba2f15e8b09bb1637f22e3",
+    "holiday-returns-2026": "977239a32313bac5aaf20876bf37a8b80ff3a764fae3c2406e07c105e46ef2d5",
+    "price-adjustment-and-match": "554eb7017b40127ffc57efb614627f8746aa1d152799f0a0dffd10e356d0109a",
+    "returns-us": "ceaa40b8221e6e87072a9e67a43fb4a532b23653f16b83c0d1409d57e1dcf1f5",
+    "start-a-return": "609e839cfc6811dcff4de9ab0b73074426b730e00d2d7e36d7abc964bf2ce522",
+    "warranty-kite": "c0d702e4fa782ecf0ac04d714be24ce1d8a6fecf4a470092dda5fd2d8c098713"
+  },
+  "representation": "Serialized projection embedded as data in a common two-message request.",
+  "scope": "Single matched Flash Deal case with governing sentence restored. No stress inference.",
+  "complete": true,
+  "summary": {
+    "full": {
+      "recorded": 1,
+      "factual_matches": 1,
+      "reference_matches": 1,
+      "mean_reported_prompt_tokens": 436
+    },
+    "compact": {
+      "recorded": 1,
+      "factual_matches": 1,
+      "reference_matches": 1,
+      "mean_reported_prompt_tokens": 404
+    },
+    "pinned": {
+      "recorded": 1,
+      "factual_matches": 1,
+      "reference_matches": 1,
+      "mean_reported_prompt_tokens": 304
+    }
+  },
+  "rows": [
+    {
+      "case": "flash-sale",
+      "strategy": "pinned",
+      "ready_fixture": true,
+      "expected": "The offer is excluded from price adjustment",
+      "expected_evidence_ref": "price-adjustment-and-match:2026-10-20",
+      "chosen": "The offer is excluded from price adjustment",
+      "chosen_evidence_ref": "price-adjustment-and-match:2026-10-20",
+      "answer_match": true,
+      "reference_match": true,
+      "prompt_tokens": 304,
+      "output_tokens": 33,
+      "finish": "stop",
+      "wall_seconds": 11.293,
+      "content": "{\"answer\":\"The offer is excluded from price adjustment\",\"evidence_ref\":\"price-adjustment-and-match:2026-10-20\"}",
+      "choice_order": [
+        "Unknown",
+        "The offer is excluded from price adjustment",
+        "The offer qualifies if it is the first price adjustment",
+        "Only Plus can use this offer"
+      ],
+      "replay_envelope_utf8_bytes": 745,
+      "live_user_content_utf8_bytes": 983
+    },
+    {
+      "case": "flash-sale",
+      "strategy": "full",
+      "ready_fixture": true,
+      "expected": "The offer is excluded from price adjustment",
+      "expected_evidence_ref": "price-adjustment-and-match:2026-10-20",
+      "chosen": "The offer is excluded from price adjustment",
+      "chosen_evidence_ref": "price-adjustment-and-match:2026-10-20",
+      "answer_match": true,
+      "reference_match": true,
+      "prompt_tokens": 436,
+      "output_tokens": 33,
+      "finish": "stop",
+      "wall_seconds": 1.365,
+      "content": "{\"answer\":\"The offer is excluded from price adjustment\",\"evidence_ref\":\"price-adjustment-and-match:2026-10-20\"}",
+      "choice_order": [
+        "Unknown",
+        "The offer is excluded from price adjustment",
+        "The offer qualifies if it is the first price adjustment",
+        "Only Plus can use this offer"
+      ],
+      "replay_envelope_utf8_bytes": 1331,
+      "live_user_content_utf8_bytes": 1569
+    },
+    {
+      "case": "flash-sale",
+      "strategy": "compact",
+      "ready_fixture": true,
+      "expected": "The offer is excluded from price adjustment",
+      "expected_evidence_ref": "price-adjustment-and-match:2026-10-20",
+      "chosen": "The offer is excluded from price adjustment",
+      "chosen_evidence_ref": "price-adjustment-and-match:2026-10-20",
+      "answer_match": true,
+      "reference_match": true,
+      "prompt_tokens": 404,
+      "output_tokens": 33,
+      "finish": "stop",
+      "wall_seconds": 1.061,
+      "content": "{\"answer\":\"The offer is excluded from price adjustment\",\"evidence_ref\":\"price-adjustment-and-match:2026-10-20\"}",
+      "choice_order": [
+        "Unknown",
+        "The offer is excluded from price adjustment",
+        "The offer qualifies if it is the first price adjustment",
+        "Only Plus can use this offer"
+      ],
+      "replay_envelope_utf8_bytes": 1149,
+      "live_user_content_utf8_bytes": 1387
+    }
+  ]
+}

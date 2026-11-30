@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sit-p106",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "price-adjustment-and-match#4",
+      "promo-codes#5",
+      "guide-kite-speaker-max#1",
+      "guide-kite-speaker-max#0",
+      "guide-kite-speaker-max#22"
+    ]
+  },
+  {
+    "id": "sit-p137",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "wipe-device-before-return#1",
+      "guide-kite-book-14#26",
+      "troubleshoot-kite-laptops-tablets#14",
+      "returns-us#2",
+      "guide-kite-book-14-pro#33"
+    ]
+  },
+  {
+    "id": "sit-x070",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "price-adjustment-and-match#3",
+      "news-holiday-shipping-cutoffs-2026#1",
+      "holiday-returns-2026#0",
+      "news-holiday-event-2026#2",
+      "news-holiday-event-2026#1"
+    ]
+  },
+  {
+    "id": "sit-p039",
+    "one_query_evidence_complete": true,
+    "chunks": [
+      "returns-eu#3",
+      "shipping-eu#1",
+      "price-errors-and-order-cancellation-by-kitebox#3",
+      "holiday-shipping-cutoffs-2026#4",
+      "refunds#5"
+    ]
+  },
+  {
+    "id": "sit-p035",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "split-payments-and-gift-cards#4",
+      "split-payments-and-gift-cards#3",
+      "start-a-return#5",
+      "price-errors-and-order-cancellation-by-kitebox#3",
+      "split-payments-and-gift-cards#2"
+    ]
+  },
+  {
+    "id": "sit-x063",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "guide-kite-buds-2-pro#1",
+      "guide-kite-buds-2#1",
+      "setup-new-device-kite-app#1",
+      "troubleshoot-kite-audio-sound#16",
+      "guide-kite-buds-2-pro#23"
+    ]
+  },
+  {
+    "id": "sit-x043",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "holiday-shipping-cutoffs-2026#1",
+      "shipping-us#0",
+      "holiday-shipping-cutoffs-2026#3",
+      "international-orders#1",
+      "international-orders#0"
+    ]
+  },
+  {
+    "id": "sit-p072",
+    "one_query_evidence_complete": true,
+    "chunks": [
+      "kitebox-plus#3",
+      "kitebox-plus-for-families#1",
+      "shipping-us#1",
+      "holiday-shipping-cutoffs-2026#4",
+      "holiday-shipping-cutoffs-2026#2"
+    ]
+  },
+  {
+    "id": "sit-x072",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "guide-kite-buds-2-pro#22",
+      "guide-kite-over-ear-700#1",
+      "guide-kite-over-ear-700#0",
+      "guide-kite-over-ear-700#20",
+      "guide-kite-buds-2-pro#1"
+    ]
+  },
+  {
+    "id": "sit-x052",
+    "one_query_evidence_complete": true,
+    "chunks": [
+      "refunds#2",
+      "business-orders#4",
+      "order-confirmation-and-invoices#5",
+      "news-policy-return-shipping-fee#0",
+      "promo-codes#5"
+    ]
+  },
+  {
+    "id": "sit-p011",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "holiday-returns-2026#2",
+      "guide-kite-speaker-max#22",
+      "guide-kite-speaker-max#0",
+      "guide-kite-speaker-max#1",
+      "guide-kite-speaker-max#21"
+    ]
+  },
+  {
+    "id": "sit-x078",
+    "one_query_evidence_complete": false,
+    "chunks": [
+      "accessibility-support#6",
+      "contact-us#2",
+      "accessibility-support#1",
+      "contact-us#0",
+      "terms-of-sale#43"
+    ]
+  }
+]

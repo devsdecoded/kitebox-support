@@ -1,0 +1,60 @@
+{
+ "follow-ups (hit@5)": {
+  "raw last message": {
+   "ALL": 0.233,
+   "set:docs": 0.25,
+   "set:customer": 0.225,
+   "n": 60
+  },
+  "whole conversation": {
+   "ALL": 0.533,
+   "set:docs": 0.75,
+   "set:customer": 0.425,
+   "n": 60
+  },
+  "LLM rewrite": {
+   "ALL": 0.5,
+   "set:docs": 0.7,
+   "set:customer": 0.4,
+   "n": 60
+  },
+  "examples": {
+   "conv-01": "Can I return opened Kitebox Plus earbuds in the US, and what is the return window?",
+   "conv-02": "Can Express shipping be delivered to Tenerife in the EU?",
+   "conv-03": "How do I reset the Kite Buds 2 Pro?",
+   "conv-04": "Does the Kite Bank 10K support pass-through charging?",
+   "conv-05": "What is the return deadline for an opened laptop in the US?",
+   "conv-06": "What does error E03 mean on my Kite Plug, and does the Kite Camera have the same limitation regarding 5 GHz networks?",
+   "conv-07": "How long does it take for a refund issued via SplitPay to appear on my credit card?",
+   "conv-08": "Does the 1-year Kite warranty on Kite Buds 2 cover water damage incurred from wearing them in the shower?"
+  }
+ },
+ "multi-question (hit@5)": {
+  "one search": {
+   "ALL": 0.5,
+   "set:docs": 0.333,
+   "set:customer": 0.6,
+   "n": 16
+  },
+  "split and merge": {
+   "ALL": 0.188,
+   "set:docs": 0.167,
+   "set:customer": 0.2,
+   "n": 16
+  }
+ },
+ "HyDE (hit@5)": {
+  "question": {
+   "ALL": 0.513,
+   "set:docs": 0.655,
+   "set:customer": 0.423,
+   "n": 591
+  },
+  "HyDE passage": {
+   "ALL": 0.58,
+   "set:docs": 0.716,
+   "set:customer": 0.494,
+   "n": 591
+  }
+ }
+}

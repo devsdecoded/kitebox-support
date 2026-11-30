@@ -1,0 +1,42 @@
+{
+  "source": "practitioner-benchmark/trials.jsonl",
+  "provenance": "practitioner-benchmark/manifest.json",
+  "runtime": "0.40.18",
+  "models": {
+    "kitebox-qwen3.5-4b-16k:latest": "9bbe8af8de8bc5401883d7b6806a0e60a54c0eec5c83eef2df21746c7d6860b1",
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d"
+  },
+  "scope": "Wall time is measured elapsed time including the final answer/check. Token counts sum the model calls in a run, then average by route. Includes cold-load time if it occurred. The question benchmark covers read-only help-center retrieval.",
+  "variants": {
+    "fixed": {
+      "runs": 24,
+      "mean_model_calls": 1,
+      "mean_prompt_tokens": 878.1666666666666,
+      "mean_generated_tokens": 96.58333333333333,
+      "median_elapsed_seconds": 2.232622650000849,
+      "mean_searches": 1,
+      "complete_evidence": 10,
+      "scoped_successes": 15
+    },
+    "batch": {
+      "runs": 24,
+      "mean_model_calls": 2,
+      "mean_prompt_tokens": 1606.875,
+      "mean_generated_tokens": 137.29166666666666,
+      "median_elapsed_seconds": 3.8690156000011484,
+      "mean_searches": 3,
+      "complete_evidence": 15,
+      "scoped_successes": 15
+    },
+    "adaptive": {
+      "runs": 24,
+      "mean_model_calls": 2.875,
+      "mean_prompt_tokens": 2982.75,
+      "mean_generated_tokens": 138.875,
+      "median_elapsed_seconds": 3.746841250002035,
+      "mean_searches": 2.5833333333333335,
+      "complete_evidence": 13,
+      "scoped_successes": 15
+    }
+  }
+}

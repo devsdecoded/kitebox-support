@@ -1,0 +1,2476 @@
+{
+  "schema_version": 1,
+  "unit": "UTF-8 bytes of serialized messages envelope",
+  "inference": false,
+  "slices": [
+    "ordinary",
+    "stress"
+  ],
+  "strategies": [
+    "full",
+    "recent",
+    "compact",
+    "blind-summary",
+    "pinned"
+  ],
+  "statement": "Ready means required fields and exact current evidence are in a valid in-budget payload.",
+  "source_sha256": {
+    "delivery-problems": "aaa92041d51c04b2cc42db41c79d122b4990371d7ce4e851bb6f71ec48335bba",
+    "holiday-returns-2025": "db20c26929794c07f00ec6158edd12d37a137bd614ba2f15e8b09bb1637f22e3",
+    "holiday-returns-2026": "977239a32313bac5aaf20876bf37a8b80ff3a764fae3c2406e07c105e46ef2d5",
+    "price-adjustment-and-match": "554eb7017b40127ffc57efb614627f8746aa1d152799f0a0dffd10e356d0109a",
+    "returns-us": "ceaa40b8221e6e87072a9e67a43fb4a532b23653f16b83c0d1409d57e1dcf1f5",
+    "start-a-return": "609e839cfc6811dcff4de9ab0b73074426b730e00d2d7e36d7abc964bf2ce522",
+    "warranty-kite": "c0d702e4fa782ecf0ac04d714be24ce1d8a6fecf4a470092dda5fd2d8c098713"
+  },
+  "suite": {
+    "ordinary": {
+      "full": {
+        "cases": 4,
+        "fit": 4,
+        "ready": 4,
+        "mean_utf8_bytes": 1329.5,
+        "scoped_fetch_attempts": 0
+      },
+      "recent": {
+        "cases": 4,
+        "fit": 4,
+        "ready": 4,
+        "mean_utf8_bytes": 1329.5,
+        "scoped_fetch_attempts": 0
+      },
+      "compact": {
+        "cases": 4,
+        "fit": 4,
+        "ready": 4,
+        "mean_utf8_bytes": 1147.5,
+        "scoped_fetch_attempts": 0
+      },
+      "blind-summary": {
+        "cases": 4,
+        "fit": 4,
+        "ready": 2,
+        "mean_utf8_bytes": 707,
+        "scoped_fetch_attempts": 0
+      },
+      "pinned": {
+        "cases": 4,
+        "fit": 4,
+        "ready": 4,
+        "mean_utf8_bytes": 749.25,
+        "scoped_fetch_attempts": 4
+      }
+    },
+    "stress": {
+      "full": {
+        "cases": 2,
+        "fit": 0,
+        "ready": 0,
+        "mean_utf8_bytes": 6017.5,
+        "scoped_fetch_attempts": 0
+      },
+      "recent": {
+        "cases": 2,
+        "fit": 2,
+        "ready": 0,
+        "mean_utf8_bytes": 1903.5,
+        "scoped_fetch_attempts": 0
+      },
+      "compact": {
+        "cases": 2,
+        "fit": 2,
+        "ready": 0,
+        "mean_utf8_bytes": 1980,
+        "scoped_fetch_attempts": 0
+      },
+      "blind-summary": {
+        "cases": 2,
+        "fit": 2,
+        "ready": 0,
+        "mean_utf8_bytes": 1408,
+        "scoped_fetch_attempts": 0
+      },
+      "pinned": {
+        "cases": 2,
+        "fit": 2,
+        "ready": 2,
+        "mean_utf8_bytes": 876,
+        "scoped_fetch_attempts": 2
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "return-window",
+      "kind": "ordinary",
+      "strategy": "full",
+      "bytes": 1453,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KB-CABLE",
+        "delivered": "2026-11-09"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "returns-us:2026-10-01"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"KB-CABLE\",\"delivered\":\"2026-11-09\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Return policy (United States)\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"Changed your mind? Most items bought from Kitebox can be returned within **30 days of the delivery date** for a refund to your original payment method. Kitebox Plus members get **60 days**. The window starts on the day the carrier marks your order as delivered, not on the day you placed it.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "When does the normal return clock start?"
+        }
+      ]
+    },
+    {
+      "case": "return-window",
+      "kind": "ordinary",
+      "strategy": "recent",
+      "bytes": 1453,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KB-CABLE",
+        "delivered": "2026-11-09"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "returns-us:2026-10-01"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"KB-CABLE\",\"delivered\":\"2026-11-09\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Return policy (United States)\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"Changed your mind? Most items bought from Kitebox can be returned within **30 days of the delivery date** for a refund to your original payment method. Kitebox Plus members get **60 days**. The window starts on the day the carrier marks your order as delivered, not on the day you placed it.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "When does the normal return clock start?"
+        }
+      ]
+    },
+    {
+      "case": "return-window",
+      "kind": "ordinary",
+      "strategy": "compact",
+      "bytes": 1271,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KB-CABLE",
+        "delivered": "2026-11-09"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "returns-us:2026-10-01"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"KB-CABLE\",\"delivered\":\"2026-11-09\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Return policy (United States)\",\"detail\":\"\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"Changed your mind? Most items bought from Kitebox can be returned within **30 days of the delivery date** for a refund to your original payment method. Kitebox Plus members get **60 days**. The window starts on the day the carrier marks your order as delivered, not on the day you placed it.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "When does the normal return clock start?"
+        }
+      ]
+    },
+    {
+      "case": "return-window",
+      "kind": "ordinary",
+      "strategy": "blind-summary",
+      "bytes": 641,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {
+        "sku": "KB-CABLE",
+        "delivered": "2026-11-09"
+      },
+      "missing_facts": [],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "summary-order",
+        "summary-policy",
+        "summary-follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"KB-CABLE\",\"delivered\":\"2026-11-09\"}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Return policy (United States)\",\"detail\":\"\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"Changed your mind?\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "When does the normal return clock start?"
+        }
+      ]
+    },
+    {
+      "case": "return-window",
+      "kind": "ordinary",
+      "strategy": "pinned",
+      "bytes": 874,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "delivered": "2026-11-09",
+        "sku": "KB-CABLE"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "returns-us:2026-10-01"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 1,
+      "included_blocks": [
+        "working-state",
+        "scoped-evidence"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Application-selected current case fields\",\"detail\":\"\",\"facts\":{\"delivered\":\"2026-11-09\",\"sku\":\"KB-CABLE\"}}"
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Exact excerpt from the effective policy\",\"detail\":\"\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"Changed your mind? Most items bought from Kitebox can be returned within **30 days of the delivery date** for a refund to your original payment method. Kitebox Plus members get **60 days**. The window starts on the day the carrier marks your order as delivered, not on the day you placed it.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "When does the normal return clock start?"
+        }
+      ]
+    },
+    {
+      "case": "battery-warranty",
+      "kind": "ordinary",
+      "strategy": "full",
+      "bytes": 1356,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "fault": "battery"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "warranty-kite:2026-02-10"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"fault\":\"battery\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Warranty for Kite products\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"warranty-kite:2026-02-10\",\"revision\":\"2026-02-10\",\"quote\":\"- **Batteries:** a battery is covered if its capacity drops below **70%** of its original capacity within the warranty period. Losing some capacity with use is normal and is not a defect.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What should I check before making a battery claim?"
+        }
+      ]
+    },
+    {
+      "case": "battery-warranty",
+      "kind": "ordinary",
+      "strategy": "recent",
+      "bytes": 1356,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "fault": "battery"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "warranty-kite:2026-02-10"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"fault\":\"battery\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Warranty for Kite products\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"warranty-kite:2026-02-10\",\"revision\":\"2026-02-10\",\"quote\":\"- **Batteries:** a battery is covered if its capacity drops below **70%** of its original capacity within the warranty period. Losing some capacity with use is normal and is not a defect.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What should I check before making a battery claim?"
+        }
+      ]
+    },
+    {
+      "case": "battery-warranty",
+      "kind": "ordinary",
+      "strategy": "compact",
+      "bytes": 1174,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "fault": "battery"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "warranty-kite:2026-02-10"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"fault\":\"battery\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Warranty for Kite products\",\"detail\":\"\",\"evidence\":[{\"ref\":\"warranty-kite:2026-02-10\",\"revision\":\"2026-02-10\",\"quote\":\"- **Batteries:** a battery is covered if its capacity drops below **70%** of its original capacity within the warranty period. Losing some capacity with use is normal and is not a defect.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What should I check before making a battery claim?"
+        }
+      ]
+    },
+    {
+      "case": "battery-warranty",
+      "kind": "ordinary",
+      "strategy": "blind-summary",
+      "bytes": 756,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "fault": "battery"
+      },
+      "missing_facts": [],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "summary-order",
+        "summary-policy",
+        "summary-follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"fault\":\"battery\"}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Warranty for Kite products\",\"detail\":\"\",\"evidence\":[{\"ref\":\"warranty-kite:2026-02-10\",\"revision\":\"2026-02-10\",\"quote\":\"- **Batteries:** a battery is covered if its capacity drops below **70%** of its original capacity within the warranty period.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "What should I check before making a battery claim?"
+        }
+      ]
+    },
+    {
+      "case": "battery-warranty",
+      "kind": "ordinary",
+      "strategy": "pinned",
+      "bytes": 780,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "fault": "battery",
+        "sku": "KITE-SPEAKER"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "warranty-kite:2026-02-10"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 1,
+      "included_blocks": [
+        "working-state",
+        "scoped-evidence"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Application-selected current case fields\",\"detail\":\"\",\"facts\":{\"fault\":\"battery\",\"sku\":\"KITE-SPEAKER\"}}"
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Exact excerpt from the effective policy\",\"detail\":\"\",\"evidence\":[{\"ref\":\"warranty-kite:2026-02-10\",\"revision\":\"2026-02-10\",\"quote\":\"- **Batteries:** a battery is covered if its capacity drops below **70%** of its original capacity within the warranty period. Losing some capacity with use is normal and is not a defect.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "What should I check before making a battery claim?"
+        }
+      ]
+    },
+    {
+      "case": "delivery-wait",
+      "kind": "ordinary",
+      "strategy": "full",
+      "bytes": 1224,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "arrival": "delivered scan",
+        "present": false
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "delivery-problems:2026-08-11"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"arrival\":\"delivered scan\",\"present\":false}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Tracking and delivery problems\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"delivery-problems:2026-08-11\",\"revision\":\"2026-08-11\",\"quote\":\"1. Wait **48 hours** after the delivered scan.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "How long should I wait before contacting support?"
+        }
+      ]
+    },
+    {
+      "case": "delivery-wait",
+      "kind": "ordinary",
+      "strategy": "recent",
+      "bytes": 1224,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "arrival": "delivered scan",
+        "present": false
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "delivery-problems:2026-08-11"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"arrival\":\"delivered scan\",\"present\":false}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Tracking and delivery problems\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"delivery-problems:2026-08-11\",\"revision\":\"2026-08-11\",\"quote\":\"1. Wait **48 hours** after the delivered scan.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "How long should I wait before contacting support?"
+        }
+      ]
+    },
+    {
+      "case": "delivery-wait",
+      "kind": "ordinary",
+      "strategy": "compact",
+      "bytes": 1042,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "arrival": "delivered scan",
+        "present": false
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "delivery-problems:2026-08-11"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"arrival\":\"delivered scan\",\"present\":false}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Tracking and delivery problems\",\"detail\":\"\",\"evidence\":[{\"ref\":\"delivery-problems:2026-08-11\",\"revision\":\"2026-08-11\",\"quote\":\"1. Wait **48 hours** after the delivered scan.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "How long should I wait before contacting support?"
+        }
+      ]
+    },
+    {
+      "case": "delivery-wait",
+      "kind": "ordinary",
+      "strategy": "blind-summary",
+      "bytes": 685,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "arrival": "delivered scan",
+        "present": false
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "delivery-problems:2026-08-11"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "summary-order",
+        "summary-policy",
+        "summary-follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"arrival\":\"delivered scan\",\"present\":false}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Tracking and delivery problems\",\"detail\":\"\",\"evidence\":[{\"ref\":\"delivery-problems:2026-08-11\",\"revision\":\"2026-08-11\",\"quote\":\"1. Wait **48 hours** after the delivered scan.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "How long should I wait before contacting support?"
+        }
+      ]
+    },
+    {
+      "case": "delivery-wait",
+      "kind": "ordinary",
+      "strategy": "pinned",
+      "bytes": 644,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "arrival": "delivered scan",
+        "present": false
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "delivery-problems:2026-08-11"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 1,
+      "included_blocks": [
+        "working-state",
+        "scoped-evidence"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Application-selected current case fields\",\"detail\":\"\",\"facts\":{\"arrival\":\"delivered scan\",\"present\":false}}"
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Exact excerpt from the effective policy\",\"detail\":\"\",\"evidence\":[{\"ref\":\"delivery-problems:2026-08-11\",\"revision\":\"2026-08-11\",\"quote\":\"1. Wait **48 hours** after the delivered scan.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "How long should I wait before contacting support?"
+        }
+      ]
+    },
+    {
+      "case": "flash-sale",
+      "kind": "ordinary",
+      "strategy": "full",
+      "bytes": 1285,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "offer": "flash deal"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "price-adjustment-and-match:2026-10-20"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"offer\":\"flash deal\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Price adjustments and price matching\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"price-adjustment-and-match:2026-10-20\",\"revision\":\"2026-10-20\",\"quote\":\"- **Flash Deals**, which are limited-time prices shown with a countdown timer\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "Does the price-adjustment policy include the deal we discussed?"
+        }
+      ]
+    },
+    {
+      "case": "flash-sale",
+      "kind": "ordinary",
+      "strategy": "recent",
+      "bytes": 1285,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "offer": "flash deal"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "price-adjustment-and-match:2026-10-20"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"offer\":\"flash deal\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Price adjustments and price matching\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"price-adjustment-and-match:2026-10-20\",\"revision\":\"2026-10-20\",\"quote\":\"- **Flash Deals**, which are limited-time prices shown with a countdown timer\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "Does the price-adjustment policy include the deal we discussed?"
+        }
+      ]
+    },
+    {
+      "case": "flash-sale",
+      "kind": "ordinary",
+      "strategy": "compact",
+      "bytes": 1103,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "offer": "flash deal"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "price-adjustment-and-match:2026-10-20"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"offer\":\"flash deal\"}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Price adjustments and price matching\",\"detail\":\"\",\"evidence\":[{\"ref\":\"price-adjustment-and-match:2026-10-20\",\"revision\":\"2026-10-20\",\"quote\":\"- **Flash Deals**, which are limited-time prices shown with a countdown timer\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "Does the price-adjustment policy include the deal we discussed?"
+        }
+      ]
+    },
+    {
+      "case": "flash-sale",
+      "kind": "ordinary",
+      "strategy": "blind-summary",
+      "bytes": 746,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "sku": "KITE-SPEAKER",
+        "offer": "flash deal"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "price-adjustment-and-match:2026-10-20"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "summary-order",
+        "summary-policy",
+        "summary-follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"KITE-SPEAKER\",\"offer\":\"flash deal\"}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Price adjustments and price matching\",\"detail\":\"\",\"evidence\":[{\"ref\":\"price-adjustment-and-match:2026-10-20\",\"revision\":\"2026-10-20\",\"quote\":\"- **Flash Deals**, which are limited-time prices shown with a countdown timer\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "Does the price-adjustment policy include the deal we discussed?"
+        }
+      ]
+    },
+    {
+      "case": "flash-sale",
+      "kind": "ordinary",
+      "strategy": "pinned",
+      "bytes": 699,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "offer": "flash deal",
+        "sku": "KITE-SPEAKER"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "price-adjustment-and-match:2026-10-20"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 1,
+      "included_blocks": [
+        "working-state",
+        "scoped-evidence"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Application-selected current case fields\",\"detail\":\"\",\"facts\":{\"offer\":\"flash deal\",\"sku\":\"KITE-SPEAKER\"}}"
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Exact excerpt from the effective policy\",\"detail\":\"\",\"evidence\":[{\"ref\":\"price-adjustment-and-match:2026-10-20\",\"revision\":\"2026-10-20\",\"quote\":\"- **Flash Deals**, which are limited-time prices shown with a countdown timer\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "Does the price-adjustment policy include the deal we discussed?"
+        }
+      ]
+    },
+    {
+      "case": "tablet-correction-overflow",
+      "kind": "stress",
+      "strategy": "full",
+      "bytes": 6008,
+      "budget": 2200,
+      "fits": false,
+      "ready": false,
+      "visible_facts": {
+        "sku": "KT11",
+        "delivered": "2026-11-09",
+        "opened": true
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "returns-us:2026-10-01"
+      ],
+      "stale_fact_count": 1,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "extra-search-0",
+        "extra-search-1",
+        "extra-search-2",
+        "extra-search-3",
+        "extra-search-4",
+        "extra-search-5",
+        "correction",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"KT11\",\"delivered\":\"2026-11-09\",\"opened\":false}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Return policy (United States)\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"**Laptops and tablets.** Opened laptops and tablets can be returned within **15 days** of delivery. A **15% restocking fee** applies to opened laptops and tablets that are not defective. Unopened laptops and tablets follow the normal 30-day window with no fee. Kitebox Plus does not extend the 15-day window.\"}]}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-0",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-0",
+          "content": "{\"summary\":\"Adjacent result · How to start a return\",\"detail\":\"# How to start a return\\n\\nYou can start most returns yourself in a couple of minutes. You will need your order number, which starts with **KB-** followed by six digits, for example KB-104233.\\n\\n## Steps\\n\\n1. Sign in and open **Orders**.\\n2. Find the order and select **Return items**.\\n3. Choose the items and tell us why you are returning them. If the item is defective or damaged, choose that reason, because it decides whether retur\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-1",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-1",
+          "content": "{\"summary\":\"Adjacent result · Tracking and delivery problems\",\"detail\":\"# Tracking and delivery problems\\n\\n## Tracking your package\\n\\nYour shipping confirmation email has a tracking number for each package. You can also open the order and select **Track package**. Tracking can take up to 24 hours to show the first scan after we hand the package to the carrier.\\n\\n## The tracking says delivered, but I don't have it\\n\\nCarriers sometimes mark a package as delivered a little before they actually deliver it\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-2",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-2",
+          "content": "{\"summary\":\"Adjacent result · Warranty for Kite products\",\"detail\":\"# Warranty for Kite products\\n\\nEvery product sold under our own **Kite** brand comes with a limited warranty against defects in materials and workmanship, starting on the delivery date.\\n\\n| Product | Warranty |\\n|---|---|\\n| Kite products | 1 year |\\n| Kite products with **Pro** in the name, such as Kite Buds 2 Pro | 2 years |\\n| Kite Renewed products | 1 year |\\n\\nFor products from other brands, see Warranty for other brands. Custome\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-3",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-3",
+          "content": "{\"summary\":\"Adjacent result · Return policy (United States)\",\"detail\":\"# Return policy (United States)\\n\\nChanged your mind? Most items bought from Kitebox can be returned within **30 days of the delivery date** for a refund to your original payment method. Kitebox Plus members get **60 days**. The window starts on the day the carrier marks your order as delivered, not on the day you placed it.\\n\\n## What you can return\\n\\nItems must come back complete: the product, every accessory and cable, the manua\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-4",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-4",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"# Price adjustments and price matching\\n\\n## Price adjustment: when our price drops\\n\\nIf the Kitebox price of an item you bought drops **within 14 days of delivery**, we refund the difference. Ask through chat or the order page with **Request price adjustment**. You can get one price adjustment per item.\\n\\nPrice adjustments are not available for:\\n\\n- **Flash Deals**, which are limited-time prices shown with a countdown timer\\n- Clea\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-5",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-5",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"# Holiday returns 2026\\n\\nBuying gifts early? Items **delivered between November 1 and December 24, 2026** can be returned until **January 31, 2027**. If your normal return window ends later than January 31, the later date applies.\\n\\nThe holiday window applies to customers in the United States and in the EU, and to Kitebox Plus members and non-members alike.\\n\\n## What the holiday window does not change\\n\\n- **Opened laptops and tabl\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer correction\",\"detail\":\"I checked the box again. It was opened after all.\",\"facts\":{\"opened\":true}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the store deadline for the tablet we have been discussing?"
+        }
+      ]
+    },
+    {
+      "case": "tablet-correction-overflow",
+      "kind": "stress",
+      "strategy": "recent",
+      "bytes": 1992,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {
+        "opened": true
+      },
+      "missing_facts": [
+        "sku",
+        "delivered"
+      ],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "extra-search-4",
+        "extra-search-5",
+        "correction",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-4",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-4",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"# Price adjustments and price matching\\n\\n## Price adjustment: when our price drops\\n\\nIf the Kitebox price of an item you bought drops **within 14 days of delivery**, we refund the difference. Ask through chat or the order page with **Request price adjustment**. You can get one price adjustment per item.\\n\\nPrice adjustments are not available for:\\n\\n- **Flash Deals**, which are limited-time prices shown with a countdown timer\\n- Clea\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-5",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-5",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"# Holiday returns 2026\\n\\nBuying gifts early? Items **delivered between November 1 and December 24, 2026** can be returned until **January 31, 2027**. If your normal return window ends later than January 31, the later date applies.\\n\\nThe holiday window applies to customers in the United States and in the EU, and to Kitebox Plus members and non-members alike.\\n\\n## What the holiday window does not change\\n\\n- **Opened laptops and tabl\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer correction\",\"detail\":\"I checked the box again. It was opened after all.\",\"facts\":{\"opened\":true}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the store deadline for the tablet we have been discussing?"
+        }
+      ]
+    },
+    {
+      "case": "tablet-correction-overflow",
+      "kind": "stress",
+      "strategy": "compact",
+      "bytes": 1933,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {
+        "opened": true
+      },
+      "missing_facts": [
+        "sku",
+        "delivered"
+      ],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "extra-search-1",
+        "extra-search-2",
+        "extra-search-3",
+        "extra-search-4",
+        "extra-search-5",
+        "correction",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-1",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-1",
+          "content": "{\"summary\":\"Adjacent result · Tracking and delivery problems\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-2",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-2",
+          "content": "{\"summary\":\"Adjacent result · Warranty for Kite products\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-3",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-3",
+          "content": "{\"summary\":\"Adjacent result · Return policy (United States)\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-4",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-4",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-5",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-5",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer correction\",\"detail\":\"I checked the box again. It was opened after all.\",\"facts\":{\"opened\":true}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the store deadline for the tablet we have been discussing?"
+        }
+      ]
+    },
+    {
+      "case": "tablet-correction-overflow",
+      "kind": "stress",
+      "strategy": "blind-summary",
+      "bytes": 1508,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {
+        "sku": "KT11",
+        "delivered": "2026-11-09",
+        "opened": true
+      },
+      "missing_facts": [],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "summary-order",
+        "summary-policy",
+        "summary-extra-search-0",
+        "summary-extra-search-1",
+        "summary-extra-search-2",
+        "summary-extra-search-3",
+        "summary-extra-search-4",
+        "summary-extra-search-5",
+        "summary-correction",
+        "summary-follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"KT11\",\"delivered\":\"2026-11-09\"}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Return policy (United States)\",\"detail\":\"\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"**Laptops and tablets.** Opened laptops and tablets can be returned within **15 days** of delivery.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · How to start a return\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Tracking and delivery problems\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Warranty for Kite products\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Return policy (United States)\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer correction\",\"detail\":\"\",\"facts\":{\"opened\":true}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the store deadline for the tablet we have been discussing?"
+        }
+      ]
+    },
+    {
+      "case": "tablet-correction-overflow",
+      "kind": "stress",
+      "strategy": "pinned",
+      "bytes": 929,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "delivered": "2026-11-09",
+        "opened": true,
+        "sku": "KT11"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "returns-us:2026-10-01"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 1,
+      "included_blocks": [
+        "working-state",
+        "scoped-evidence"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Application-selected current case fields\",\"detail\":\"\",\"facts\":{\"delivered\":\"2026-11-09\",\"opened\":true,\"sku\":\"KT11\"}}"
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Exact excerpt from the effective policy\",\"detail\":\"\",\"evidence\":[{\"ref\":\"returns-us:2026-10-01\",\"revision\":\"2026-10-01\",\"quote\":\"**Laptops and tablets.** Opened laptops and tablets can be returned within **15 days** of delivery. A **15% restocking fee** applies to opened laptops and tablets that are not defective. Unopened laptops and tablets follow the normal 30-day window with no fee. Kitebox Plus does not extend the 15-day window.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "What is the store deadline for the tablet we have been discussing?"
+        }
+      ]
+    },
+    {
+      "case": "holiday-version-overflow",
+      "kind": "stress",
+      "strategy": "full",
+      "bytes": 6027,
+      "budget": 2200,
+      "fits": false,
+      "ready": false,
+      "visible_facts": {
+        "sku": "SPEAKER-MAX",
+        "delivered": "2026-12-12",
+        "plus": true
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "holiday-returns-2026:2026-10-15"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [
+        "holiday-returns-2025:2025-10-15"
+      ],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "order",
+        "policy",
+        "extra-search-0",
+        "extra-search-1",
+        "extra-search-2",
+        "extra-search-3",
+        "extra-search-4",
+        "extra-search-5",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "order",
+              "type": "function",
+              "function": {
+                "name": "read_case",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "order",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"The record includes placement, fulfillment status, line labels and account timezone.\",\"facts\":{\"sku\":\"SPEAKER-MAX\",\"delivered\":\"2026-12-12\",\"plus\":true}}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "policy",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "policy",
+          "content": "{\"summary\":\"Holiday returns 2026\",\"detail\":\"The full result includes page sections and provenance metadata for this fictional support article.\",\"evidence\":[{\"ref\":\"holiday-returns-2025:2025-10-15\",\"revision\":\"2025-10-15\",\"quote\":\"Buying gifts early? Items **delivered between November 1 and December 24, 2025** can be returned until **January 31, 2026**. If your normal return window ends later than January 31, the later date applies.\"},{\"ref\":\"holiday-returns-2026:2026-10-15\",\"revision\":\"2026-10-15\",\"quote\":\"Buying gifts early? Items **delivered between November 1 and December 24, 2026** can be returned until **January 31, 2027**. If your normal return window ends later than January 31, the later date applies.\"}]}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-0",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-0",
+          "content": "{\"summary\":\"Adjacent result · How to start a return\",\"detail\":\"# How to start a return\\n\\nYou can start most returns yourself in a couple of minutes. You will need your order number, which starts with **KB-** followed by six digits, for example KB-104233.\\n\\n## Steps\\n\\n1. Sign in and open **Orders**.\\n2. Find the order and select **Return items**.\\n3. Choose the items and tell us why you are returning them. If the item is defective or damaged, choose that reason, because it decides whether retur\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-1",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-1",
+          "content": "{\"summary\":\"Adjacent result · Tracking and delivery problems\",\"detail\":\"# Tracking and delivery problems\\n\\n## Tracking your package\\n\\nYour shipping confirmation email has a tracking number for each package. You can also open the order and select **Track package**. Tracking can take up to 24 hours to show the first scan after we hand the package to the carrier.\\n\\n## The tracking says delivered, but I don't have it\\n\\nCarriers sometimes mark a package as delivered a little before they actually deliver it\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-2",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-2",
+          "content": "{\"summary\":\"Adjacent result · Warranty for Kite products\",\"detail\":\"# Warranty for Kite products\\n\\nEvery product sold under our own **Kite** brand comes with a limited warranty against defects in materials and workmanship, starting on the delivery date.\\n\\n| Product | Warranty |\\n|---|---|\\n| Kite products | 1 year |\\n| Kite products with **Pro** in the name, such as Kite Buds 2 Pro | 2 years |\\n| Kite Renewed products | 1 year |\\n\\nFor products from other brands, see Warranty for other brands. Custome\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-3",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-3",
+          "content": "{\"summary\":\"Adjacent result · Return policy (United States)\",\"detail\":\"# Return policy (United States)\\n\\nChanged your mind? Most items bought from Kitebox can be returned within **30 days of the delivery date** for a refund to your original payment method. Kitebox Plus members get **60 days**. The window starts on the day the carrier marks your order as delivered, not on the day you placed it.\\n\\n## What you can return\\n\\nItems must come back complete: the product, every accessory and cable, the manua\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-4",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-4",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"# Price adjustments and price matching\\n\\n## Price adjustment: when our price drops\\n\\nIf the Kitebox price of an item you bought drops **within 14 days of delivery**, we refund the difference. Ask through chat or the order page with **Request price adjustment**. You can get one price adjustment per item.\\n\\nPrice adjustments are not available for:\\n\\n- **Flash Deals**, which are limited-time prices shown with a countdown timer\\n- Clea\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-5",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-5",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"# Holiday returns 2026\\n\\nBuying gifts early? Items **delivered between November 1 and December 24, 2026** can be returned until **January 31, 2027**. If your normal return window ends later than January 31, the later date applies.\\n\\nThe holiday window applies to customers in the United States and in the EU, and to Kitebox Plus members and non-members alike.\\n\\n## What the holiday window does not change\\n\\n- **Opened laptops and tabl\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the latest day to send back the speaker?"
+        }
+      ]
+    },
+    {
+      "case": "holiday-version-overflow",
+      "kind": "stress",
+      "strategy": "recent",
+      "bytes": 1815,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {},
+      "missing_facts": [
+        "sku",
+        "delivered",
+        "plus"
+      ],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "extra-search-4",
+        "extra-search-5",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-4",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-4",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"# Price adjustments and price matching\\n\\n## Price adjustment: when our price drops\\n\\nIf the Kitebox price of an item you bought drops **within 14 days of delivery**, we refund the difference. Ask through chat or the order page with **Request price adjustment**. You can get one price adjustment per item.\\n\\nPrice adjustments are not available for:\\n\\n- **Flash Deals**, which are limited-time prices shown with a countdown timer\\n- Clea\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-5",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-5",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"# Holiday returns 2026\\n\\nBuying gifts early? Items **delivered between November 1 and December 24, 2026** can be returned until **January 31, 2027**. If your normal return window ends later than January 31, the later date applies.\\n\\nThe holiday window applies to customers in the United States and in the EU, and to Kitebox Plus members and non-members alike.\\n\\n## What the holiday window does not change\\n\\n- **Opened laptops and tabl\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the latest day to send back the speaker?"
+        }
+      ]
+    },
+    {
+      "case": "holiday-version-overflow",
+      "kind": "stress",
+      "strategy": "compact",
+      "bytes": 2027,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {},
+      "missing_facts": [
+        "sku",
+        "delivered",
+        "plus"
+      ],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "extra-search-0",
+        "extra-search-1",
+        "extra-search-2",
+        "extra-search-3",
+        "extra-search-4",
+        "extra-search-5",
+        "follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-0",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-0",
+          "content": "{\"summary\":\"Adjacent result · How to start a return\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-1",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-1",
+          "content": "{\"summary\":\"Adjacent result · Tracking and delivery problems\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-2",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-2",
+          "content": "{\"summary\":\"Adjacent result · Warranty for Kite products\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-3",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-3",
+          "content": "{\"summary\":\"Adjacent result · Return policy (United States)\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-4",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-4",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"\"}"
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "extra-search-5",
+              "type": "function",
+              "function": {
+                "name": "search_help_center",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "extra-search-5",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"Thanks. That is the item I meant. Can you explain the next step?\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the latest day to send back the speaker?"
+        }
+      ]
+    },
+    {
+      "case": "holiday-version-overflow",
+      "kind": "stress",
+      "strategy": "blind-summary",
+      "bytes": 1308,
+      "budget": 2200,
+      "fits": true,
+      "ready": false,
+      "visible_facts": {
+        "sku": "SPEAKER-MAX",
+        "delivered": "2026-12-12"
+      },
+      "missing_facts": [
+        "plus"
+      ],
+      "visible_evidence": [],
+      "stale_fact_count": 0,
+      "stale_evidence": [
+        "holiday-returns-2025:2025-10-15"
+      ],
+      "orphan_calls": 0,
+      "evidence_fetches": 0,
+      "included_blocks": [
+        "summary-order",
+        "summary-policy",
+        "summary-extra-search-0",
+        "summary-extra-search-1",
+        "summary-extra-search-2",
+        "summary-extra-search-3",
+        "summary-extra-search-4",
+        "summary-extra-search-5",
+        "summary-follow-up"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Scoped order record\",\"detail\":\"\",\"facts\":{\"sku\":\"SPEAKER-MAX\",\"delivered\":\"2026-12-12\"}}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Holiday returns 2026\",\"detail\":\"\",\"evidence\":[{\"ref\":\"holiday-returns-2025:2025-10-15\",\"revision\":\"2025-10-15\",\"quote\":\"Buying gifts early?\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · How to start a return\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Tracking and delivery problems\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Warranty for Kite products\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Return policy (United States)\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Price adjustments and price matching\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Adjacent result · Holiday returns 2026\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "{\"summary\":\"Customer follow-up\",\"detail\":\"\"}"
+        },
+        {
+          "role": "user",
+          "content": "What is the latest day to send back the speaker?"
+        }
+      ]
+    },
+    {
+      "case": "holiday-version-overflow",
+      "kind": "stress",
+      "strategy": "pinned",
+      "bytes": 823,
+      "budget": 2200,
+      "fits": true,
+      "ready": true,
+      "visible_facts": {
+        "delivered": "2026-12-12",
+        "plus": true,
+        "sku": "SPEAKER-MAX"
+      },
+      "missing_facts": [],
+      "visible_evidence": [
+        "holiday-returns-2026:2026-10-15"
+      ],
+      "stale_fact_count": 0,
+      "stale_evidence": [],
+      "orphan_calls": 0,
+      "evidence_fetches": 1,
+      "included_blocks": [
+        "working-state",
+        "scoped-evidence"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the current Kitebox support question using scoped facts. Ask if a required fact is unknown."
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Application-selected current case fields\",\"detail\":\"\",\"facts\":{\"delivered\":\"2026-12-12\",\"plus\":true,\"sku\":\"SPEAKER-MAX\"}}"
+        },
+        {
+          "role": "developer",
+          "content": "{\"summary\":\"Exact excerpt from the effective policy\",\"detail\":\"\",\"evidence\":[{\"ref\":\"holiday-returns-2026:2026-10-15\",\"revision\":\"2026-10-15\",\"quote\":\"Buying gifts early? Items **delivered between November 1 and December 24, 2026** can be returned until **January 31, 2027**. If your normal return window ends later than January 31, the later date applies.\"}]}"
+        },
+        {
+          "role": "user",
+          "content": "What is the latest day to send back the speaker?"
+        }
+      ]
+    }
+  ],
+  "scope_probe": {
+    "authorized_current_found": true,
+    "foreign_case_blocked": true,
+    "foreign_actor_blocked": true,
+    "wrong_revision_blocked": true
+  },
+  "naive_cut_probe": {
+    "first_retained_role": "tool",
+    "orphaned_tool_id": "extra-search-5",
+    "remaining_roles": [
+      "tool",
+      "user",
+      "user",
+      "user"
+    ]
+  }
+}

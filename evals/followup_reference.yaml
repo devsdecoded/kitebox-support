@@ -1,0 +1,63 @@
+# A reference standalone question for each follow-up conversation: what a careful person would search for, written
+# from the conversation alone (the customer's and the assistant's words, nothing from the help pages). It is the
+# ceiling for query rewriting in lesson 7: no rewriter can do better than asking the right question.
+conv-01: Can I return earbuds that I have already opened in the US?
+conv-02: Does Express shipping in the EU deliver to Tenerife?
+conv-03: How do I reset the Kite Buds 2 Pro?
+conv-04: Does the Kite Bank 10K support pass-through charging?
+conv-05: How long do I have to return an opened laptop in the US?
+conv-06: Does the Kite camera only work on 2.4 GHz Wi-Fi, like the Kite Plug?
+conv-07: How long does a refund take when I paid with SplitPay?
+conv-08: Does the Kite warranty on Kite Buds 2 cover water damage from wearing them in the shower?
+conv-09: Is there a fee for returning an opened laptop in France?
+conv-10: Can I combine the student discount with a promo code?
+conv-11: Can the Kite Bank 30K be shipped with Next Day shipping in the US?
+conv-12: How long do I have to return an open-box product?
+conv-13: When do reward points expire?
+conv-14: My package was marked delivered 3 days ago and still has not arrived. What happens next?
+conv-15: Is a 1 meter Kite cable enough for the Kite Charge 100 Quad to charge the Kite Book 14 at full speed?
+conv-16: Can I still cancel my order when its status is already Packed?
+conv-17: How much do I pay for a Kitebox Care claim on a $129 product?
+conv-18: How do I factory reset the Kite bulb?
+conv-19: Can I use a gift card bought in Germany on the US store?
+conv-20: How do I switch between noise cancelling and Transparency mode on the Kite Buds 2 Pro?
+conv-p001: How much does it cost to return an item in Spain if I just changed my mind?
+conv-p002: From what order total is Standard delivery free in France?
+conv-p003: How does paying in installments work in Germany?
+conv-p004: Does a gift card bought on the Irish site expire?
+conv-p005: Can opened earbuds be returned in Italy?
+conv-p006: Is a fee taken for returning an opened laptop in the Netherlands?
+conv-p007: How much is Express delivery to Belgium, and how long does it take?
+conv-p008: How much does a single replacement earbud cost for the Kite Buds 2 Pro?
+conv-p009: If I lose one Kite Buds 2 Pro earbud, is that covered by the warranty, and what does a replacement cost?
+conv-p010: How do I force restart a frozen Kite Book 14 Pro?
+conv-p011: How many devices can the Kite over-ear headphones remember?
+conv-p012: Can the Kite Bank 30K power bank be shipped with Express or Next Day delivery?
+conv-p013: How long does the Kite Buds 2 Pro case take to charge on a wireless charging pad?
+conv-p014: How long does a Kite Bank 20K Pro take to recharge from empty?
+conv-p015: As a Kitebox Plus member, how long do I have to return a laptop?
+conv-p016: How long does a refund take for the part of an order paid with a gift card?
+conv-p017: Can I change my order's delivery address to an address in Canada?
+conv-p018: Does Kitebox Plus include free Next Day delivery?
+conv-p019: Does Kitebox match a cheaper price from another store?
+conv-p020: Can I use a promo code together with the student discount on a Kite Book?
+conv-p021: What is the Kitebox Care deductible for $79 earbuds?
+conv-p022: Do I get extra warranty rights on the Kite Cam Outdoor 2K because I live in the EU?
+conv-p023: What happens if the carrier's investigation cannot find my missing parcel?
+conv-p024: Do I pay return shipping for a damaged item or for a wrong item?
+conv-p025: Is the Kite Charge 65 Duo part of the charger recall?
+conv-p026: How can I make my Kitebox account more secure?
+conv-p027: Can I cancel a pre-order?
+conv-p028: Can I use a coupon on an order paid with gift cards?
+conv-p029: What happens to my trade-in if the device has a cracked screen that I did not mention?
+conv-p030: When do the five dollar rewards expire?
+conv-p031: Can Express shipping deliver to a PO box in the US?
+conv-p032: Does a Kitebox Plus membership give me more time to return an opened laptop?
+conv-p033: How long does the Kite Book 14 Pro take to charge fully with the Kite Charge 65 Duo?
+conv-p034: Does the microphone of the Kite Over-Ear 700 work with the audio cable?
+conv-p035: How do I set up a guest network on the Novaro AX3000 router?
+conv-p036: Can the Arcwell 27Q be mounted on a wall arm?
+conv-p037: How long does the Kite Watch S battery last?
+conv-p038: If I cancel Kite Cloud, do I get a refund for the rest of the month?
+conv-p039: Can people I share a Kite Home camera with install firmware updates?
+conv-p040: How do I factory reset the controller of the Kite Strip Light?

@@ -1,0 +1,62 @@
+{
+ "latency": {
+  "short_queries": [
+   {
+    "total_ms": 85,
+    "load_ms": 4,
+    "tokens": 9
+   },
+   {
+    "total_ms": 23,
+    "load_ms": 3,
+    "tokens": 11
+   },
+   {
+    "total_ms": 55,
+    "load_ms": 17,
+    "tokens": 7
+   }
+  ]
+ },
+ "window": {
+  "default_tokens_read": 4095,
+  "num_ctx_8192_tokens_read": 8191,
+  "similarity_of_prefix_to_full_text": {
+   "10000": 0.9353,
+   "14000": 0.9696,
+   "16000": 0.9945,
+   "18000": 0.997,
+   "20000": 1.0,
+   "24000": 1.0,
+   "30000": 1.0,
+   "100000": 1.0
+  },
+  "loaded_context": {
+   "qwen3-embedding:0.6b": 4096
+  }
+ },
+ "names": {
+  "original": {
+   "question": "Hi, I ordered a Kite Charge 100 Quad but I received a Kite Charge 65 Duo. It was delivered on 2026-10-30 and today is 2026-11-20. What can I do?",
+   "top5": [
+    "community-charge-65-duo-recall#0",
+    "recall-kite-charge-30#3",
+    "news-recall-kite-charge-30#1",
+    "news-recall-kite-charge-30#0",
+    "product-kc65d#0"
+   ],
+   "damaged_or_wrong_item_rank": 54
+  },
+  "names replaced by 'charger'": {
+   "question": "Hi, I ordered a charger but I received a charger. It was delivered on 2026-10-30 and today is 2026-11-20. What can I do?",
+   "top5": [
+    "community-charge-30-all-affected#1",
+    "community-recall-no-order-number#1",
+    "recall-kite-charge-30#2",
+    "news-recall-kite-charge-30#0",
+    "news-kite-charge-30-email-reminder#0"
+   ],
+   "damaged_or_wrong_item_rank": 30
+  }
+ }
+}

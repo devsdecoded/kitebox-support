@@ -1,0 +1,2236 @@
+situations:
+- id: sit-p001
+  region: us
+  persona: short-tempered, typing on a phone
+  situation: Bought Kite Buds 2 ten days ago, took the seal off, wore them on two runs and they hurt his ears. Lives
+    in Texas and wants his money back.
+- id: sit-p002
+  region: eu
+  persona: polite, careful writer
+  situation: Opened her new Kite Buds 2 in the Netherlands, wore them for a week and finds them uncomfortable. Delivered
+    10 days ago, she asks whether she can still send them back for a refund.
+- id: sit-p003
+  region: null
+  persona: casual, short messages
+  situation: Tried her new Kite Buds 2 for three days, the fit is bad and she would like to send them back. She
+    does not mention where she lives.
+- id: sit-p004
+  region: us
+  persona: busy professional, Plus member
+  situation: Kitebox Plus member in Ohio. His Kite Book 14 was delivered on 2026-11-08, he has set it up and used
+    it, dislikes the keyboard and wants to send it back today. He assumes Plus gives him 60 days.
+- id: sit-p005
+  region: us
+  persona: frustrated, wants an answer fast
+  situation: Got a Kite Tab 11 delivered on 2026-11-02, has been using it, and today he wants to return it because
+    he changed his mind. He read that holiday purchases can be returned until the end of January.
+- id: sit-p006
+  region: eu
+  persona: non-native English, short sentences
+  situation: Lives in Germany. Got a Kite Book 14 on 2026-11-03, opened it and used it. Now he does not like it.
+    He asks if he can return it, 17 days after delivery.
+- id: sit-p007
+  region: us
+  persona: polite, retired
+  situation: Her grandson gave her a Kite Tab 11 that was delivered on 2026-11-06. It is still in the sealed box.
+    She does not want it and asks whether she can send it back and if it will cost her anything.
+- id: sit-p008
+  region: us
+  persona: organized, writes full sentences
+  situation: Plus member in Oregon. His Kite Over-Ear 700 headphones were delivered on 2026-10-05. He used them
+    for a month and wants his money back now, on 2026-11-20.
+- id: sit-p009
+  region: us
+  persona: irritated, typing in lowercase
+  situation: Not a Plus member. Over-ear headphones were delivered on 2026-10-15 and he wants to return them today,
+    2026-11-20. He saw the holiday return news and thinks he is covered.
+- id: sit-p010
+  region: us
+  persona: gift buyer planning ahead
+  situation: Buying a Kite Speaker Max today as a Christmas gift for his brother. He expects it to arrive about
+    December 1 and wants to know how long his brother will have to send it back if he does not like it. He is not
+    a Plus member.
+- id: sit-p011
+  region: us
+  persona: Plus member, planning gifts
+  situation: Plus member who expects a Kite Speaker Max to be delivered on 2026-12-12. He wants to know the last
+    day to return it.
+- id: sit-p012
+  region: eu
+  persona: friendly, writing from France
+  situation: Her Kite Speaker Max arrived on 2026-11-12 in France. It is today the 20th and she wants to send it
+    back because the bass is not what she expected. She is not a Plus member.
+- id: sit-p013
+  region: us
+  persona: bargain hunter
+  situation: Bought a cheap Kite cable listed as a final-sale item on the product page. It works but he ordered
+    the wrong length. He asks to send it back for a refund.
+- id: sit-p014
+  region: eu
+  persona: bargain hunter, writing from Spain
+  situation: Received on 2026-11-11 a cable that the shop page marked as final sale. It is 9 days later and he has
+    changed his mind. Lives in Spain.
+- id: sit-p015
+  region: us
+  persona: embarrassed, quick message
+  situation: Bought a 100 dollar gift card by accident for the wrong person and wants to send it back for a refund.
+- id: sit-p016
+  region: eu
+  persona: careful, wants exact rules
+  situation: Bought a digital gift card in Italy, opened the email and looked at the code, then decided he did not
+    want it. He asks for a refund within a few days.
+- id: sit-p017
+  region: us
+  persona: excited, then disappointed
+  situation: Ordered a Kite product with his initials engraved on it. The engraving looks fine but he regrets the
+    purchase and wants to return it.
+- id: sit-p018
+  region: us
+  persona: organized, asks about every detail
+  situation: Bought a Kite Tab 11 together with the protection plan for it two weeks ago. He is sending the tablet
+    back and asks what happens to the protection plan he paid for.
+- id: sit-p019
+  region: us
+  persona: casual
+  situation: Bought a laptop bundle that comes with a sleeve. He likes the laptop but wants to send back only the
+    sleeve and keep the rest.
+- id: sit-p020
+  region: us
+  persona: worried, not technical
+  situation: She is sending back her Kite Watch S and forgot to remove it from her phone app and to turn off Kite
+    Find. The package left yesterday.
+- id: sit-p021
+  region: us
+  persona: older customer, no printer
+  situation: Wants to return a speaker but has no printer at home. She asks how she can send it back.
+- id: sit-p022
+  region: us
+  persona: guest shopper
+  situation: Bought a Kite Charge 65 Duo without creating an account. He cannot find a Return items button anywhere
+    and wants to send it back.
+- id: sit-p023
+  region: null
+  persona: confused
+  situation: Ordered something two days ago, the order says it shipped and has not arrived. There is no button to
+    return it and she wants to know why and what she can do.
+- id: sit-p024
+  region: us
+  persona: forgetful
+  situation: He started a return online on 2026-11-03 for a speaker delivered on 2026-10-28, but never dropped the
+    package off. Now it is 2026-11-20 and the label no longer works. He is not a Plus member.
+- id: sit-p026
+  region: us
+  persona: gift recipient, shy
+  situation: Received a Kite Speaker Max as a birthday gift and does not want it. She does not want the person who
+    gave it to know she is returning it.
+- id: sit-p028
+  region: us
+  persona: careful
+  situation: Bought a Renewed Kite Book 14, used it for ten days and wants to return it because he changed his mind.
+    He asks if there will be a restocking charge since it is opened.
+- id: sit-p029
+  region: us
+  persona: Plus member
+  situation: Plus member who bought an open-box Kite Tab 11 on sale. It was delivered on 2026-11-10 and he now wants
+    to return it. He thinks Plus gives him 60 days and the holiday window gives him until January.
+- id: sit-p030
+  region: us
+  persona: office manager
+  situation: Her company bought 3 opened laptops on a business account. One was delivered 12 days ago and she wants
+    to return it. She heard Plus gives 60 days and that business orders have 30 days.
+- id: sit-p031
+  region: us
+  persona: annoyed
+  situation: Returned his headphones, but he has since replaced the card he paid with. He asks if the refund can
+    go to his new card.
+- id: sit-p032
+  region: us
+  persona: worried
+  situation: The order page says Refund issued on Friday 2026-11-13 and he paid with PayPal. Today is 2026-11-20
+    and the money has not shown up. He asks if something is wrong.
+- id: sit-p033
+  region: us
+  persona: angry, shouting
+  situation: The order page showed Refund issued on Monday 2026-10-26 for his card payment. It is now 2026-11-20
+    and his statement shows nothing. He wants to know what is going on.
+- id: sit-p034
+  region: us
+  persona: careful with money
+  situation: Bought a 600 dollar laptop with SplitPay in the US and paid the first two installments. He returns
+    it and asks how the refund works.
+- id: sit-p035
+  region: us
+  persona: gift card collector
+  situation: Paid a 300 dollar order with a 100 dollar gift card and the rest with Visa, then returned the whole
+    thing. She asks where each part of the money goes.
+- id: sit-p036
+  region: us
+  persona: points enthusiast
+  situation: Bought 500 dollars of stuff, got his points turned into a 5 dollar reward which he already used, and
+    now returns a 100 dollar item from that order. He asks if the points matter for the refund.
+- id: sit-p037
+  region: us
+  persona: math-minded
+  situation: Not a Plus member. Bought a 60 dollar item with no promo code and returns it for change of mind, no
+    sales tax considered. He asks how much he gets back.
+- id: sit-p038
+  region: eu
+  persona: organized
+  situation: EU customer. Bought a 120 euro pair of headphones, no code, not Plus, and returns it on day 20 for
+    change of mind. She asks what will arrive in her account.
+- id: sit-p039
+  region: eu
+  persona: detail-oriented
+  situation: Ordered in Belgium a 32 euro item with Express delivery (11.95 euros). Within a week she withdraws
+    from the whole order. She asks if the Express fee comes back.
+- id: sit-p040
+  region: eu
+  persona: calm
+  situation: Ordered three things in Austria, paid standard delivery, and wants to return only one of them. She
+    asks if the delivery cost is refunded.
+- id: sit-p041
+  region: us
+  persona: fed up
+  situation: Nobody was home for his order, the carrier tried twice and then left it at a pickup point where he
+    did not pick it up. It went back to Kitebox. He expects all of his money back.
+- id: sit-p042
+  region: us
+  persona: Plus member, quick
+  situation: Plus member. His order was one 150 dollar speaker and one 50 dollar charger with the code SAVE20 giving
+    20 dollars off orders of 100 dollars or more. He returns the speaker only. He asks how much he gets back, ignoring
+    tax.
+- id: sit-p043
+  region: us
+  persona: careful, not Plus
+  situation: Bought 200 dollar headphones and a 40 dollar cable with a promo code giving 24 dollars off orders of
+    150 dollars or more. He returns only the cable for change of mind and asks what he gets back, not counting sales
+    tax.
+- id: sit-p045
+  region: us
+  persona: easygoing
+  situation: Got white Kite Buds 2 but would like them in black. He asks how that works and how long it takes.
+- id: sit-p046
+  region: null
+  persona: unsure
+  situation: Wants to swap an opened pair of Kite Buds 2 for a different color, not because they are broken. He
+    is not sure where Kitebox sends from and does not say where he lives.
+- id: sit-p047
+  region: us
+  persona: student, tight budget
+  situation: Bought a Kite Tab 11 with 128 GB and wants to swap it for the 256 GB one. The bigger one costs more.
+    He asks what he pays.
+- id: sit-p048
+  region: us
+  persona: nervous
+  situation: He is exchanging his speaker for another color, but the color sold out before the replacement shipped.
+    He asks what happens now.
+- id: sit-p050
+  region: us
+  persona: frustrated
+  situation: Tracking says delivered on 2026-11-17 but nothing is at his door. It is now 2026-11-20 and he has looked
+    at the porch, the mailbox and asked the neighbors.
+- id: sit-p051
+  region: us
+  persona: panicking
+  situation: The carrier marked his package as delivered three hours ago but he is home and sees nothing. He asks
+    if he should call support right now.
+- id: sit-p052
+  region: us
+  persona: impatient
+  situation: His Standard shipment has not moved in tracking for 8 business days. A friend told him to wait for
+    the carrier's own investigation to finish.
+- id: sit-p053
+  region: us
+  persona: blunt
+  situation: A driver handed him his Kite Book box and the corner is crushed and wet. He is still at the door and
+    has not accepted it.
+- id: sit-p054
+  region: us
+  persona: apologetic
+  situation: His Kite Speaker Max was delivered on 2026-11-12 in a box that looked fine. He only opened it today,
+    2026-11-20, and the speaker casing is cracked.
+- id: sit-p055
+  region: us
+  persona: organized
+  situation: Received a Kite Charge 65 Duo instead of the Kite Charge 100 Quad he ordered. It was delivered on 2026-10-30
+    and today is 2026-11-20.
+- id: sit-p057
+  region: us
+  persona: annoyed
+  situation: His Kite Buds 2 stopped working five months after he bought them. He asks to return them as defective.
+- id: sit-p058
+  region: us
+  persona: regretful
+  situation: Typed his old apartment number into the delivery address and the carrier left the package at the old
+    address. Tracking says delivered. He asks Kitebox to treat it as lost and send a new one.
+- id: sit-p059
+  region: us
+  persona: worried
+  situation: Placed an order 20 minutes ago, the Cancel button is gone, and he wants to know why. He also asks whether
+    he can still refuse the package.
+- id: sit-p060
+  region: eu
+  persona: friendly
+  situation: Ordered from Germany, then realized she wants it sent to her sister in France. The order has not been
+    packed.
+- id: sit-p061
+  region: us
+  persona: chatty
+  situation: Wants to add a charger to an order he placed this morning. The order has not been packed yet.
+- id: sit-p063
+  region: us
+  persona: anxious
+  situation: His order says Payment authorized but his bank shows a pending charge. He asks whether he has been
+    charged yet.
+- id: sit-p064
+  region: us
+  persona: impatient
+  situation: His order has said Placed for more than 3 hours and nothing has happened.
+- id: sit-p065
+  region: us
+  persona: organized
+  situation: An item he ordered was backordered, and he got an email that the estimated ship date moved by 45 days.
+    He is not sure what to do.
+- id: sit-p066
+  region: us
+  persona: excited
+  situation: Pre-ordered a Kite product at 249 dollars. Before it shipped the price dropped to 219. He wonders if
+    he must ask for the difference.
+- id: sit-p067
+  region: us
+  persona: stressed
+  situation: His order was held for a security check and he got an email on 2026-11-18 asking for a confirmation
+    of the delivery address. He has not answered and it is now 2026-11-20.
+- id: sit-p069
+  region: us
+  persona: gift giver
+  situation: Pre-ordered a Kite Watch S2 and changed his mind before it shipped. He asks if he can still cancel.
+- id: sit-p070
+  region: us
+  persona: cost-conscious
+  situation: His cart is 38 dollars of products and he has a 5 dollar off promo code. He expected free shipping
+    since 38 is over the free-shipping limit.
+- id: sit-p071
+  region: null
+  persona: casual
+  situation: Has 38 in products in his cart and wonders whether shipping is free. He does not say where he lives.
+- id: sit-p072
+  region: us
+  persona: Plus member, organised
+  situation: Plus member in Georgia. He asks if his fast shipping is free and whether the next-day option is free
+    as well.
+- id: sit-p073
+  region: us
+  persona: gift giver in a hurry
+  situation: He wants next-day delivery and orders at 2 p.m. Eastern on a Friday. He asks when it will arrive.
+- id: sit-p074
+  region: us
+  persona: excited, lives in Hawaii
+  situation: Lives in Honolulu and wants a speaker with Express shipping.
+- id: sit-p075
+  region: us
+  persona: rural customer
+  situation: Has a PO box and wants to order a Kite Watch S with Next Day delivery.
+- id: sit-p076
+  region: us
+  persona: tech enthusiast
+  situation: Ordering a 32-inch Arcwell monitor to his house in Michigan. He works days and nobody is home.
+- id: sit-p077
+  region: eu
+  persona: worried about package theft
+  situation: Lives in an apartment block in Lyon and wants the carrier to get a signature. He also asks if there
+    is another way to keep the package safe.
+- id: sit-p078
+  region: eu
+  persona: tech hobbyist
+  situation: Wants a large 32-inch Arcwell monitor sent to a parcel locker near his office in Belgium.
+- id: sit-p079
+  region: eu
+  persona: island resident
+  situation: Lives in the Canary Islands and wants an Express order. He also asks if the delivery will take the
+    usual time.
+- id: sit-p080
+  region: eu
+  persona: business traveler
+  situation: Wants Next Day delivery to Spain for an order today.
+- id: sit-p081
+  region: us
+  persona: gadget fan, engineer
+  situation: Wants a power bank with 30,000 mAh and 3.7 volt cells and plans to pay for Next Day delivery to Boston.
+- id: sit-p083
+  region: us
+  persona: scared
+  situation: His Kite power bank has started to swell. He wants to send it back in a normal return box.
+- id: sit-p084
+  region: us
+  persona: last-minute shopper
+  situation: Wants his Christmas gift speaker to arrive by December 24 and chose Standard shipping to Ohio. Today
+    is November 20.
+- id: sit-p085
+  region: us
+  persona: lives far away
+  situation: Lives in Anchorage and wants a gift to arrive by December 24 with the cheapest shipping.
+- id: sit-p086
+  region: eu
+  persona: organized
+  situation: Lives in Poland and wants a gift to arrive before Christmas with Express. When is the last chance?
+- id: sit-p087
+  region: eu
+  persona: tech enthusiast
+  situation: Wants a big power bank of 150 Wh for his sister in Sweden for Christmas.
+- id: sit-p089
+  region: null
+  persona: expat
+  situation: Lives in Canada and wants to order a Kite Speaker Max.
+- id: sit-p090
+  region: null
+  persona: traveler
+  situation: Lives in the UK. A friend in Germany can receive the package. He asks if Kitebox can ship there and
+    whether he can return it from the UK.
+- id: sit-p092
+  region: null
+  persona: casual
+  situation: Wants to pay with his American Express card and asks if that works. He does not say where he lives.
+- id: sit-p093
+  region: null
+  persona: budget planner
+  situation: Wants to pay in installments and asks how many payments there are and how often. He does not say where
+    he lives.
+- id: sit-p094
+  region: us
+  persona: ambitious shopper
+  situation: Wants a 1,800 dollar order paid in installments in the US.
+- id: sit-p095
+  region: us
+  persona: gift card holder
+  situation: Has two gift cards and wants to pay the rest of a 700 dollar order in installments.
+- id: sit-p096
+  region: us
+  persona: gift card collector
+  situation: Has six Kitebox gift cards from relatives and wants to use them all on one order. He also asks if he
+    can add a promo code on top.
+- id: sit-p097
+  region: us
+  persona: regretful
+  situation: Placed an order 10 minutes ago with the wrong card and asks to swap the card.
+- id: sit-p098
+  region: us
+  persona: stressed
+  situation: His order already shipped and he wants to pay with another card. He also paid with SplitPay.
+- id: sit-p100
+  region: us
+  persona: uses a European card
+  situation: Lives in the US but his card is from a European bank. He asks if he can order and in which currency.
+- id: sit-p101
+  region: us
+  persona: gift buyer
+  situation: Received a gift card two years ago and found it in a drawer. He lives in the US and asks if it expired.
+- id: sit-p102
+  region: eu
+  persona: organized
+  situation: Bought a gift card in Ireland on 2024-03-10 and still has not used it. He asks if it will expire and
+    when.
+- id: sit-p103
+  region: null
+  persona: forgetful
+  situation: Has an old Kitebox gift card and asks whether it can expire. He does not say where he bought it.
+- id: sit-p104
+  region: eu
+  persona: traveler
+  situation: Bought a gift card on the US site when visiting New York but lives in Germany and wants to use it for
+    his German order.
+- id: sit-p106
+  region: us
+  persona: annoyed
+  situation: Bought a Kite Speaker Max for 149 dollars, delivered 5 days ago, and now sees it at 119 dollars. It
+    is not a flash deal.
+- id: sit-p107
+  region: us
+  persona: bargain hunter
+  situation: His Kite Tab 11 was delivered on 2026-11-03 and the price dropped on 2026-11-19. He wants the difference
+    back.
+- id: sit-p108
+  region: us
+  persona: irritated
+  situation: Bought a flash deal item with a countdown timer, and a few days later the normal price dropped lower.
+    He asks for a price adjustment.
+- id: sit-p109
+  region: us
+  persona: checks everything
+  situation: Bought a speaker at the normal price and a week later saw a coupon code that makes it cheaper. He asks
+    for a price adjustment for that price.
+- id: sit-p110
+  region: us
+  persona: skeptical
+  situation: Found a Kite Book 14 for less on a big electronics chain's own website and on a marketplace seller
+    on that same site. He asks which price Kitebox will match.
+- id: sit-p111
+  region: us
+  persona: deal hunter
+  situation: Plans to buy on November 28 and ask for a price match with another store's cheaper page.
+- id: sit-p112
+  region: eu
+  persona: European shopper
+  situation: Found a Kite product cheaper on another store in Italy and asks Kitebox to match it.
+- id: sit-p113
+  region: null
+  persona: casual
+  situation: Saw a lower price at another shop and asks Kitebox to match it. He does not say where he lives.
+- id: sit-p114
+  region: us
+  persona: coupon fan
+  situation: Has two promo codes, 10 off and 20 off, and wants to use both on the same order. Plans also a gift
+    card.
+- id: sit-p115
+  region: us
+  persona: coupon fan
+  situation: Has a 15 percent promo code and wants to use it to buy the yearly Kitebox Plus membership.
+- id: sit-p116
+  region: us
+  persona: careful
+  situation: His cart has 90 dollars of products plus 12 dollars shipping, a total of 102. He has a code for 20
+    dollars off 100 dollars and it will not apply.
+- id: sit-p118
+  region: us
+  persona: annoyed
+  situation: Got an email confirming a 4K monitor at one tenth of its normal price. He assumes the deal is locked
+    in.
+- id: sit-p119
+  region: us
+  persona: worried
+  situation: A laptop he ordered at a mistaken price already shipped and Kitebox emailed that it was an error. He
+    asks if he must pay the difference.
+- id: sit-p120
+  region: us
+  persona: bulk buyer
+  situation: Wants to buy 12 of the same Kite cable on his personal account for his team and then 3 more of a Holiday
+    Event item twice in two orders.
+- id: sit-p121
+  region: us
+  persona: calculating
+  situation: Thinking about Plus and asks whether paying monthly for a full year costs more than yearly.
+- id: sit-p122
+  region: us
+  persona: undecided
+  situation: Bought yearly Plus on 2026-11-10 and used free Express shipping on one order. Today, on 2026-11-20,
+    he wants to cancel and get his money back.
+- id: sit-p123
+  region: us
+  persona: on a budget
+  situation: Pays 5.99 monthly for Plus and now sees 6.99 on his statement. He asks why.
+- id: sit-p124
+  region: us
+  persona: family man
+  situation: Wants his wife to enjoy his Plus benefits when she orders from her own account.
+- id: sit-p126
+  region: us
+  persona: points lover
+  situation: Spent 480 dollars on products last month plus 20 on shipping and has no other points. He is a Plus
+    member.
+- id: sit-p127
+  region: us
+  persona: organised
+  situation: Got a reward on 2026-11-01 and wants to know when it expires.
+- id: sit-p129
+  region: us
+  persona: planner
+  situation: Earned points on 2026-11-18 and asks when they expire. He also wants to use a reward to buy a gift
+    card.
+- id: sit-p130
+  region: us
+  persona: student
+  situation: Student who wants to buy an Arcwell monitor and use the student discount.
+- id: sit-p131
+  region: us
+  persona: student
+  situation: Has a verified student account and a 10 dollar promo code and wants both on a Kite Book 14.
+- id: sit-p132
+  region: us
+  persona: student
+  situation: Verified as a student on 2025-11-15 and today sees no discount at checkout.
+- id: sit-p133
+  region: null
+  persona: student
+  situation: A 17-year-old college student asks if she can get the student discount and how often she can use it.
+- id: sit-p135
+  region: us
+  persona: practical
+  situation: Wants to trade in his old laptop for cash.
+- id: sit-p136
+  region: us
+  persona: forgetful
+  situation: Accepted a trade-in quote on 2026-11-06 and has not shipped the device yet. Today is 2026-11-20.
+- id: sit-p137
+  region: us
+  persona: worried
+  situation: His old tablet still has a lock tied to his account and he has already sent it for trade-in.
+- id: sit-p138
+  region: us
+  persona: tracking carefully
+  situation: Kitebox received his trade-in device on Monday 2026-11-16 and he asks when to expect the gift card.
+- id: sit-p139
+  region: us
+  persona: regretful
+  situation: Bought a Kite Tab 11 on 2026-10-15 and now, on 2026-11-20, wants to add the protection plan for it.
+- id: sit-p140
+  region: us
+  persona: clumsy
+  situation: Dropped his 400 dollar tablet and cracked the screen. He has a Kitebox Care plan and asks what he pays
+    to get it fixed.
+- id: sit-p142
+  region: us
+  persona: unlucky
+  situation: His 1,100 dollar laptop has a Care plan. He already made two accidental damage claims in the last 12
+    months and has just dropped it a third time.
+- id: sit-p143
+  region: eu
+  persona: interested
+  situation: Lives in the Netherlands and wants to protect his new laptop from drops with a Kitebox Care plan.
+- id: sit-p144
+  region: null
+  persona: casual
+  situation: Asks if he can buy a protection plan against accidental damage for his new tablet.
+- id: sit-p145
+  region: us
+  persona: technical
+  situation: His Kite Buds 2 Pro, bought 18 months ago, stopped charging by itself, with no drop or damage. He has
+    a 3-year protection plan and asks who covers the repair.
+- id: sit-p146
+  region: us
+  persona: second thoughts
+  situation: Bought a Care plan on 2026-10-25 and wants to cancel it today, 2026-11-20, getting everything back.
+- id: sit-p147
+  region: us
+  persona: sad
+  situation: His laptop with a Care plan was stolen from his car, and he wants to make a claim.
+- id: sit-p148
+  region: us
+  persona: casual
+  situation: Dropped his tablet 5 weeks ago and only now thought about claiming under his Care plan.
+- id: sit-p150
+  region: us
+  persona: technical
+  situation: His Kite Buds 2 Pro was delivered on 2025-09-15, the right earbud now cuts out. He asks if the warranty
+    still covers it.
+- id: sit-p151
+  region: us
+  persona: disappointed
+  situation: His Kite Watch S was delivered on 2025-11-04 and the screen stopped responding. Today is 2026-11-20.
+- id: sit-p152
+  region: us
+  persona: jogger
+  situation: His earbuds lost half their battery life after ten months and he thinks that is a defect.
+- id: sit-p153
+  region: us
+  persona: anxious
+  situation: Lost the left earbud of his Kite Buds 2 Pro and wants a new one. He asks the price and what he needs
+    to provide.
+- id: sit-p154
+  region: us
+  persona: jogger, polite
+  situation: Lost one earbud while running and asks to have it replaced under warranty.
+- id: sit-p155
+  region: us
+  persona: adventurous
+  situation: Wore his Kite Buds 2 Pro in the shower for weeks and now one earbud is dead.
+- id: sit-p157
+  region: us
+  persona: practical
+  situation: His Arcwell monitor, bought and delivered 3 months ago, has dead pixels. The return window is over
+    for him. He asks who to contact and what to prepare.
+- id: sit-p158
+  region: us
+  persona: annoyed
+  situation: His Kite charging cable frayed near the connector after eight months of daily use and he asks for a
+    free replacement.
+- id: sit-p159
+  region: us
+  persona: careful
+  situation: His 240 watt Kite Cable C-C 2 m, delivered on 2025-12-01, stopped carrying data. He assumes it has
+    2 years like Pro products.
+- id: sit-p160
+  region: eu
+  persona: frustrated
+  situation: Lives in Spain. His Arcwell monitor, delivered 20 months ago, started to flicker. The manufacturer's
+    contact is unhelpful. He asks what his rights are.
+- id: sit-p161
+  region: eu
+  persona: sure of his rights
+  situation: Lives in Italy. His Kite Speaker Max stopped working after 8 months and he is told the Kite warranty
+    covers it anyway. He asks if he must prove the problem was already there.
+- id: sit-p162
+  region: us
+  persona: bargain hunter
+  situation: Bought a Renewed Kite Book 14 and a Renewed third-party monitor. He asks how long each is covered.
+- id: sit-p164
+  region: us
+  persona: careful
+  situation: Read the safety notice about the white Kite Charge 30. The line starting with DC on the underside of
+    his charger says 2523.
+- id: sit-p165
+  region: eu
+  persona: relieved
+  situation: Lives in Germany, the date code on his Kite Charge 30 is 2530. He asks if he needs to stop using it.
+- id: sit-p166
+  region: us
+  persona: gift receiver
+  situation: Got the white Kite Charge 30 in a bundle as a gift and has no order number. The label shows a code
+    in the affected range.
+- id: sit-p167
+  region: us
+  persona: annoyed
+  situation: Has an affected Kite Charge 30 and would prefer his money back. He also asks if contacting about the
+    recall voids his warranty.
+- id: sit-p168
+  region: us
+  persona: eco-minded
+  situation: Wants to recycle his affected Kite Charge 30 through the free recycling program instead of mailing
+    it back with a replacement label.
+- id: sit-p170
+  region: us
+  persona: frightened
+  situation: His Kite power bank got very hot while charging overnight and the case is slightly swollen. He wonders
+    whether he must try the usual fixes first or claim under warranty.
+- id: sit-p171
+  region: us
+  persona: locked out
+  situation: Tried to sign in five times with the wrong password and is locked out. He asks how long the lock lasts
+    and if the reset email link stays valid.
+- id: sit-p172
+  region: us
+  persona: anxious
+  situation: Lost his phone and with it his authenticator app and text messages, and cannot pass two-step verification.
+    He asks support in chat to switch it off right away.
+- id: sit-p173
+  region: us
+  persona: alarmed
+  situation: Got a password reset email he did not ask for and then an email about an order he never placed, which
+    has not shipped.
+- id: sit-p174
+  region: us
+  persona: suspicious
+  situation: Got a text saying his package is held and he must pay a small fee through a link to get it delivered.
+- id: sit-p175
+  region: us
+  persona: leaving the platform
+  situation: Wants to delete his account today (2026-11-20). He has a pending warranty claim and asks when everything
+    will be gone and whether his purchase records will also be wiped.
+- id: sit-p176
+  region: null
+  persona: privacy-minded
+  situation: Wants a copy of all the data Kitebox has about him and asks how long that takes.
+- id: sit-p177
+  region: us
+  persona: privacy-minded
+  situation: Chatted with the support bot and wonders how long his conversation is stored and whether it is used
+    to train the bot.
+- id: sit-p178
+  region: us
+  persona: worried about spying
+  situation: Has a Kite Cam Indoor 2K in his living room and worries that Kitebox staff can watch the live video
+    or clips when he calls for help.
+- id: sit-p179
+  region: us
+  persona: organised
+  situation: Cancelled his Kite Cloud plan and expects his camera clips to disappear immediately. Later he asks
+    what happens if he deletes his Kitebox account.
+- id: sit-p180
+  region: eu
+  persona: wants to talk to a person
+  situation: Lives in France and wants to phone a person about his order on a Sunday.
+- id: sit-p181
+  region: us
+  persona: prefers phone
+  situation: Lives in Ohio, wants to talk to somebody on the phone at 9 p.m. Eastern on a Saturday.
+- id: sit-p182
+  region: null
+  persona: wants to speak to someone
+  situation: Wants to call Kitebox on the phone about a problem.
+- id: sit-p183
+  region: us
+  persona: angry
+  situation: Is unhappy with how chat support handled his problem and wants to complain to someone senior.
+- id: sit-p184
+  region: us
+  persona: deaf customer
+  situation: Cannot make phone calls because he is deaf and wants help from a person on a delivery problem.
+- id: sit-p185
+  region: us
+  persona: tidy
+  situation: Has an old router from another brand and some chargers to get rid of. He asks if Kitebox takes them
+    and whether he gets credit.
+- id: sit-p188
+  region: us
+  persona: office manager
+  situation: Her business account wants 12 of the same 20 dollar Kite cable in one order and asks the discount and
+    the final price.
+- id: sit-p189
+  region: us
+  persona: small business owner
+  situation: Buys 5 chargers and 4 cables for his company and has a promo code. He expects a bulk discount for 9
+    items.
+- id: sit-p190
+  region: us
+  persona: accountant
+  situation: Got a quote for his company on 2026-11-04 and tries to order on 2026-11-20.
+- id: sit-p191
+  region: us
+  persona: charity coordinator
+  situation: Her charity has a tax exemption certificate and she wants to buy tablets without tax from her personal
+    account.
+- id: sit-p192
+  region: us
+  persona: bookkeeper
+  situation: Received his order on 2026-10-25 and the invoice shows his name instead of his company. He asks to
+    correct it today, 2026-11-20.
+- id: sit-p193
+  region: eu
+  persona: freelancer
+  situation: Lives in Germany, wants his VAT number and company name on the invoice of a monitor he bought.
+- id: sit-p194
+  region: us
+  persona: legal-minded
+  situation: Made his first purchase on 2026-10-25 and wants to opt out of the arbitration and class-action rules
+    in the terms. It is 2026-11-20.
+- id: sit-p195
+  region: eu
+  persona: legal-minded
+  situation: Lives in Poland and has a dispute with Kitebox. He asks where he can sue and whether he is bound to
+    arbitration.
+- id: sit-t001
+  region: null
+  persona: careful buyer comparing tabs on a laptop
+  situation: Two laptops on the shop look almost identical, the Kite Book 14 and the one with Pro on the end. I
+    want the one that fills up faster from the wall and stays under guarantee longer.
+- id: sit-t002
+  region: null
+  persona: student on a budget, texting
+  situation: How much memory and storage do I actually get if I pick the Pro laptop instead of the normal Kite Book
+    14?
+- id: sit-t003
+  region: us
+  persona: first-time laptop buyer
+  situation: If I order the Kite Book 14 will there be a charger in the box, or do I have to buy one on top?
+- id: sit-t004
+  region: eu
+  persona: professional ordering for work
+  situation: What do I get in the package with the Kite Book 14 Pro? I want to know if I need to buy a power adapter
+    separately.
+- id: sit-t005
+  region: null
+  persona: gym-goer, short messages
+  situation: Which Kite earbuds cancel outside noise and can sit on a wireless charging pad? The cheap ones or the
+    Pro ones?
+- id: sit-t006
+  region: null
+  persona: runner who bought last year, not tech-savvy
+  situation: I have the Kite Buds Sport from last year and I see there's a 'Sport 2' now. I want to listen on my
+    phone and my laptop at once without re-pairing. Does the new one do that and the old one not?
+- id: sit-t007
+  region: us
+  persona: annoyed, lost something
+  situation: I lost the charging case of my Kite Buds Sport 2 on a bus. Where do I order just the case?
+- id: sit-t008
+  region: us
+  persona: apologetic, lost an earbud
+  situation: One of my Kite Buds 2 Pro earbuds (the right one) fell down a drain. Can I buy a single replacement
+    and what would it cost?
+- id: sit-t009
+  region: eu
+  persona: practical, short sentences
+  situation: Dropped my Kite Buds 2 on the train and the case is gone but I still have both earbuds. How much is
+    a new case?
+- id: sit-t010
+  region: us
+  persona: mixing up names
+  situation: I want a new case for my pro 2 buds, thought I'd grab the cheap case since they look the same. Will
+    the 49 dollar one work?
+- id: sit-t011
+  region: null
+  persona: casual
+  situation: Can I put my Kite Buds 2 case on a wireless charging pad like my friend does with hers?
+- id: sit-t012
+  region: null
+  persona: impatient
+  situation: I put my phone on the Kite MagPad 15 but it only seems to charge slowly. I'm using an old 10 watt wall
+    plug. Why and what do I need?
+- id: sit-t013
+  region: us
+  persona: tech enthusiast
+  situation: There's a wireless charger that stands up at an angle on the shop, the stand one. What size wall charger
+    do I need for the fastest speed and how fast is that?
+- id: sit-t014
+  region: null
+  persona: smartwatch owner
+  situation: Will the Kite MagPad Duo charge my Kite Watch S as well as my phone and earbuds?
+- id: sit-t015
+  region: us
+  persona: working parent
+  situation: I'm buying the Kite Charge 65 for my laptop and my phone together, I thought '65' meant 65 watts on
+    both plugs. I think mine is the one with two sockets. How much does the laptop really get when the phone is
+    plugged in too?
+- id: sit-t016
+  region: null
+  persona: remote worker with a big charger
+  situation: On my Kite Charge 100 Quad I plug the Kite Book 14 Pro into the first USB-C port and my phone into
+    the third one. How many watts does the laptop get?
+- id: sit-t017
+  region: null
+  persona: frustrated, thought a bigger charger was always faster
+  situation: I use a thin 60 W cable on my Kite Charge 100 Quad for the Pro laptop and it never gets to the speed
+    on the box. Faulty charger?
+- id: sit-t018
+  region: us
+  persona: gamer
+  situation: Which cable do I need for the Kite Charge 140 Trio? Is the cheap 1 m 60 W cable ok?
+- id: sit-t019
+  region: null
+  persona: video editor
+  situation: My 2 TB Torvik drive is really slow with the 1 metre Kite cable that says 240 W. I thought the strongest
+    cable would be the fastest.
+- id: sit-t020
+  region: null
+  persona: traveler
+  situation: I plugged the USB-C to HDMI cable from Kitebox into my laptop to drive a TV but my laptop isn't charging
+    through it. Is it broken?
+- id: sit-t021
+  region: us
+  persona: wants the fast delivery
+  situation: I want a big power bank and I need it by next-day shipping. The 30K and the 27K Pro both look big.
+    Which can I get with the fastest shipping?
+- id: sit-t022
+  region: null
+  persona: flying soon, nervous
+  situation: I'm going to buy the biggest power bank Kite makes, the 40,000 one. How many watt-hours is it and can
+    I just take it on the plane?
+- id: sit-t023
+  region: null
+  persona: has a small bank
+  situation: My Kite Bank 10K is plugged in to the wall charging up and I also plugged my phone in to charge from
+    it at the same time. The phone doesn't charge. Is it broken?
+- id: sit-t024
+  region: null
+  persona: undecided shopper
+  situation: Is the Kite Bank 5K Mini the same as the Mag 5K? I want one that sticks to the back of my phone.
+- id: sit-t025
+  region: null
+  persona: laptop user
+  situation: What's the real difference between the Kite Bank 20K and the 20K Pro? Same 20,000 so why pay 20 dollars
+    more?
+- id: sit-t026
+  region: null
+  persona: planning ahead
+  situation: How long will my empty Kite Bank 20K take to fill up with a 30 W charger?
+- id: sit-t027
+  region: null
+  persona: annoyed, cannot charge earbuds
+  situation: My power bank keeps cutting out when I charge my earbuds case. Works fine with the phone. Why?
+- id: sit-t028
+  region: null
+  persona: worried
+  situation: All four lights on my Kite power bank blink twice and then everything goes dark when I plug my laptop
+    in. What does that mean?
+- id: sit-t029
+  region: null
+  persona: outdoors in summer
+  situation: The four lights on my power bank are all flashing together and it won't charge anything. I left it
+    in the car in the sun.
+- id: sit-t030
+  region: null
+  persona: no response from device
+  situation: My Kite power bank is totally unresponsive, I press the button and nothing happens. How do I reset
+    it?
+- id: sit-t031
+  region: null
+  persona: owns a heavy laptop
+  situation: I use my Kite Bank 20K Pro for my Kite Book 14 Pro and it charges way slower than at home with the
+    wall charger and sometimes barely gains while I work. Defective?
+- id: sit-t032
+  region: null
+  persona: setting up a gift, says error number
+  situation: The Kite Home app shows E03 when I try to add my new smart plug. My router has one wifi name. What
+    do I do?
+- id: sit-t033
+  region: us
+  persona: bought secondhand
+  situation: I bought a Kite Plug from a neighbour and the app says E06 when I add it. What does that mean?
+- id: sit-t034
+  region: us
+  persona: cold flat, space heater
+  situation: My Kite Plug switched itself off and the app shows E07. I plugged a 2000 watt space heater in it. I'm
+    in the US.
+- id: sit-t035
+  region: eu
+  persona: kettle user
+  situation: I live in Germany. Can I use a 2200 watt kettle with the Kite Plug without problems?
+- id: sit-t036
+  region: null
+  persona: tidy person
+  situation: How do I factory reset my Kite Plug?
+- id: sit-t037
+  region: null
+  persona: bulb owner
+  situation: My colour bulb has no button and no reset hole. How do I wipe it to start setup again?
+- id: sit-t038
+  region: null
+  persona: pointing at the back of the cam
+  situation: I changed my wifi name and my indoor camera is now offline. How do I reset it?
+- id: sit-t039
+  region: null
+  persona: doesn't know about frequencies
+  situation: My home internet is only the fast kind of wifi, 5 GHz, and I want to buy the indoor camera. Will it
+    work?
+- id: sit-t040
+  region: null
+  persona: student in a hostel
+  situation: My university wifi makes me tick a login page in the browser. Can I use the Kite smart plug in my room
+    with it?
+- id: sit-t041
+  region: null
+  persona: curious about tiny devices
+  situation: Does the Kite door sensor need its own special hub box? I only have a Kite plug.
+- id: sit-t042
+  region: null
+  persona: wants to cover the whole house
+  situation: How many door and motion sensors can I hang off one Kite camera or plug, and how far away can they
+    be?
+- id: sit-t043
+  region: null
+  persona: decorating
+  situation: I have a 2 metre strip light and I want a 4 m run. Can I just buy a second 2 m and join them? Or cut
+    the 5 m one to size?
+- id: sit-t044
+  region: null
+  persona: garden camera owner
+  situation: How long does my outdoor camera take to charge from empty, and at what battery level does the app start
+    warning me?
+- id: sit-t045
+  region: null
+  persona: garden camera far from house
+  situation: My outdoor camera diagnostics list shows OD-301 again and again. The camera is at the end of the garden.
+- id: sit-t046
+  region: null
+  persona: new camera user
+  situation: The camera isn't recording and the app says OD-320. I've got a 128 GB card in it.
+- id: sit-t047
+  region: null
+  persona: bargain hunter with a spare card
+  situation: I have a 512 GB microSD from my old phone. Can I use it in my Kite indoor camera?
+- id: sit-t048
+  region: null
+  persona: lives somewhere very cold
+  situation: Winters here drop to minus 25 Celsius. Is the Kite outdoor camera okay with that?
+- id: sit-t049
+  region: us
+  persona: pre-ordered a doorbell
+  situation: I pre-ordered the Kite Doorbell 2K but my doorbell transformer says 8 V on the label. Will it work
+    and what can I do?
+- id: sit-t050
+  region: null
+  persona: wants a doorbell with a memory card
+  situation: When does the pre-ordered doorbell arrive and can I use my own SD card in it for recordings?
+- id: sit-t051
+  region: us
+  persona: has two cameras
+  situation: I have an indoor cam and an outdoor cam and want the cloud history on both. Is it one subscription
+    for everything? What do I pay a month?
+- id: sit-t052
+  region: null
+  persona: buds acting weird
+  situation: My Kite Buds 2 will not connect to my phone anymore. How do I reset them?
+- id: sit-t053
+  region: null
+  persona: typing quickly
+  situation: how do i reset my kite buds pro 2 i think thats what theyre called, the ones with noise cancelling
+- id: sit-t054
+  region: null
+  persona: one ear dead
+  situation: The left earbud won't charge in the case, it just stays dead. I even tried the big ear tips that I
+    like. What should I check?
+- id: sit-t055
+  region: null
+  persona: worried it's broken
+  situation: The light on my earbud case keeps blinking red when I put the buds in the case.
+- id: sit-t056
+  region: null
+  persona: tech-curious, read diagnostics
+  situation: My Kite Buds 2 Pro diagnostics show AU-110. Music jumps around between my laptop and my phone.
+- id: sit-t057
+  region: null
+  persona: commuter
+  situation: My earbuds suddenly stopped noise cancelling and the app says AU-160.
+- id: sit-t058
+  region: null
+  persona: uses the cable
+  situation: I plugged my Kite Over-Ear 700 into my laptop with the aux cable and there is no sound, and the diagnostics
+    say AU-140.
+- id: sit-t059
+  region: null
+  persona: party host
+  situation: I tried to link my speakers and one of them won't join. The app says AU-150.
+- id: sit-t060
+  region: null
+  persona: works from home
+  situation: People on calls can't hear me when I use my Kite Over-Ear 700 with the little jack cable. It works
+    over bluetooth.
+- id: sit-t061
+  region: null
+  persona: talks about buttons
+  situation: How do I reset my big Kite headphones? The ones with the two ear cups, the 700.
+- id: sit-t062
+  region: null
+  persona: short on time before a trip
+  situation: I only have ten minutes before leaving and my Over-Ear 700 is empty. How long will music last after
+    a ten minute charge?
+- id: sit-t063
+  region: null
+  persona: wants noise cancelling on a budget
+  situation: What is the difference between the Kite Over-Ear 300 and the 700? My cousin said one doesn't cancel
+    noise.
+- id: sit-t064
+  region: null
+  persona: party planner
+  situation: I have a Kite Speaker Max and I want to buy a Kite Speaker Mini so they all play the same song together.
+    Is that possible?
+- id: sit-t065
+  region: null
+  persona: owns two generations
+  situation: I have the old Mini speaker and I just bought the newer Mini 2. Can I make a stereo pair out of one
+    of each?
+- id: sit-t066
+  region: null
+  persona: pool party
+  situation: My Kite Speaker Max fell into the pool. Is that ok? How deep and for how long can it handle?
+- id: sit-t067
+  region: null
+  persona: new phone owner
+  situation: I'm switching to a new phone. How do I get my Kite Watch S to pair with it?
+- id: sit-t068
+  region: null
+  persona: sweaty gym user
+  situation: My Kite Watch S won't charge on its puck. The app log says WR-510.
+- id: sit-t069
+  region: null
+  persona: trail runner
+  situation: My Kite Watch S says WR-520 before my run. What's wrong?
+- id: sit-t070
+  region: null
+  persona: cyclist
+  situation: I'm using the Kite Band 2 and my rides don't record a route. It says WR-521.
+- id: sit-t071
+  region: null
+  persona: wants to run without a phone
+  situation: I'd like to go running without my phone and still get the route on a map. Do both the Kite Watch S
+    and Kite Band 2 do that?
+- id: sit-t072
+  region: null
+  persona: battery worrier
+  situation: The advert says the Kite Watch S lasts 7 days but mine is dead in 3. I keep the always-on display on.
+    And how long if I turn the battery saver on?
+- id: sit-t073
+  region: null
+  persona: just swam
+  situation: After swimming my Kite Watch S touch screen won't react and app log says WR-540.
+- id: sit-t074
+  region: us
+  persona: style conscious
+  situation: Can I put a leather strap from another brand on my Kite Watch S? Otherwise how much is an official
+    one?
+- id: sit-t075
+  region: eu
+  persona: lost the charger
+  situation: I lost the charging disc of my Kite Watch S while travelling. Does Kitebox sell a new one and for how
+    much?
+- id: sit-t076
+  region: us
+  persona: wants spare tips
+  situation: I lost the large ear tip of my pro buds, can I buy just one tip? And which set would I get?
+- id: sit-t077
+  region: null
+  persona: frozen screen
+  situation: My Kite Book 14 Pro froze completely. Settings > About shows KL14P. How long do I hold the power button
+    to force a restart?
+- id: sit-t078
+  region: null
+  persona: tablet user
+  situation: My Kite Tab 11 screen is stuck. How long do I hold power to restart it?
+- id: sit-t079
+  region: null
+  persona: laptop owner who bought the Pro
+  situation: The light on the side of my Kite Book 14 Pro slowly pulses amber while charging. Is the charger bad?
+- id: sit-t080
+  region: null
+  persona: uses three monitors
+  situation: I connected three monitors to my Kite Book 14 and the third one says nothing and the laptop logs LT-420.
+- id: sit-t081
+  region: null
+  persona: photographer, drive full
+  situation: My Kite Book keeps showing LT-411. What does it want?
+- id: sit-t082
+  region: null
+  persona: tablet owner
+  situation: My Kite Tab 11 charges slowly and Settings > Battery > Charging diagnostics says CH-201. I'm using
+    a 20 watt charger.
+- id: sit-t083
+  region: null
+  persona: multiple devices on one charger
+  situation: CH-230 appears on my Kite Book when I charge with the Duo along with my phone.
+- id: sit-t084
+  region: null
+  persona: bought a smaller tablet
+  situation: I have the small Kite Tab 8 and want the pen like my sister's. Does the Kite Pen work with it?
+- id: sit-t085
+  region: null
+  persona: photo hoarder
+  situation: Can I add a microSD card to the Kite Tab 11 to get more room? Which sizes does it come in?
+- id: sit-t086
+  region: null
+  persona: uses a dock
+  situation: I run my Kite Book 14 through the Kite Dock 9-in-1 with just the 65 W Kite Charge 65 Duo. How much
+    power does the laptop get through the dock?
+- id: sit-t087
+  region: null
+  persona: mac user
+  situation: I have a MacBook-style computer and want to use two different screens through the Kite Dock 9-in-1.
+    Does that work?
+- id: sit-t088
+  region: null
+  persona: light on dock
+  situation: The status light on my Kite Dock keeps flashing amber. What is it telling me?
+- id: sit-t089
+  region: null
+  persona: needs a wired internet connection
+  situation: I need a USB-C hub with a network cable socket. I saw the 7-in-1 and the 9-in-1, which has Ethernet?
+- id: sit-t090
+  region: null
+  persona: gamer on HDMI
+  situation: My Arcwell 27Q is supposed to do 165 Hz but I only get 144 with my HDMI cable. Is the monitor broken?
+- id: sit-t091
+  region: null
+  persona: shopper looking at two screens
+  situation: There are two 27 inch Arcwells at different prices. Is the cheaper 27F also a sharp gaming one like
+    the 27Q?
+- id: sit-t092
+  region: null
+  persona: monitor black
+  situation: My Arcwell monitor shows 'No signal' with code AW-10 though my computer is on.
+- id: sit-t093
+  region: null
+  persona: monitor shut a bit
+  situation: My Arcwell went dim and shows AW-20 after a long session with brightness maxed.
+- id: sit-t094
+  region: null
+  persona: unsure about the light
+  situation: The light on my Arcwell monitor is orange and nothing shows on screen.
+- id: sit-t095
+  region: null
+  persona: wants one cable to the laptop
+  situation: Will the Arcwell 32U charge my Kite Book 14 Pro through its USB-C port at full speed?
+- id: sit-t096
+  region: null
+  persona: tinkerer
+  situation: How do I update the firmware on my Arcwell 27Q? I don't see a menu entry to install it.
+- id: sit-t097
+  region: null
+  persona: just unboxed a router
+  situation: What address do I type in the browser to get into my Novaro AX3000 settings?
+- id: sit-t098
+  region: null
+  persona: light reader
+  situation: The status light on my Novaro router is solid red.
+- id: sit-t099
+  region: null
+  persona: home worker
+  situation: Router admin page shows NW-101 under Status.
+- id: sit-t100
+  region: null
+  persona: mesh owner
+  situation: One of my mesh units shows a solid amber light in the bedroom.
+- id: sit-t101
+  region: null
+  persona: large house
+  situation: My house is about 400 square metres. Should I get the Novaro mesh 2-pack or 3-pack?
+- id: sit-t102
+  region: null
+  persona: unsure which router
+  situation: What's the point of the AX5400 router compared with the AX3000? I thought they were both wifi 6.
+- id: sit-t103
+  region: null
+  persona: first smart plug, has this router
+  situation: I have a Novaro AX3000 and the Kite Plug setup keeps failing with E03. How do I fix it on this particular
+    router?
+- id: sit-t104
+  region: null
+  persona: tech-savvy
+  situation: My Kite Buds 2 Pro say firmware 2.3.0 in the app. When I answer a call the sound takes ages to move
+    from laptop to phone. Is it fixed anywhere?
+- id: sit-t105
+  region: null
+  persona: sleeps 15 minutes at a time
+  situation: My Kite Watch S is on 1.5.0 and my 15 minute nap isn't in the sleep screen. Bug?
+- id: sit-t106
+  region: null
+  persona: unsure whether to update
+  situation: My Kite Watch S shows 1.4.2. Should I bother with the update? What's the latest and what changed?
+- id: sit-t107
+  region: null
+  persona: camera owner
+  situation: My Kite Cam Indoor 2K went offline in the app right after updating to 3.4.0.
+- id: sit-t108
+  region: null
+  persona: wide-screen worker
+  situation: My Kite Book 14 Pro is on firmware 2.1.0 and when I wake it, my third screen takes forever to come
+    back.
+- id: sit-t109
+  region: null
+  persona: tries to install the wrong file
+  situation: My Kite Book 14 Pro is on 2.0.1. Can I install the 1.8.0 update I see on the page?
+- id: sit-t110
+  region: null
+  persona: party host
+  situation: Four of my Kite Speaker Max are on 1.3.2 and one is stuck on 1.2.1 and won't join. Why?
+- id: sit-t111
+  region: us
+  persona: afraid of plugs overheating
+  situation: Does the plug now turn back on by itself after an overheat? I'm on Kite Plug firmware 1.3.2.
+- id: sit-t112
+  region: null
+  persona: sees random flicker
+  situation: My Arcwell 27Q says V1.04 in the menu and the screen flickers in game loading screens. Anything I can
+    do?
+- id: sit-t113
+  region: null
+  persona: app out of date
+  situation: My outdoor camera app doesn't show the Detection type setting for People or Vehicles. My Kite Home
+    app is 3.7.0.
+- id: sit-t114
+  region: null
+  persona: update seems stuck
+  situation: My Novaro router update has been at 99% for a while. Should I unplug it?
+- id: sit-t115
+  region: null
+  persona: can't find the menu
+  situation: People say there's a Diagnostics screen with error codes in the Kite app for my earbuds but I don't
+    see it. My app is version 6.1.0.
+- id: sit-t116
+  region: null
+  persona: tried to update on 30% battery
+  situation: The Kite Book update won't start. Battery is at 35% and not plugged in.
+- id: sit-t117
+  region: null
+  persona: worried parent
+  situation: The label on the bottom of my white Kite phone charger says DC 2523. Is that one of the dangerous ones?
+- id: sit-t118
+  region: null
+  persona: relieved
+  situation: My Kite Charge 30 has DC 2530 printed on it. Do I need to do anything about the recall?
+- id: sit-t119
+  region: null
+  persona: checks edge cases
+  situation: My charger says DC 2528. Is that in or out? And what about 2518?
+- id: sit-t120
+  region: null
+  persona: can't see well
+  situation: I can't read the tiny label on my white 30 watt Kite charger, it's worn off. Is it safe?
+- id: sit-t121
+  region: us
+  persona: got it as a present
+  situation: The charger from the recall was a gift in a bundle so I don't have an order number. Can I still get
+    a replacement?
+- id: sit-t122
+  region: null
+  persona: waiting for the new one
+  situation: My charger code is DC 2521 and I asked for the free replacement. When does it come and what date code
+    will the new one have?
+- id: sit-t123
+  region: eu
+  persona: prefers money
+  situation: I'd rather just have my money back than a new Kite Charge 30. Is that allowed?
+- id: sit-t124
+  region: null
+  persona: owns several chargers
+  situation: I've got the Kite 65 Duo and a MagPad plugged into it, plus a power bank. I heard a Kite charger recall.
+    Do I need to check all of these?
+- id: sit-t125
+  region: null
+  persona: procrastinator
+  situation: Until when can I still get my Kite Charge 30 swapped for free?
+- id: sit-t126
+  region: null
+  persona: emailed by the store
+  situation: I got an email about the Kite Charge 30 from Kitebox. Does that mean mine is definitely a bad one?
+- id: sit-t127
+  region: null
+  persona: wants to use the old charger meanwhile
+  situation: My Kite Charge 30 has DC 2524. While I wait for the replacement, can I keep using it overnight for
+    my phone? And will contacting you hurt my warranty?
+- id: sit-t128
+  region: null
+  persona: has the receiver
+  situation: My Kite Keys won't connect to the third computer. I use all three slots. How do I pair it again?
+- id: sit-t129
+  region: null
+  persona: photographer
+  situation: I tried my 512 GB memory card in a Kite camera and the notice I got says ST-621.
+- id: sit-t130
+  region: null
+  persona: careful
+  situation: My Torvik SSD says ST-611 and wants to format it, but my holiday photos are on it.
+- id: sit-t131
+  region: null
+  persona: drive keeps dropping out
+  situation: My portable SSD keeps disconnecting and reconnecting while I copy. It's on a cheap USB hub.
+- id: sit-t132
+  region: us
+  persona: gift buyer
+  situation: I want to give the Kite Buds Sport as a present but the person might have sweaty runs. Can they wear
+    them in the rain, and what if they don't like them after opening?
+- id: sit-t133
+  region: null
+  persona: warranty comparer
+  situation: I use my Kite Bank 20K Pro every day. For how long is it under warranty compared with the plain 20K?
+    And what happens when capacity drops?
+- id: sit-t134
+  region: us
+  persona: camera accessory shopper
+  situation: My cable frayed at the end after 8 months. It's a Kite one. Is that a warranty thing?
+- id: sit-x001
+  region: us
+  persona: calm, writes in full sentences
+  situation: Got a Kite Book 14 laptop that was delivered 18 days ago, took it out of the box and used it for a
+    bit. Does not like it and wants to send it back for the money.
+- id: sit-x002
+  region: us
+  persona: paying member, a bit smug about the perks
+  situation: Has the paid yearly membership. Bought a Kite Tab 11 tablet, it arrived 25 days ago and has been used
+    a lot. Thinks the membership gives 60 days for everything, so wants to return it now.
+- id: sit-x003
+  region: eu
+  persona: polite, careful
+  situation: Lives in the Netherlands. Bought a Kite Tab 11, opened and used it, delivered 20 days ago, and now
+    wants to send it back because it does not fit how he works.
+- id: sit-x004
+  region: eu
+  persona: hesitant, non-native English
+  situation: Lives in Spain. Her Kite Book 14 laptop was delivered 10 days ago and she has already started using
+    it. She wonders if she may still send it back and if they take any fee for the laptop being used.
+- id: sit-x005
+  region: us
+  persona: budget-minded, double-checks every dollar
+  situation: Is sending back an unopened Kite Speaker Max in the US because the sound is not what was hoped for.
+    Wants to know how much gets taken off the refund for the postage, because a coworker said it is about six dollars.
+- id: sit-x006
+  region: us
+  persona: casual, wants a quick number
+  situation: In the US, thinking about the pay-every-month version of the paid membership instead of the yearly
+    one. Wants the monthly price.
+- id: sit-x007
+  region: eu
+  persona: brief, practical
+  situation: Lives in Belgium and wants to try the monthly paid membership. Asks how many euros it is each month.
+- id: sit-x008
+  region: eu
+  persona: friendly, from Italy
+  situation: Wants to buy a 300 euro product and pay it off in parts instead of all at once. A friend told her that
+    this option does not exist for people in Europe.
+- id: sit-x009
+  region: eu
+  persona: organized, wants the details
+  situation: Lives in Germany and will buy a Kite Book 14 Pro laptop and wants to pay in installments. Asks how
+    many payments there would be, how far apart, and when the first one comes out.
+- id: sit-x010
+  region: us
+  persona: impatient
+  situation: Bought a Kite Tab 11 with 128 GB but wants the 256 GB one instead, and has started a swap online. Asks
+    whether the new one is sent right away or only after the old one arrives back at the company.
+- id: sit-x011
+  region: eu
+  persona: wants a plan, writes in short lines
+  situation: In France, swapping the black Kite Speaker Max for the other color. She posts the old one back tomorrow
+    and asks how long until the new speaker is shipped.
+- id: sit-x012
+  region: us
+  persona: just browsing, casual
+  situation: Has $30 worth of cables in the cart and is in the US. Wonders if postage will be free or not.
+- id: sit-x013
+  region: us
+  persona: likes to do the math
+  situation: Has $38 of stuff in the cart in the US and a coupon that takes $5 off. Is sure that shipping will be
+    free because an older help page said a lower number. Asks if it is free.
+- id: sit-x014
+  region: eu
+  persona: mild, non-native English
+  situation: Lives in Austria and has 38 euros of items in the basket. Wants to know if the delivery costs anything.
+- id: sit-x015
+  region: eu
+  persona: gift shopper, in a hurry
+  situation: Lives in Ireland and wants a present to arrive before Christmas. Basket is 36 euros. Wants to know
+    if postage is free and what the last day is to order with the cheap shipping.
+- id: sit-x016
+  region: us
+  persona: planning ahead, writes carefully
+  situation: Is giving a Kite Book 14 laptop as a Christmas present and expects it to be delivered on December 3.
+    Hopes the holiday return rule means it can be sent back until the end of January even if it is opened.
+- id: sit-x017
+  region: us
+  persona: scrolled through old pages, slightly confused
+  situation: A Kite Speaker Max arrived on November 12 as an early present. Saw a help page that says holiday gifts
+    can be returned until the end of January 2026, and wonders what the real last day is.
+- id: sit-x018
+  region: us
+  persona: organized, wants one date
+  situation: Lives in Pennsylvania and wants to order a gift with the normal, cheaper delivery speed so that it
+    is there by Christmas Eve. Asks for the last day to order.
+- id: sit-x019
+  region: us
+  persona: member, last-minute shopper
+  situation: Pays for the membership and wants to use the faster free delivery for a present. Asks until what date
+    and time she can still order for Christmas Eve.
+- id: sit-x020
+  region: eu
+  persona: tidy, thoughtful
+  situation: Lives in Poland. Wants to order presents with the normal postage and asks what the last order day is
+    so it all arrives before Christmas Eve.
+- id: sit-x021
+  region: eu
+  persona: busy parent
+  situation: Lives in the Netherlands and wants the fast delivery option for a Christmas present. Asks until which
+    day and which hour the order can be placed.
+- id: sit-x022
+  region: us
+  persona: resigned, used to late packages
+  situation: Lives in Anchorage, Alaska, and wants a gift to be there before Christmas. Asks for the last day to
+    order.
+- id: sit-x023
+  region: eu
+  persona: calm, lives on an island
+  situation: Lives on Tenerife in the Canary Islands and wants a present to arrive before Christmas. Asks for the
+    last day to order.
+- id: sit-x024
+  region: eu
+  persona: gift shopper, wants to spread the cost
+  situation: Lives in Sweden (EU) and will spend about 400 euros on Christmas presents. Wants to pay in several
+    smaller payments and asks if that is possible and how it would work.
+- id: sit-x025
+  region: us
+  persona: careful, wants a total
+  situation: Bought a Kite Tab 11 (128 GB, $349) in the US, opened and tried it, delivered 12 days ago, and wants
+    to send it back because it is too big. Asks if that is still allowed and about how much money would come back,
+    ignoring sales tax.
+- id: sit-x026
+  region: us
+  persona: cites the forum
+  situation: A person on the community forum said the return postage in the US is $5.95 and comes out of the refund.
+    Is sending back an unopened speaker in the US because of a change of mind and wants to know the right amount.
+- id: sit-x027
+  region: us
+  persona: forum reader, hopeful
+  situation: Opened a pair of Kite earbuds in the US, has not had any problem with them, but they feel uncomfortable.
+    A forum comment said earbuds can be returned within 30 days even when opened. Wants to return them.
+- id: sit-x028
+  region: us
+  persona: has read the forum, stubborn
+  situation: Got a Kite Tab 11 tablet 20 days ago, opened and used. Read on the forum that the short window is only
+    for tablets that have been turned on and activated, so thinks the full 30 days still applies. Wants to send
+    it back.
+- id: sit-x029
+  region: eu
+  persona: angry, wrote in capitals
+  situation: Lives in Germany and is about to send back an opened tablet. Someone on the forum said they were charged
+    52 euros as a fee for opening it. Asks if that fee will be taken from his money too.
+- id: sit-x030
+  region: us
+  persona: careful, uses dates
+  situation: Ordered a speaker 36 days ago and it was delivered 21 days ago. A forum comment said the time to return
+    counts from the day you order. Wants to know whether it is already too late.
+- id: sit-x031
+  region: us
+  persona: bought a deal, wants a partial refund
+  situation: Bought a bundle with a speaker and a charger together. Only wants to send back the charger. A forum
+    member said that works and that the charger is refunded at its normal separate price.
+- id: sit-x032
+  region: us
+  persona: worried, just made a mistake
+  situation: Placed an order three hours ago by mistake. A forum member says you can cancel until the delivery company
+    picks the parcel up, so there is a day or two. Wants to cancel it now.
+- id: sit-x033
+  region: eu
+  persona: organized, wants an extra plan
+  situation: Lives in Portugal and wants to buy the accident protection plan for a new tablet. Read on the forum
+    that it is sold in the EU too, through the account within 30 days.
+- id: sit-x034
+  region: us
+  persona: worried but practical
+  situation: Has three white Kite Charge 30 chargers. Heard on the forum that every one ever sold is recalled and
+    that all must be thrown away. One of them has a code of 2603 on the underside label. Asks if that one is affected.
+- id: sit-x035
+  region: eu
+  persona: anxious, bought a charger recently
+  situation: Has a Kite Charge 65 Duo with two ports that charges his laptop. Someone on the forum said it is part
+    of the charger recall and he can ask for a free one. Asks if he should stop using it.
+- id: sit-x036
+  region: us
+  persona: found an old card in a drawer
+  situation: In the US, found a Kitebox gift card from 14 months ago in a drawer. A forum post says these cards
+    run out after a year, so assumes it is dead. Asks if it can still be used.
+- id: sit-x037
+  region: us
+  persona: organized, gift buyer
+  situation: A big gift arrived on November 18. A forum member said the holiday return period for gifts ends January
+    15. Asks for the actual last day to return it.
+- id: sit-x038
+  region: us
+  persona: bargain hunter
+  situation: Is thinking about a Kite Book 14 sold as refurbished/renewed. Read on the forum that the guarantee
+    on these used-and-checked Kite items is only 90 days. Asks how long the guarantee really is.
+- id: sit-x039
+  region: us
+  persona: locked out, frustrated
+  situation: Typed the wrong password five times and now cannot sign in. A forum member said that you are then locked
+    for 24 hours. Needs to get in sooner and asks how long it really takes.
+- id: sit-x040
+  region: eu
+  persona: calm, not very technical
+  situation: Asked for a new password email and opened it only after a few hours. The link does not work. A forum
+    post said the link lasts a whole day, so he thinks something else is wrong.
+- id: sit-x041
+  region: us
+  persona: member who expects free perks
+  situation: Pays for the yearly membership. A forum member said that you can pick the fastest next-day delivery
+    at checkout for free as a member. Asks if the next-day option is free for her.
+- id: sit-x042
+  region: us
+  persona: rural, uses a PO box
+  situation: Gets all mail at a PO box and wants the quicker, paid delivery for a monitor stand. A forum post says
+    choosing a different delivery company makes the faster option show up for PO boxes.
+- id: sit-x043
+  region: us
+  persona: lives in Hawaii, tired of slow shipping
+  situation: Lives in Honolulu and wants the faster 1-3 day delivery. A forum comment said Hawaii gets it like everyone
+    else since it is part of the US.
+- id: sit-x044
+  region: us
+  persona: impatient, travelling next week
+  situation: Wants to buy the biggest Kite power bank, the one the size of a brick, and have it in 2 days. A forum
+    post says you can ask in the chat for the fast delivery to be added by hand even for the big batteries.
+- id: sit-x045
+  region: us
+  persona: persistent, quotes a forum agent
+  situation: A speaker bought in the US dropped in price 20 days after it was delivered. A forum member said the
+    price difference is refunded for 30 days, same as for returns. Wants the difference back.
+- id: sit-x046
+  region: us
+  persona: deal hunter
+  situation: Plans to order a monitor on November 28, during the store's big holiday sale, and sees it cheaper on
+    another big retailer's own website. A forum member said price matching still works that week if you send the
+    link in chat. Wants a match.
+- id: sit-x047
+  region: us
+  persona: calm, reading about the upgraded earbuds
+  situation: Is considering the Kite Buds 2 Pro. A forum comment said Pro models only have the same one-year guarantee
+    as other Kite products. Asks how long the guarantee on the Pro model is.
+- id: sit-x048
+  region: us
+  persona: waiting for money, anxious
+  situation: Sent a pair of speakers back and paid by credit card. A forum comment said every refund is back on
+    the card within a day of the warehouse scanning it. It has been 3 days and nothing shows up. Asks if something
+    went wrong.
+- id: sit-x049
+  region: us
+  persona: annoyed, thinks it is a bug
+  situation: Had a five dollar reward in the account, and now it is gone from checkout. It was created about two
+    months ago. A forum post said such rewards never run out and this must be a bug.
+- id: sit-x050
+  region: us
+  persona: has a gift card and wants installments
+  situation: Has a $100 Kitebox gift card and wants to put it on a $600 laptop order and pay the rest in four parts.
+    A forum member said that works if the gift card is applied first.
+- id: sit-x051
+  region: us
+  persona: student, eager to save
+  situation: A student has been verified for the school discount and has a coupon from a newsletter. A forum comment
+    said both can be used together for 25 percent off. Asks if that works.
+- id: sit-x052
+  region: us
+  persona: annoyed, quoting the forum
+  situation: Returned a laptop that cost $899 plus sales tax. A forum comment said the tax is never given back,
+    only the sticker price, because it was already sent to the state. Asks if the tax is part of the money back.
+- id: sit-x053
+  region: eu
+  persona: wants cash
+  situation: Wants to sell an old Kite Book to the company. A forum post said they pay by bank transfer within a
+    week if you give your IBAN in the form. Asks how and when the money arrives.
+- id: sit-x054
+  region: us
+  persona: coupon collector
+  situation: Has a welcome coupon and a newsletter coupon. A forum member said both work if one is entered at the
+    start and the other at the payment step. Wants to use both on one order.
+- id: sit-x055
+  region: eu
+  persona: plans early, relies on last year's thread
+  situation: Lives in Finland and wants a normal-speed order to arrive for Christmas. A forum thread from last year
+    said the last order day is December 12, so planned to follow the same date this year.
+- id: sit-x056
+  region: us
+  persona: likes waiting for new stuff less
+  situation: Is swapping a Kite Tab 11 for another color. A forum member said they only send the new one after the
+    old one gets to the warehouse, about a week. Asks how long the swap will take.
+- id: sit-x057
+  region: us
+  persona: curious, wants to try things in person
+  situation: Lives in Denver and would like to walk into a shop to hold the Kite Book laptop before paying for it.
+    Asks where the nearest Kitebox shop is.
+- id: sit-x058
+  region: null
+  persona: writing a school project
+  situation: Is writing a report for school about online electronics shops and wants to know who runs Kitebox and
+    who the boss of the company is.
+- id: sit-x059
+  region: us
+  persona: video editor, technical
+  situation: Edits video on a laptop and needs to plug in a very fast external drive. Is looking at the Kite Book
+    14 Pro and asks whether one of its USB-C ports does Thunderbolt.
+- id: sit-x060
+  region: eu
+  persona: audiophile, uses abbreviations
+  situation: Owns a high-end music phone and wants to know which high-quality Bluetooth audio formats the Kite Over-Ear
+    700 headphones can receive, like LDAC or aptX.
+- id: sit-x061
+  region: us
+  persona: teenager's parent
+  situation: Her son wants to wear the Kite Over-Ear 700 headphones while playing on his PlayStation 5. Asks if
+    they connect to it.
+- id: sit-x062
+  region: us
+  persona: casual, smart-home fan
+  situation: Wants to buy the big Kite Speaker Max for the kitchen and talk to it to ask Alexa for the weather.
+    Asks if it works with Alexa.
+- id: sit-x063
+  region: eu
+  persona: iPhone user, short messages
+  situation: Uses an iPhone and is thinking of Kite Buds 2 Pro. Wants to know if saying hey Siri through the earbuds
+    works, so that calls and music can be controlled by voice.
+- id: sit-x064
+  region: us
+  persona: compares specs on a spreadsheet
+  situation: Compares portable speakers and has everyone's battery size in mAh except the Kite Speaker Max. Asks
+    how many mAh its battery is.
+- id: sit-x065
+  region: us
+  persona: gift buyer, polite
+  situation: Is buying a pair of earbuds as a birthday present and wants the box to arrive already wrapped with
+    a card. Asks how to add that at checkout.
+- id: sit-x066
+  region: us
+  persona: teacher, hopeful
+  situation: Works as a high school teacher and wants a cheaper price on a tablet for the classroom. Asks if there
+    is a discount for people who teach.
+- id: sit-x067
+  region: us
+  persona: service member, direct
+  situation: Is currently serving in the army and wants to know if there is a special price for soldiers on a Kite
+    Book laptop.
+- id: sit-x068
+  region: us
+  persona: buying for grandmother
+  situation: Buying a simple tablet for a 72-year-old grandmother and asks whether older people get a cheaper price.
+- id: sit-x069
+  region: us
+  persona: patient shopper
+  situation: Wants a Kite Book laptop but the budget is tight now. Will wait for the next big sale after the holidays
+    and asks when that sale starts in January or February.
+- id: sit-x070
+  region: eu
+  persona: plans a year ahead
+  situation: Is deciding between buying now or waiting a year. Asks for the dates of the big end-of-November sale
+    next year, 2027.
+- id: sit-x071
+  region: us
+  persona: runner who hates carrying a wallet
+  situation: Wants to buy the Kite Watch S and use it to tap and pay at a shop checkout while running. Asks if that
+    is possible.
+- id: sit-x072
+  region: eu
+  persona: commuter on a loud train
+  situation: Is deciding between the over-ear and the in-ear Kite headphones for the noisy train and wants to know
+    how many decibels of noise each of them blocks.
+- id: sit-x073
+  region: eu
+  persona: formal, wants paperwork
+  situation: Wants a paper copy of the full terms and conditions in the mail for his records and asks how to order
+    one.
+- id: sit-x074
+  region: us
+  persona: careful buyer, about to check out
+  situation: About to buy a Kite Book 16 laptop and wants to add the accident protection plan. Asks how many dollars
+    the 2-year plan costs for that laptop.
+- id: sit-x075
+  region: us
+  persona: IT manager at a small company
+  situation: Needs 30 Kite Book laptops for new employees and wants each one to arrive with the company's own programs
+    already installed. Asks whether Kitebox does that before shipping.
+- id: sit-x076
+  region: us
+  persona: crypto enthusiast
+  situation: Holds a lot of coins and would like to pay for a monitor with bitcoin. Asks if that is accepted at
+    checkout.
+- id: sit-x077
+  region: us
+  persona: casual, wants to split a payment
+  situation: Always uses Klarna in other shops and asks whether Klarna or Afterpay can be chosen to pay for a tablet
+    here.
+- id: sit-x078
+  region: eu
+  persona: job seeker, polite
+  situation: Loves the products and wants to work for the company. Asks where to see open jobs in the customer support
+    team.
+- id: sit-x079
+  region: us
+  persona: content creator with a small channel
+  situation: Makes tech videos with about 20,000 followers and wants to earn a commission when viewers buy through
+    a link. Asks how to join a program for that.
+- id: sit-x080
+  region: us
+  persona: leaves the phone at home when exercising
+  situation: Wants to leave the phone at home when jogging and still get calls on the Kite Watch S. Asks whether
+    it can take a mobile plan of its own.
+- id: sit-x081
+  region: us
+  persona: frequent traveller
+  situation: Wants to use the Kite Tab 11 on long train rides without wifi. Asks whether there is a version with
+    a SIM card slot for mobile internet.
+- id: sit-x082
+  region: eu
+  persona: tinkerer with a home server
+  situation: Runs a home server and wants to pull the video stream of the Kite Cam Indoor 2K into it with a standard
+    stream address instead of the app. Asks whether the camera offers that.
+- id: sit-x083
+  region: us
+  persona: Apple household
+  situation: The whole family uses iPhones and the Home app. Asks whether the Kite Cam Outdoor 2K can be added there,
+    or only in the Kite app.
+- id: sit-x084
+  region: eu
+  persona: software developer
+  situation: Develops software and wants to wipe the Kite Book 14 Pro and install Linux on it. Asks whether the
+    laptop supports that.
+- id: sit-x085
+  region: us
+  persona: plans for the long term
+  situation: Wants the Kite Book 14 Pro but may want more memory in two years. Asks if the memory or the disk can
+    be swapped for bigger ones later by the owner.
+- id: sit-x086
+  region: eu
+  persona: environmentally conscious
+  situation: Cares about the climate and wants to know how much carbon is released in making and shipping a Kite
+    Tab 11, and whether the company reports it.
+- id: sit-x087
+  region: us
+  persona: works all week, practical
+  situation: Is never home on weekdays and asks if a package can be delivered on a Saturday, or in the evening after
+    6 p.m.
+- id: sit-x088
+  region: us
+  persona: owner of an older laptop
+  situation: The Kite Book 14 screen cracked after the guarantee ran out and there is no protection plan. Asks how
+    many dollars the company would charge to repair the screen.
+- id: sit-x089
+  region: us
+  persona: wants a number before bothering
+  situation: Has an old 2022 laptop in good condition and asks how many dollars the company would give for it in
+    the trade-in program before starting.
+- id: sit-x090
+  region: eu
+  persona: non-native English, prefers German
+  situation: Lives in Austria and finds English difficult. Asks whether support staff can chat with her in German.
+- id: sit-x091
+  region: us
+  persona: likes old-school gear
+  situation: Wants to listen to local radio stations on the Kite Speaker Max and also plug an old music player into
+    it with a cable. Asks if it has a radio and a cable input.
+- id: sit-x092
+  region: us
+  persona: lives near the warehouse, wants to skip shipping
+  situation: Lives 20 minutes from the Ohio warehouse and wants to drive there and collect the order himself to
+    avoid shipping costs. Asks how to arrange that.
+- id: sit-x093
+  region: us
+  persona: price shopper
+  situation: Notices the Kite Charge 65 Duo on other big websites and asks whether the same charger is sold on Amazon
+    or in other stores and whether it comes with the same guarantee there.
+- id: sit-x094
+  region: us
+  persona: moving abroad soon
+  situation: Bought a Kite Charge 65 Duo in the US and will move to Europe soon. Asks if it can be plugged in directly
+    to the wall there or if some kind of voltage converter is needed.
+conversations:
+- id: conv-p001
+  region: us
+  persona: casual, types fast
+  turns:
+  - intent: Asks how much it costs to send something back if she simply changed her mind.
+    assistant_reply: In the US a change-of-mind return has a $6.95 return shipping fee, deducted from your refund.
+      It is free if the item is defective, damaged or not what you ordered, and Plus members never pay it.
+  - intent: Asks the same thing if she lived in Spain.
+    region: eu
+- id: conv-p002
+  region: us
+  persona: friendly, planning a purchase
+  turns:
+  - intent: Asks from what order value the normal delivery is free.
+    assistant_reply: In the US, Standard shipping is free on orders of $35 or more (calculated on the product total
+      after discounts, before tax). Below that it costs $4.99.
+  - intent: Asks the same question for her mother in France.
+    region: eu
+- id: conv-p003
+  region: us
+  persona: organized, comparing options
+  turns:
+  - intent: Asks how paying in installments works for an order.
+    assistant_reply: 'In the US you can use SplitPay: 4 payments, one every 2 weeks, for orders between $50 and
+      $1,500. The first payment is taken when the order ships.'
+  - intent: Asks whether it works the same way in Germany.
+    region: eu
+- id: conv-p004
+  region: us
+  persona: gift giver, thorough
+  turns:
+  - intent: Asks whether a gift card expires.
+    assistant_reply: US Kitebox gift cards never expire and have no fees.
+  - intent: Says the card was actually bought on the Irish version of the site for her cousin and asks again.
+    region: eu
+- id: conv-p005
+  region: us
+  persona: parent, practical
+  turns:
+  - intent: Asks if she can return earbuds she has already opened.
+    assistant_reply: In the US, earbuds and in-ear headphones can only be returned unopened with the factory seal
+      intact, unless they are defective.
+  - intent: Asks what applies to her sister who lives in Italy.
+    region: eu
+- id: conv-p006
+  region: us
+  persona: business traveller, brief
+  turns:
+  - intent: Asks whether a fee is taken when an opened laptop is returned.
+    assistant_reply: In the US, a 15% fee applies to opened laptops and tablets that are not defective, and they
+      must come back within 15 days of delivery. Unopened ones follow the normal 30-day window with no fee.
+  - intent: Asks if it is the same in the Netherlands.
+    region: eu
+- id: conv-p007
+  region: us
+  persona: gift buyer in a hurry
+  turns:
+  - intent: Asks the price and speed of the fast delivery option.
+    assistant_reply: In the US, Express costs $12.99 and takes 1 to 3 business days after shipping. It is free for
+      Plus members.
+  - intent: Asks what it would be for a friend in Belgium.
+    region: eu
+- id: conv-p008
+  region: null
+  persona: worried, just lost an earbud
+  turns:
+  - intent: Asks how much a single replacement earbud for the Kite Buds 2 costs.
+    assistant_reply: A single Kite Buds 2 earbud costs $39 / EUR 39, and the charging case costs $49 / EUR 49. You
+      order through chat and need the serial number of the part you still have.
+  - intent: Asks what the Pro one costs.
+- id: conv-p009
+  region: null
+  persona: careful comparison shopper
+  turns:
+  - intent: Asks how long the guarantee on the Kite Buds 2 is.
+    assistant_reply: Kite Buds 2 have the standard Kite warranty of 1 year from the delivery date.
+  - intent: Asks about the Pro version.
+    assistant_reply: Kite products with Pro in the name, like the Kite Buds 2 Pro, have a 2-year warranty.
+  - intent: Asks whether losing one of those earbuds is covered and what a new one would cost.
+- id: conv-p010
+  region: null
+  persona: frustrated, laptop frozen
+  turns:
+  - intent: Asks how to force restart a frozen Kite Book 14.
+    assistant_reply: Hold the power button for 15 seconds on the Kite Book 14.
+  - intent: Asks if the Pro one is the same.
+- id: conv-p011
+  region: null
+  persona: uses many devices
+  turns:
+  - intent: Asks how many devices the Kite Buds 2 can remember.
+    assistant_reply: Kite Buds 2 remember 4 devices.
+  - intent: Asks what about the over-ear headphones.
+- id: conv-p012
+  region: us
+  persona: wants a power bank quickly
+  turns:
+  - intent: Asks whether the Kite Bank 20K power bank can be sent with the fast delivery.
+    assistant_reply: Yes. The Kite Bank 20K holds 74 Wh, which is below 100 Wh, so it can ship by any method including
+      Express and Next Day.
+  - intent: Asks the same about the 30K one.
+- id: conv-p013
+  region: null
+  persona: curious about charging
+  turns:
+  - intent: Asks how long the Kite Buds 2 case takes to charge.
+    assistant_reply: The Kite Buds 2 case charges in about 2 hours with a USB-C cable. It does not charge wirelessly.
+  - intent: Asks how long the Pro case takes when put on a wireless charging pad.
+- id: conv-p014
+  region: null
+  persona: travelling soon
+  turns:
+  - intent: Asks how long a Kite Bank 20K takes to recharge from empty.
+    assistant_reply: About 3 hours with a charger that gives the full input power.
+  - intent: Asks about the 20K Pro.
+- id: conv-p015
+  region: us
+  persona: gift buyer, thorough
+  turns:
+  - intent: Asks how long she can return a Kite Speaker Max.
+    assistant_reply: Within 30 days of the delivery date (the day the carrier marks it delivered).
+  - intent: Asks what changes if she has the paid membership.
+    assistant_reply: Kitebox Plus members get 60 days instead of 30, plus free return shipping for change-of-mind
+      returns.
+  - intent: Asks whether the same applies to the laptop she is also buying.
+- id: conv-p016
+  region: us
+  persona: waiting for a refund
+  turns:
+  - intent: Asks how long a refund takes to show up if she paid with a credit card.
+    assistant_reply: After the refund is issued, 5 to 10 business days, depending on your bank. Inspection of the
+      return takes 3 to 5 business days before that.
+  - intent: Asks what if she paid with PayPal.
+    assistant_reply: PayPal, Apple Pay and Google Pay refunds show up in 3 to 5 business days.
+  - intent: Asks about the part of the order that she paid with a gift card.
+- id: conv-p017
+  region: us
+  persona: just ordered, nervous
+  turns:
+  - intent: Asks whether she can still cancel an order she placed 30 minutes ago.
+    assistant_reply: Yes. You can cancel until the order is Packed, which is about 1 hour after you order. Open
+      the order and select Cancel order.
+  - intent: Asks whether she can change the address instead.
+    assistant_reply: Yes, but only before the order is Packed, and only to an address in the same country. Contact
+      us through chat with your order number and the new address.
+  - intent: Says the gift is actually going to her brother in Canada.
+- id: conv-p018
+  region: us
+  persona: undecided
+  turns:
+  - intent: Asks what the paid membership costs.
+    assistant_reply: Kitebox Plus is $59 per year or $6.99 per month in the US.
+  - intent: Asks if there is a free trial.
+    assistant_reply: Yes, new members can try Plus free for 30 days, once per account, and we email a reminder 3
+      days before the trial ends.
+  - intent: Asks whether it includes free Next Day delivery.
+- id: conv-p019
+  region: us
+  persona: bargain hunter
+  turns:
+  - intent: Says the speaker she got 10 days ago has dropped in price and asks if she gets the difference.
+    assistant_reply: Yes, if the Kitebox price dropped within 14 days of delivery we refund the difference. Ask
+      through chat or with Request price adjustment on the order page. You get one adjustment per item.
+  - intent: Asks what if the lower price is a Flash Deal.
+    assistant_reply: Then no. Flash Deals are not eligible for price adjustments.
+  - intent: Asks whether the company would match a cheaper price in another store.
+- id: conv-p020
+  region: us
+  persona: student
+  turns:
+  - intent: Asks what the student discount gives.
+    assistant_reply: 10% off Kite-brand products. You verify with a school email or student ID, and verification
+      lasts 12 months.
+  - intent: Asks if it works on the Arcwell monitor.
+    assistant_reply: No. The discount applies to Kite-brand products only, not to other brands such as Arcwell.
+  - intent: Asks whether she can add a promo code to a Kite Book order.
+- id: conv-p021
+  region: us
+  persona: cautious buyer
+  turns:
+  - intent: Asks what Kitebox Care is and when it must be bought.
+    assistant_reply: An optional protection plan (2 or 3 years) for products bought in the US. It covers accidental
+      damage, mechanical and electrical failures after the manufacturer's warranty, and battery replacement. You
+      must buy it within 30 days of buying the product.
+  - intent: Asks what the deductible is on a 349 dollar tablet.
+    assistant_reply: A $200 to $999.99 product has a $49 deductible per accidental damage claim.
+  - intent: Asks the same for 79 dollar earbuds.
+- id: conv-p022
+  region: eu
+  persona: from Germany, careful
+  turns:
+  - intent: Asks how long the warranty on the Kite Cam Outdoor 2K is.
+    assistant_reply: A Kite product has a 1-year Kite warranty from the delivery date; the Kite Cam Outdoor 2K is
+      not a Pro model.
+  - intent: Asks whether she gets anything extra because she lives in the EU.
+- id: conv-p023
+  region: us
+  persona: annoyed, package missing
+  turns:
+  - intent: Says tracking shows delivered but she has no parcel.
+    assistant_reply: Wait 48 hours after the delivered scan and check around your home, with neighbors and in the
+      carrier's delivery photo. If it still has not turned up, contact us.
+  - intent: Says she waited and it is still not there, asks until when she can report.
+    assistant_reply: Contact us within 14 days of the delivery date. We open an investigation with the carrier,
+      which takes up to 5 business days.
+  - intent: Asks what happens if the carrier cannot find it.
+- id: conv-p024
+  region: us
+  persona: polite, one problem after another
+  turns:
+  - intent: Says the box and speaker arrived damaged and asks what to do.
+    assistant_reply: 'Report it within 48 hours of delivery: open the order, select Report a problem, and add photos
+      of the damage, the outer box and the shipping label. Keep the packaging.'
+  - intent: Asks about a wrong item arriving in a different order.
+    assistant_reply: Tell us within 30 days of delivery. We send a prepaid label and ship the right item as soon
+      as the carrier scans the return.
+  - intent: Asks whether she pays anything for sending these back.
+- id: conv-p025
+  region: us
+  persona: worried about safety
+  turns:
+  - intent: Asks which chargers are part of the recall.
+    assistant_reply: The Kite Charge 30 (white, one USB-C port) with a date code from 2519 to 2528, printed as DC
+      on the underside label. They were sold from May 2025 to September 2026.
+  - intent: Says hers shows 2603.
+    assistant_reply: A date code of 2603 is outside 2519 to 2528, so that charger is not affected.
+  - intent: Asks about her Kite Charge 65 Duo.
+- id: conv-p026
+  region: us
+  persona: locked out, stressed
+  turns:
+  - intent: Asks how long the password reset link works.
+    assistant_reply: The reset link works for 60 minutes and can be used once. If it expires, request a new one.
+  - intent: Says she tried the wrong password 5 times and is locked out.
+    assistant_reply: After 5 failed sign-in attempts the account is locked for 30 minutes. You can wait, or reset
+      your password to unlock it straight away.
+  - intent: Asks how to make the account safer afterwards.
+- id: conv-p027
+  region: us
+  persona: excited about a new release
+  turns:
+  - intent: Asks when the card is charged for a pre-order.
+    assistant_reply: We authorize the payment when you pre-order and charge it when the item ships.
+  - intent: Asks what happens if the price drops before it ships.
+    assistant_reply: With the Pre-order Price Guarantee you pay the lower price. It is applied automatically.
+  - intent: Asks whether she can cancel it.
+- id: conv-p028
+  region: us
+  persona: has several gift cards
+  turns:
+  - intent: Asks how many gift cards can pay for one order.
+    assistant_reply: Up to 5 gift cards plus one card or wallet. Gift cards are applied first and the remainder
+      goes to the card or wallet.
+  - intent: Asks whether the remainder can go on installments.
+    assistant_reply: No. SplitPay cannot be used in the same order as a gift card.
+  - intent: Asks if she can still add a coupon to that order.
+- id: conv-p029
+  region: us
+  persona: has an old laptop
+  turns:
+  - intent: Asks how the trade-in works.
+    assistant_reply: Get a quote on the Trade-in page (valid 30 days), ship the device within 14 days with the free
+      label, and we inspect it within 5 business days of receiving it.
+  - intent: Asks whether she will get cash.
+    assistant_reply: No. We pay trade-in credit as a Kitebox gift card within 2 business days of the inspection.
+  - intent: Asks what if she forgot to mention a cracked screen.
+- id: conv-p030
+  region: us
+  persona: likes points
+  turns:
+  - intent: Asks how rewards points are earned.
+    assistant_reply: 1 point for every $1 or EUR 1 spent on products, not on shipping, taxes, gift cards or Kitebox
+      Care.
+  - intent: Says she has the paid membership and asks whether it changes that.
+    assistant_reply: Yes, Kitebox Plus members earn 2 points per dollar or euro.
+  - intent: Asks when the five dollar rewards run out.
+- id: conv-p031
+  region: us
+  persona: shopping for a remote relative
+  turns:
+  - intent: Asks how long normal delivery takes in the US.
+    assistant_reply: Standard shipping takes 3 to 7 business days after your order ships, and it is free from $35,
+      otherwise $4.99.
+  - intent: Asks about Alaska.
+    assistant_reply: Alaska and Hawaii receive Standard shipping only, and you add 2 to 4 business days to the delivery
+      time.
+  - intent: Asks whether a PO box could get the fast option.
+- id: conv-p032
+  region: us
+  persona: early gift shopper
+  turns:
+  - intent: Asks until when she can return a present that was delivered today.
+    assistant_reply: Items delivered between November 1 and December 24, 2026 can be returned until January 31,
+      2027.
+  - intent: Asks what about the laptop she opened.
+    assistant_reply: An opened laptop keeps its 15-day return window; the holiday extension does not apply to opened
+      laptops and tablets.
+  - intent: Asks whether her paid membership gives more time.
+- id: conv-p033
+  region: null
+  persona: just bought a laptop
+  turns:
+  - intent: Asks which charger gives the Kite Book 14 Pro its full charging speed.
+    assistant_reply: 'The Kite Charge 100 Quad: a laptop on port C1 or C2 on its own gets up to 100 W.'
+  - intent: Asks how long a full charge takes.
+    assistant_reply: About 1.5 hours for a full charge, and about 30 minutes for 50%.
+  - intent: Asks about the Kite Charge 65 Duo.
+- id: conv-p034
+  region: null
+  persona: new headphone owner
+  turns:
+  - intent: Asks how to put the Kite Over-Ear 700 into pairing mode.
+    assistant_reply: Hold the power button for 5 seconds.
+  - intent: Asks how to reset it.
+    assistant_reply: Hold the power and noise cancelling buttons for 10 seconds, until the light flashes red twice.
+  - intent: Asks whether the microphone works if she uses the audio cable.
+- id: conv-p035
+  region: null
+  persona: setting up a router
+  turns:
+  - intent: Asks for the admin page address of the Novaro AX3000 router.
+    assistant_reply: 192.168.8.1.
+  - intent: Asks how to reset it.
+    assistant_reply: Hold the reset button for 10 seconds until the status light pulses white.
+  - intent: Asks how to give visitors their own network.
+- id: conv-p036
+  region: null
+  persona: gamer
+  turns:
+  - intent: Asks what refresh rate the Arcwell 27Q reaches over HDMI.
+    assistant_reply: Up to 144 Hz at 2560 x 1440 over HDMI 2.0.
+  - intent: Asks about DisplayPort.
+    assistant_reply: Up to 165 Hz over DisplayPort 1.4.
+  - intent: Asks whether it fits a wall arm.
+- id: conv-p037
+  region: eu
+  persona: fitness fan
+  turns:
+  - intent: Asks how long the Kite Watch S warranty is.
+    assistant_reply: 1 year from the Kite warranty, and in the EU the 2-year legal guarantee also applies.
+  - intent: Asks whether she can swim with it.
+    assistant_reply: Yes. It is rated 5 ATM, which covers swimming in a pool.
+  - intent: Asks how long the battery lasts.
+- id: conv-p038
+  region: us
+  persona: just bought a camera
+  turns:
+  - intent: Asks what Kite Cloud costs.
+    assistant_reply: $2.99 per month (EUR 2.99 in the EU), one plan per camera, billed monthly on the day you subscribed.
+  - intent: Asks how many days of video are kept.
+    assistant_reply: Kite Cloud keeps 30 days of history.
+  - intent: Asks if she gets money back for the rest of the month when she cancels.
+- id: conv-p039
+  region: null
+  persona: family tech support
+  turns:
+  - intent: Asks how many people can share one Kite Home camera.
+    assistant_reply: Up to 5 people per device.
+  - intent: Asks if those people can delete recordings.
+    assistant_reply: No. Only the owner can delete recordings.
+  - intent: Asks about firmware updates.
+- id: conv-p040
+  region: null
+  persona: decorating a room
+  turns:
+  - intent: Asks if the Kite Strip Light 2 m can be cut shorter.
+    assistant_reply: Yes, but only at the marked points, which are every 10 cm on the 2 m strip.
+  - intent: Asks whether the cut-off piece can still be used.
+    assistant_reply: No. The cut-off piece does not light and cannot be reconnected.
+  - intent: Asks how to factory reset the controller.

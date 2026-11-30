@@ -1,0 +1,686 @@
+[
+ {
+  "id": "ret-01",
+  "cat": "direct",
+  "text": "In the United States, you generally have **30 days** from the delivery date to return an item.\n\nHowever, there are important exceptions:\n*   **Opened laptops and tablets:** These can only be returned within **15 days** of delivery.\n*   **In-ear headphones and earbuds:** These can only be returned **unopened** (with the factory seal intact). If they are defective, you can return them opened within the 30-day window.\n*   **Kitebox Plus members:** You get an extended return window of **60 days**.\n\nThe return window starts on the day the carrier marks your order as delivered, not the day you placed it.",
+  "prompt_tokens": 174657,
+  "output_tokens": 146,
+  "finish_reason": "stop",
+  "seconds": 9.280463311999938
+ },
+ {
+  "id": "ret-04",
+  "cat": "exception",
+  "text": "Yes, as a US customer, you can return over-ear headphones even if you have opened them.\n\nOver-ear and on-ear headphones follow the normal **30-day return window** and can be returned opened.\n\nHowever, please note the following exceptions:\n*   **In-ear headphones and earbuds** can only be returned **unopened** (with the factory seal intact) unless they are defective.\n*   **Opened laptops and tablets** have a shorter **15-day** return window.\n*   **Gift cards** and items marked **Final Sale** cannot be returned.\n\nIf your headphones are defective, you can return them opened within the return window or make a warranty claim.",
+  "prompt_tokens": 174658,
+  "output_tokens": 149,
+  "finish_reason": "stop",
+  "seconds": 9.628083455000024
+ },
+ {
+  "id": "ret-07",
+  "cat": "exception",
+  "text": "Yes, as a Kitebox Plus member in the US, you get **60 days** to return an opened tablet.\n\nHowever, there is an important exception: **opened laptops and tablets** have a special rule. Even with Plus membership, opened laptops and tablets can only be returned within **15 days** of delivery. The 60-day extension does not apply to them.\n\n*   **Opened tablet:** 15 days (standard rule for opened devices).\n*   **Unopened tablet:** 60 days (Plus extension applies).\n\nIf your tablet is defective, damaged, or the wrong item, you can return it opened within the standard 30-day window (or 60 days if you qualify for the holiday return window), regardless of the \"opened\" rule.",
+  "prompt_tokens": 174667,
+  "output_tokens": 166,
+  "finish_reason": "stop",
+  "seconds": 11.078744019999931
+ },
+ {
+  "id": "ret-10",
+  "cat": "stale",
+  "text": "For change-of-mind returns in the US, the return shipping fee is **$6.95**. This fee is deducted from your refund.\n\nHowever, you do not pay this fee if:\n*   You are a **Kitebox Plus member** (return shipping is free).\n*   The item is **defective**, **damaged in transit**, or **not what you ordered**.",
+  "prompt_tokens": 174658,
+  "output_tokens": 84,
+  "finish_reason": "stop",
+  "seconds": 7.18530299300005
+ },
+ {
+  "id": "ret-13",
+  "cat": "exception",
+  "text": "No. The Kite Plug 4-pack is sold as a bundle and must be returned as a whole. You cannot return just one plug.",
+  "prompt_tokens": 174657,
+  "output_tokens": 30,
+  "finish_reason": "stop",
+  "seconds": 4.349363136999955
+ },
+ {
+  "id": "eu-01",
+  "cat": "region",
+  "text": "In Germany, you have a **14-day right of withdrawal** from the day you receive the goods.\n\nIn addition to this legal right, Kitebox offers a **30-day return policy** for most items. We apply whichever period is better for you.\n\n**Exceptions:**\n*   **Opened laptops and tablets:** These can only be returned within **15 days** of delivery (under the store policy), even though the 14-day legal right applies.\n*   **Final Sale items:** These cannot be returned under the 30-day policy, but the 14-day legal right still applies.\n*   **Gift cards:** Cannot be returned.\n\nIf you need to return an item, you can do so within the 14-day period or the 30-day period, whichever is longer for your specific item.",
+  "prompt_tokens": 174655,
+  "output_tokens": 177,
+  "finish_reason": "stop",
+  "seconds": 10.756169762000013
+ },
+ {
+  "id": "eu-04",
+  "cat": "region",
+  "text": "Yes, if you withdraw from your **whole order**, you get the standard delivery cost refunded.\n\nAccording to the **Returns and your right of withdrawal (European Union)** page:\n- If you withdraw from the **whole order**, you get standard delivery refunded.\n- If you send back only **part** of your order, you do not get the standard delivery cost refunded (you only get the cost of the cheapest standard delivery option refunded if you chose a more expensive method).\n\nSince you are in Italy (EU), you also have the 14-day legal right of withdrawal in addition to the 30-day Kitebox return policy.",
+  "prompt_tokens": 174663,
+  "output_tokens": 133,
+  "finish_reason": "stop",
+  "seconds": 8.936592811999958
+ },
+ {
+  "id": "eu-07",
+  "cat": "region",
+  "text": "No, the Express shipping fee is not refunded when you withdraw from an order in the EU.\n\nAccording to the **Returns and your right of withdrawal (European Union)** page:\n- If you send back only part of your order, you get a refund for the items but **not** the standard delivery cost.\n- If you withdraw from the **whole order**, you get a refund for the standard delivery cost.\n\nHowever, since you specifically paid for **Express** delivery, the cost of the more expensive shipping method is generally not covered by the standard refund policy for withdrawals. You would only receive a refund for the standard delivery cost if you withdraw the entire order.",
+  "prompt_tokens": 174660,
+  "output_tokens": 137,
+  "finish_reason": "stop",
+  "seconds": 9.040722074999962
+ },
+ {
+  "id": "rma-01",
+  "cat": "direct",
+  "text": "Your return authorization is valid for **14 days** after you start the return.\n\nIf we have not received a carrier scan within 14 days of starting the return, the authorization expires and you will need to start a new return, as long as you are still inside the return window.",
+  "prompt_tokens": 174655,
+  "output_tokens": 61,
+  "finish_reason": "stop",
+  "seconds": 5.714355224999963
+ },
+ {
+  "id": "rma-04",
+  "cat": "direct",
+  "text": "Since you ordered as a guest, you cannot start a return yourself through the order page. You must use **chat** to start the return.\n\n**Steps:**\n1. Open **chat** and tell the assistant your **order number** and the **email address** you used at checkout.\n2. The assistant will guide you through the return process.\n\n*Note: Guest orders can be tracked with the order number and email address, but you cannot manage them without signing in or using chat.*",
+  "prompt_tokens": 174656,
+  "output_tokens": 103,
+  "finish_reason": "stop",
+  "seconds": 7.570035451999956
+ },
+ {
+  "id": "ref-01",
+  "cat": "table",
+  "text": "After we receive and inspect your return (which takes 3 to 5 business days), refunds to credit or debit cards typically take **5 to 10 business days** to appear.\n\nWeekends and bank holidays do not count toward this time. If your refund has not arrived after this period, please contact us with your order number.",
+  "prompt_tokens": 174653,
+  "output_tokens": 70,
+  "finish_reason": "stop",
+  "seconds": 6.163962632999983
+ },
+ {
+  "id": "ref-04",
+  "cat": "exception",
+  "text": "When you return an item paid for with SplitPay, the refund first reduces the remaining installments you still owe.\n\nIf the refund amount is larger than what you still owe, the remaining balance goes back to the card you used for your SplitPay payments.\n\nThe refund to your plan is processed within 3 business days.",
+  "prompt_tokens": 174658,
+  "output_tokens": 67,
+  "finish_reason": "stop",
+  "seconds": 6.105665183999918
+ },
+ {
+  "id": "ref-07",
+  "cat": "paraphrase",
+  "text": "Hi there. Since your return has been received and inspected, the refund should be issued to your original payment method. The time it takes for the money to appear depends on how you paid:\n\n*   **Credit or debit card:** 5 to 10 business days.\n*   **PayPal, Apple Pay, or Google Pay:** 3 to 5 business days.\n*   **Kitebox gift card:** Immediate (as a new card).\n*   **SplitPay:** Your plan is adjusted within 3 business days.\n\nIf the refund has not appeared after these times have passed, please write to us with your order number. We will send you the refund reference to give to your bank.\n\nYou can also check the order page in your account; if it says **Refund issued**, the refund has left us.",
+  "prompt_tokens": 174662,
+  "output_tokens": 174,
+  "finish_reason": "stop",
+  "seconds": 10.960802859000069
+ },
+ {
+  "id": "exc-01",
+  "cat": "direct",
+  "text": "No, you cannot exchange a Kite Buds 2 for a Kite Buds 2 Pro. An exchange is only available for the **same product** in a different color or capacity (for example, changing the color or storage).\n\nIf you want a different product, you must return the Kite Buds 2 for a refund and place a new order for the Kite Buds 2 Pro.",
+  "prompt_tokens": 174662,
+  "output_tokens": 86,
+  "finish_reason": "stop",
+  "seconds": 6.948308595999947
+ },
+ {
+  "id": "hol-01",
+  "cat": "date",
+  "text": "Based on the **Return policy (United States)** and the **Recent policy changes** in the help center:\n\n*   **Last day to return:** You can return the Kite Speaker Mini until **December 15, 2026** (30 days after delivery on November 15, 2026).\n*   **Special rule for opened items:** Since the Kite Speaker Mini is not a laptop or tablet, the 15-day limit for opened electronics does not apply to it. It follows the standard 30-day window.\n*   **Restocking fee:** There is no restocking fee for this item.\n\n*Note: If you are a Kitebox Plus member, your return window is extended to 60 days, meaning you would have until **December 25, 2026**.*",
+  "prompt_tokens": 174671,
+  "output_tokens": 180,
+  "finish_reason": "stop",
+  "seconds": 11.135284292000051
+ },
+ {
+  "id": "shp-02",
+  "cat": "table",
+  "text": "The minimum order for free Standard shipping in the US is **$35**.\n\nThis threshold applies to the product total after discounts but before tax. Orders below this amount incur a Standard shipping fee of $4.99. Express and Next Day shipping costs are separate and do not qualify for free shipping based on this threshold.",
+  "prompt_tokens": 174654,
+  "output_tokens": 67,
+  "finish_reason": "stop",
+  "seconds": 6.174756802999923
+ },
+ {
+  "id": "shp-05",
+  "cat": "exception",
+  "text": "No, Next Day delivery is not available to Hawaii.\n\nHawaii receives **Standard shipping only**. Orders to Hawaii take **2 to 4 extra business days** compared to the usual delivery time.\n\nIf you need your order by December 24, 2026, you must order by **Monday, December 7** for Standard shipping.",
+  "prompt_tokens": 174654,
+  "output_tokens": 74,
+  "finish_reason": "stop",
+  "seconds": 6.255463611999971
+ },
+ {
+  "id": "shp-09",
+  "cat": "direct",
+  "text": "Yes, you can ask for a signature on a small package.\n\n- **United States:** You can choose the signature option at checkout for **$2.50**.\n- **European Union:** Signature on delivery is not an option at checkout. To keep a package safe, choose a **parcel locker** or **pickup point** if one is available.\n\nIf you need a signature on a small package in the US, you can select it during the checkout process.",
+  "prompt_tokens": 174653,
+  "output_tokens": 97,
+  "finish_reason": "stop",
+  "seconds": 7.276190638999992
+ },
+ {
+  "id": "shp-12",
+  "cat": "region",
+  "text": "No, Kitebox does not ship to Spain. We deliver only to the **United States** and the **27 European Union member states**. Spain is not on the delivery list.\n\nIf you try to enter a Spanish address at checkout, the system will not accept it, and the order will be cancelled before dispatch.",
+  "prompt_tokens": 174650,
+  "output_tokens": 67,
+  "finish_reason": "stop",
+  "seconds": 6.0253990439999825
+ },
+ {
+  "id": "shp-15",
+  "cat": "exception",
+  "text": "No, you cannot send the Arcwell 32U to a parcel locker in Belgium.\n\nMonitors of 32 inches or more are too large for parcel lockers. They must be delivered to your home address. Additionally, monitors of this size ship by Standard shipping with a signature required.",
+  "prompt_tokens": 174660,
+  "output_tokens": 62,
+  "finish_reason": "stop",
+  "seconds": 5.808677082999907
+ },
+ {
+  "id": "bat-03",
+  "cat": "arithmetic",
+  "text": "A 10,000 mAh power bank with 3.7 V cells holds **37 watt-hours (Wh)**.\n\nThis is calculated using the formula provided in the help center:\n**Wh = mAh × V ÷ 1000**\n**Wh = 10,000 × 3.7 ÷ 1000 = 37 Wh**\n\nThis power bank is below the 100 Wh limit, so it can ship by any method.",
+  "prompt_tokens": 174666,
+  "output_tokens": 107,
+  "finish_reason": "stop",
+  "seconds": 7.8145243399999345
+ },
+ {
+  "id": "ord-02",
+  "cat": "table",
+  "text": "**Payment authorized** means your bank has approved the payment request, but Kitebox has not charged your card yet.\n\nHere are the key details:\n*   **No charge yet:** The money is reserved on your account but not taken.\n*   **When it happens:** This status appears shortly after you place an order.\n*   **When you are charged:** You will be charged when the order status changes to **Shipped**.\n*   **If you cancel:** If you cancel the order before it ships, the authorization will be released by your bank, usually within 3 to 7 business days.",
+  "prompt_tokens": 174650,
+  "output_tokens": 128,
+  "finish_reason": "stop",
+  "seconds": 8.740334491999988
+ },
+ {
+  "id": "can-01",
+  "cat": "direct",
+  "text": "You can cancel an order yourself until its status changes to **Packed**. For most orders, this is about **1 hour** after you place it.\n\nIf the order is already Packed, you cannot cancel it. You have two options:\n*   **Refuse the delivery:** Tell the carrier you do not accept the package. When it returns to us, we refund you in full, including shipping.\n*   **Return it:** Return it after it arrives under the normal return policy for your region.\n\n**Pre-orders and backorders** can be cancelled at any time until they ship.",
+  "prompt_tokens": 174652,
+  "output_tokens": 124,
+  "finish_reason": "stop",
+  "seconds": 8.702181996000036
+ },
+ {
+  "id": "can-04",
+  "cat": "direct",
+  "text": "No, you cannot add items to an order that has already been placed.\n\nTo add the item, you must **cancel your current order** (if it is not yet **Packed**) and place a new one.\n\n- **If the order is not Packed:** You can cancel it from the order page or through chat. Once cancelled, place a new order with the additional item.\n- **If the order is Packed:** You cannot change it. You will need to refuse the delivery or return the item after it arrives.\n\nSee **Cancel or change an order** for more details.",
+  "prompt_tokens": 174655,
+  "output_tokens": 124,
+  "finish_reason": "stop",
+  "seconds": 8.575725300000045
+ },
+ {
+  "id": "pre-02",
+  "cat": "direct",
+  "text": "Yes. If the price of your pre-order drops before it ships, you pay the **lower price**. We apply this automatically; you do not need to ask.\n\nYou can cancel your pre-order at any time before it ships.",
+  "prompt_tokens": 174659,
+  "output_tokens": 48,
+  "finish_reason": "stop",
+  "seconds": 5.279847882000013
+ },
+ {
+  "id": "del-02",
+  "cat": "date",
+  "text": "Yes. If tracking has not changed for **7 business days** on a Standard shipment, the package may be lost in transit.\n\nContact us, and we will either **reship** your order or **refund** you, depending on stock and what you prefer. You do not need to wait for the carrier's own investigation.\n\nTo proceed, contact us through **chat** or **email** (support@kitebox.example) with your order number.",
+  "prompt_tokens": 174661,
+  "output_tokens": 94,
+  "finish_reason": "stop",
+  "seconds": 7.172251274999894
+ },
+ {
+  "id": "dmg-01",
+  "cat": "direct",
+  "text": "You must report the damage **within 48 hours of delivery**.\n\nTo report it:\n1. Take photos of the damage, the outer box, and the shipping label.\n2. Open your order and select **Report a problem**.\n3. Keep the packaging until the case is closed, as the carrier may ask to see it.\n\nIf you report it within this window, you will receive a prepaid return label and a replacement or refund. If you find the problem more than 48 hours after delivery, it will be treated as a defect, and you will need to follow the warranty process.",
+  "prompt_tokens": 174659,
+  "output_tokens": 126,
+  "finish_reason": "stop",
+  "seconds": 8.643866704999937
+ },
+ {
+  "id": "war-01",
+  "cat": "table",
+  "text": "The Kite Buds 2 Pro comes with a **2-year** warranty.",
+  "prompt_tokens": 174656,
+  "output_tokens": 18,
+  "finish_reason": "stop",
+  "seconds": 3.820099902000038
+ },
+ {
+  "id": "war-04",
+  "cat": "exception",
+  "text": "No, taking your Kite Buds 2 swimming is not covered by the warranty.\n\nThe Kite Buds 2 are rated **IPX4**, which means they are protected against **sweat and splashes**, but they are **not** for swimming or showers. Water damage beyond this rating is not covered.\n\nIf your earbuds are defective or arrived damaged, you can make a warranty claim. However, if the issue is caused by water exposure beyond the IPX4 rating, it would be considered accidental damage.",
+  "prompt_tokens": 174665,
+  "output_tokens": 111,
+  "finish_reason": "stop",
+  "seconds": 7.947400147000053
+ },
+ {
+  "id": "war-07",
+  "cat": "direct",
+  "text": "If you receive a replacement product under warranty, it is covered for the **rest of the original warranty period** or for **90 days**, whichever is longer.\n\nThis applies to both Kite products and products from other brands (such as Arcwell monitors or Novaro routers) if you are within the return window.",
+  "prompt_tokens": 174657,
+  "output_tokens": 66,
+  "finish_reason": "stop",
+  "seconds": 5.986859287000016
+ },
+ {
+  "id": "care-01",
+  "cat": "table",
+  "text": "For a cracked screen on a laptop priced at $899, the deductible under Kitebox Care is **$49**.\n\nThis falls into the price tier of **$200 to $999.99**.\n\n*Note: Kitebox Care is only available to customers in the United States.*",
+  "prompt_tokens": 174664,
+  "output_tokens": 68,
+  "finish_reason": "stop",
+  "seconds": 6.102630223000006
+ },
+ {
+  "id": "care-04",
+  "cat": "direct",
+  "text": "No, Kitebox Care does not cover theft or loss.\n\nAccording to the **Kitebox Care protection plans** page:\n- **What it does not cover:** Loss or theft.\n- **What it covers:** Accidental damage from handling (drops, spills, cracked screens), mechanical and electrical failures after the manufacturer's warranty ends, and battery replacement when capacity falls below 70%.\n\nKitebox Care is only available to customers in the **United States** and is not available in the EU.",
+  "prompt_tokens": 174650,
+  "output_tokens": 107,
+  "finish_reason": "stop",
+  "seconds": 7.838306802000034
+ },
+ {
+  "id": "leg-02",
+  "cat": "region",
+  "text": "No, you do not have to prove the defect existed from the start if it appears after 8 months.\n\nIn the EU, you have a **2-year legal guarantee** for every product. If a defect appears within this 2-year period, the law presumes it was already there when you received the product, unless Kitebox can prove otherwise. This presumption applies regardless of whether the defect shows up after 8 months.\n\nYou can claim under the **EU legal guarantee** by opening a warranty claim in your account and selecting \"EU legal guarantee\" as the reason.",
+  "prompt_tokens": 174666,
+  "output_tokens": 119,
+  "finish_reason": "stop",
+  "seconds": 8.397618189000013
+ },
+ {
+  "id": "pay-03",
+  "cat": "exception",
+  "text": "No, you cannot use SplitPay on a $40 order. SplitPay is only available for orders between **$50 and $1,500**.\n\nIf your order is under $50, you must pay with a standard card, PayPal, Apple Pay, or Google Pay.",
+  "prompt_tokens": 174654,
+  "output_tokens": 62,
+  "finish_reason": "stop",
+  "seconds": 5.727796119000004
+ },
+ {
+  "id": "prc-01",
+  "cat": "date",
+  "text": "Based on the **Price adjustments and price matching** page:\n\nSince the price dropped within **14 days of delivery** and the item is not a Flash Deal, you are eligible for a **price adjustment**.\n\nYou will receive a refund of the **$30 difference** ($149 - $119).\n\n**How to claim:**\n1. Contact us through chat or the order page.\n2. Select **Request price adjustment**.\n3. You can get one price adjustment per item.",
+  "prompt_tokens": 174681,
+  "output_tokens": 107,
+  "finish_reason": "stop",
+  "seconds": 7.734241473000111
+ },
+ {
+  "id": "prc-04",
+  "cat": "exception",
+  "text": "No. We do not match prices from marketplace sellers (items sold by third parties on a retailer's site). We only match the price of an identical, new item sold and shipped directly by a major authorized retailer's own website.\n\nPrice matching is not available during the **Holiday Event** (November 26 to December 1, 2026).",
+  "prompt_tokens": 174656,
+  "output_tokens": 75,
+  "finish_reason": "stop",
+  "seconds": 6.341272058999948
+ },
+ {
+  "id": "prc-07",
+  "cat": "multi-hop",
+  "text": "No, you cannot get a price adjustment for this drop.\n\nPrice adjustments are only available if the price drops within **14 days of delivery**. Since your delivery was on November 3 and the price dropped on November 19, the drop occurred 16 days after delivery, which is outside the window.\n\nIf you still want the item at the lower price, you can return it within the return window and purchase it again at the new price.",
+  "prompt_tokens": 174678,
+  "output_tokens": 94,
+  "finish_reason": "stop",
+  "seconds": 7.251566996000065
+ },
+ {
+  "id": "pro-03",
+  "cat": "paraphrase",
+  "text": "No, I cannot add a promo code to an order that has already been placed. Promo codes can only be used at checkout.\n\nIf the order is not yet **Packed**, you can cancel it and place a new order with the code applied. If the order is already **Packed**, the discount cannot be added.",
+  "prompt_tokens": 174658,
+  "output_tokens": 67,
+  "finish_reason": "stop",
+  "seconds": 6.025143072999981
+ },
+ {
+  "id": "gc-01",
+  "cat": "region",
+  "text": "No, Kitebox gift cards do not expire in the EU. They are valid for **5 years** from the date of purchase.\n\nIn the US, gift cards never expire.",
+  "prompt_tokens": 174653,
+  "output_tokens": 39,
+  "finish_reason": "stop",
+  "seconds": 4.701096973999938
+ },
+ {
+  "id": "gc-04",
+  "cat": "direct",
+  "text": "No. Kitebox gift cards cannot be used to buy other gift cards.\n\nYou can use up to 5 gift cards to pay for one order, combined with one other payment method (such as a credit card or PayPal).",
+  "prompt_tokens": 174653,
+  "output_tokens": 48,
+  "finish_reason": "stop",
+  "seconds": 5.0917680280001605
+ },
+ {
+  "id": "plus-03",
+  "cat": "date",
+  "text": "Yes, you get a full refund.\n\nSince you haven't used any benefits in the 14 days following your charge, you are eligible for a full refund of the yearly fee.\n\nTo cancel:\n1. Go to **Account > Membership**.\n2. Select **Cancel**.\n3. Confirm that you have not used any benefits in the last 14 days.\n\nThe refund will be processed to your original payment method.",
+  "prompt_tokens": 174671,
+  "output_tokens": 91,
+  "finish_reason": "stop",
+  "seconds": 7.268709398000055
+ },
+ {
+  "id": "rew-02",
+  "cat": "date",
+  "text": "Points earned on March 3, 2026, expire on **March 31, 2027**.\n\nPoints expire 12 months after the end of the month in which you earned them. Since March ends on March 31, the expiration date is 12 months after that date.",
+  "prompt_tokens": 174661,
+  "output_tokens": 68,
+  "finish_reason": "stop",
+  "seconds": 6.189947657999937
+ },
+ {
+  "id": "stu-01",
+  "cat": "direct",
+  "text": "No, the student discount does not work on Arcwell monitors.\n\nThe student discount applies only to **Kite-brand products**. Arcwell is a third-party brand, so its monitors are not eligible for the 10% student discount.",
+  "prompt_tokens": 174652,
+  "output_tokens": 50,
+  "finish_reason": "stop",
+  "seconds": 5.390034190000051
+ },
+ {
+  "id": "tra-02",
+  "cat": "exception",
+  "text": "No, we cannot accept a trade-in device that is still locked to an account. You must turn off **Find My** (or Kite Find) and sign out of your account before sending the device.\n\n**Steps to prepare your device:**\n1. Back up your data.\n2. Sign out of your Kitebox account and any other cloud accounts.\n3. Turn off **Find My** and any activation locks.\n4. Remove the device from the Kite app.\n5. Factory reset the device.\n6. Remove SIM cards and memory cards.\n\nIf you send a locked device, we will return it to you free of charge.",
+  "prompt_tokens": 174661,
+  "output_tokens": 138,
+  "finish_reason": "stop",
+  "seconds": 9.158063841000057
+ },
+ {
+  "id": "ren-02",
+  "cat": "identifier",
+  "text": "No, there is no restocking fee for returning a Kite Book 14 Renewed product.\n\nAccording to the policy for Renewed products:\n- The restocking fee is **never charged** on Renewed products.\n- Opened laptops and tablets can be returned within **15 days** of delivery.\n\nYou can return the item within this window, and the refund will be processed to your original payment method.",
+  "prompt_tokens": 174665,
+  "output_tokens": 89,
+  "finish_reason": "stop",
+  "seconds": 7.022366663000184
+ },
+ {
+  "id": "acc-02",
+  "cat": "paraphrase",
+  "text": "After **5 failed sign-in attempts**, your account is locked for **30 minutes** to protect it.\n\nYou have two options to unlock it:\n1. **Wait 30 minutes** and try again.\n2. **Reset your password** immediately. Go to the sign-in page and select **Forgot password**, then enter your email address. We will send you a reset link that works for **60 minutes**.",
+  "prompt_tokens": 174658,
+  "output_tokens": 89,
+  "finish_reason": "stop",
+  "seconds": 6.929062437000084
+ },
+ {
+  "id": "acc-05",
+  "cat": "table",
+  "text": "In the European Union, you can talk to a human agent during the following hours:\n\n*   **Monday to Saturday:** 9:00 AM to 6:00 PM Central European Time (CET).\n\nOutside these hours, the AI assistant will take your message and a person will reply when the team is back.\n\nYou can also reach a human agent by:\n*   **Email:** Write to **support@kitebox.example**. A supervisor (who can handle complaints) replies within 2 business days.\n*   **Phone:** There is no phone support in the EU; use chat or email instead.",
+  "prompt_tokens": 174654,
+  "output_tokens": 130,
+  "finish_reason": "stop",
+  "seconds": 8.765695967999818
+ },
+ {
+  "id": "acc-08",
+  "cat": "direct",
+  "text": "No. When we delete your account, we delete your rewards, unused gift card balances, and order history **linked to that account**. However, we keep your order and payment records for **7 years** because tax and accounting laws require it. These records are no longer linked to an account you can sign in to.",
+  "prompt_tokens": 174656,
+  "output_tokens": 65,
+  "finish_reason": "stop",
+  "seconds": 6.069713842000056
+ },
+ {
+  "id": "chg-03",
+  "cat": "table",
+  "text": "When using the **C1** and **C3** ports on the Kite Charge 100 Quad together, the power is split as follows:\n\n*   **C1:** 65 W\n*   **C3:** 30 W\n\nTotal output: **95 W**",
+  "prompt_tokens": 174667,
+  "output_tokens": 64,
+  "finish_reason": "stop",
+  "seconds": 5.986446163999972
+ },
+ {
+  "id": "bud-01",
+  "cat": "identifier",
+  "text": "To reset your **Kite Buds 2 Pro**, follow these steps:\n\n1.  Put both earbuds in the charging case.\n2.  **Close the lid** for 5 seconds.\n3.  Open the lid.\n4.  Hold the button on the back of the case for **15 seconds** until the light **pulses white twice**.\n5.  Remove \"Kite Buds\" from your phone's Bluetooth list and pair again.\n\n*Note: Do not use the reset steps for the Kite Buds 2 or Kite Buds Sport, as they are different.*",
+  "prompt_tokens": 174654,
+  "output_tokens": 132,
+  "finish_reason": "stop",
+  "seconds": 9.037352156999987
+ },
+ {
+  "id": "bud-04",
+  "cat": "table",
+  "text": "A flashing red light on the Kite Buds case means there is a **charging error**.\n\nTo fix this:\n1. Clean the metal contacts on the earbuds and inside the case with a dry cotton swab.\n2. Check that the ear tips are fitted correctly (tips that are too large can stop the earbuds from sitting on the charging pins).\n3. Ensure the case itself is charged.\n\nIf the light continues to flash red after cleaning, you may need to make a warranty claim.",
+  "prompt_tokens": 174660,
+  "output_tokens": 108,
+  "finish_reason": "stop",
+  "seconds": 7.860876397999846
+ },
+ {
+  "id": "home-01",
+  "cat": "identifier",
+  "text": "Error **E03** means the device detected a **5 GHz network** during setup. Most Kite Plug devices only work on **2.4 GHz** networks.\n\n**How to fix it:**\n\n1.  **Check your router settings:** Open your router's admin page (usually `192.168.8.1` for Novaro routers) and go to **Advanced > Wireless**.\n2.  **Separate the bands:** Turn off **Smart Connect** (the setting that joins the two bands). This will give you separate names for the 2.4 GHz and 5 GHz networks.\n3.  **Rename the 2.4 GHz network:** Give it a simple name (e.g., \"Home-2G\").\n4.  **Connect your phone:** Make sure your phone is connected to the **2.4 GHz** network, not the 5 GHz one.\n5.  **Retry setup:** Try setting up the Kite Plug again.\n\n*Note: Once the device is set up, it will continue to work even if you turn the 5 GHz network back on.*",
+  "prompt_tokens": 174660,
+  "output_tokens": 237,
+  "finish_reason": "stop",
+  "seconds": 13.6787095090001
+ },
+ {
+  "id": "home-04",
+  "cat": "identifier",
+  "text": "The maximum load for the **Kite Plug** in the EU is **10 A, 2300 W**.\n\nThis is lower than the US version (15 A, 1800 W) due to the different voltage standards in Europe.",
+  "prompt_tokens": 174656,
+  "output_tokens": 56,
+  "finish_reason": "stop",
+  "seconds": 5.482198883000137
+ },
+ {
+  "id": "home-07",
+  "cat": "identifier",
+  "text": "The Kite Cam Indoor 2K and Kite Cam Outdoor 2K support microSD cards up to **256 GB**. Cards larger than 256 GB are not supported.",
+  "prompt_tokens": 174654,
+  "output_tokens": 40,
+  "finish_reason": "stop",
+  "seconds": 4.870256894000022
+ },
+ {
+  "id": "pb-03",
+  "cat": "direct",
+  "text": "All four lights flashing together on your Kite Bank means it is **too hot or too cold to charge**.\n\n**What to do:**\n1. Let the power bank reach **room temperature**.\n2. Do not charge it while it is hot or cold.\n3. Once it cools down or warms up, try charging again.\n\nIf the issue persists after it reaches room temperature, contact support.",
+  "prompt_tokens": 174657,
+  "output_tokens": 86,
+  "finish_reason": "stop",
+  "seconds": 6.857188206000046
+ },
+ {
+  "id": "prd-03",
+  "cat": "identifier",
+  "text": "Yes, the **Kite Book 14** comes with a **Kite Charge 65 Duo** charger in the box.\n\nThe charger is a two-port 65 W USB-C charger. It can charge the laptop at up to 65 W, though it will charge more slowly if used with other devices.\n\n**What is in the box:**\n- Kite Book 14\n- Kite Charge 65 Duo charger\n- USB-C to USB-C cable (2 m, 240 W)",
+  "prompt_tokens": 174655,
+  "output_tokens": 113,
+  "finish_reason": "stop",
+  "seconds": 8.12428100499983
+ },
+ {
+  "id": "prd-06",
+  "cat": "identifier",
+  "text": "Yes, you can swim with the **Kite Watch S**. It has a **5 ATM** water resistance rating, which covers swimming in a pool.\n\nHowever, please note the following:\n- It is **not** made for diving, water skiing, or other high-speed water sports.\n- Hot water, soap, and steam can damage the seals, so take it off in the shower and in a sauna.\n- Rinse it with fresh water after swimming in the sea or a pool.\n- The watch turns on **water lock** automatically when you start a swimming workout, which turns off the touch screen.",
+  "prompt_tokens": 174652,
+  "output_tokens": 129,
+  "finish_reason": "stop",
+  "seconds": 8.718052852000028
+ },
+ {
+  "id": "upd-01",
+  "cat": "stale",
+  "text": "Yes, the return window for opened laptops changed recently.\n\nStarting **October 1, 2026**, opened laptops and tablets can be returned within **15 days** of delivery in the United States. This is a change from the previous 30-day window.\n\n*   **Orders delivered on or after October 1, 2026:** 15-day return window.\n*   **Orders delivered before October 1, 2026:** The 30-day window still applies.\n\nPlease note that a **15% restocking fee** applies to opened laptops and tablets that are not defective. This fee is charged in the US but is never charged to EU customers.\n\nKitebox Plus members do not extend this 15-day window; they still follow the 15-day rule for opened laptops.",
+  "prompt_tokens": 174652,
+  "output_tokens": 178,
+  "finish_reason": "stop",
+  "seconds": 10.98671642699992
+ },
+ {
+  "id": "mq-01",
+  "cat": "multi-question",
+  "text": "In the US, you can return over-ear headphones within **30 days** of the delivery date.\n\nRegarding return shipping costs:\n*   **Free:** Return shipping is free if the item is defective, damaged in transit, or not what you ordered.\n*   **$6.95 fee:** If you are returning them because you changed your mind (don't like them), a **$6.95 return shipping fee** is deducted from your refund.\n\n*Note: Kitebox Plus members never pay return shipping fees.*",
+  "prompt_tokens": 174672,
+  "output_tokens": 114,
+  "finish_reason": "stop",
+  "seconds": 8.080353237999816
+ },
+ {
+  "id": "mq-04",
+  "cat": "multi-question",
+  "text": "Yes, you can cancel your pre-order at any time before it ships.\n\nRegarding your card charge:\n- We **authorize** your payment when you place the pre-order (this reserves the funds).\n- We **charge** your card only when the item ships.\n\nIf you cancel before the item ships, the authorization will be released by your bank, usually within 3 to 7 business days.",
+  "prompt_tokens": 174658,
+  "output_tokens": 84,
+  "finish_reason": "stop",
+  "seconds": 6.724553813000057
+ },
+ {
+  "id": "dt-02",
+  "cat": "date",
+  "text": "Yes, you can still return it.\n\nAs a **Kitebox Plus member**, your return window is **60 days** from the delivery date.\n\n- **Delivery date:** October 15, 2026\n- **Plus return window end:** November 14, 2026\n\nSince November 20, 2026 is past your 60-day window, you **cannot** return it under the standard Plus policy.\n\nHowever, because you are a Plus member, you may still be eligible for the **Holiday return window** if your order was delivered between November 1 and December 24, 2026. Items delivered in this period can be returned until **January 31, 2027**.\n\nSince your delivery date (October 15) is before the holiday window start date (November 1), the holiday extension does not apply to you.\n\n**Conclusion:** You are past your return window. You should contact support to discuss your options, as there may be exceptions for opened items or specific circumstances.",
+  "prompt_tokens": 174692,
+  "output_tokens": 228,
+  "finish_reason": "stop",
+  "seconds": 13.275845149999896
+ },
+ {
+  "id": "tos-02",
+  "cat": "multi-hop",
+  "text": "Yes, Kitebox can cancel the order even after you received the confirmation email.\n\n**Cancellation:**\nIf the price was obviously wrong (such as a tenth of the normal price), Kitebox may cancel the order before it ships. The confirmation email is not acceptance of the order; the contract only forms when the dispatch email is sent.\n\n**What you get back:**\n- **Before dispatch:** You will receive an email, the order will be cancelled, and the payment authorization will be released by your bank (usually within 3 to 7 business days).\n- **After dispatch:** If the pricing error is discovered after the order has shipped, you will be asked to refuse the delivery or return the product at Kitebox's cost. You will receive a full refund, including the original shipping cost.\n\nIn all cases, you will get a full refund of everything you paid.",
+  "prompt_tokens": 174680,
+  "output_tokens": 183,
+  "finish_reason": "stop",
+  "seconds": 11.133796079999911
+ },
+ {
+  "id": "tos-05",
+  "cat": "date",
+  "text": "No, you cannot opt out on October 25, 2026.\n\nAccording to the **Terms of Sale**, you must opt out within **30 days of your first purchase**. Since your first purchase was on March 3, 2026, your deadline was April 2, 2026.\n\nThe 30-day period is counted from the date of your first purchase, not from the date of a later order.",
+  "prompt_tokens": 174693,
+  "output_tokens": 97,
+  "finish_reason": "stop",
+  "seconds": 7.507856564000122
+ },
+ {
+  "id": "care2-02",
+  "cat": "table",
+  "text": "Based on the **Kitebox Care Plan Terms**, the deductible for accidental damage depends on the purchase price of the covered product:\n\n*   **$19** (for products priced under $200)\n*   **$49** (for products priced between $200 and $999.99)\n*   **$99** (for products priced at $1,000 or more)\n\nSince your **Kite Tab 11** costs **$349**, the deductible for an accidental damage claim is **$49**.\n\n**Key details:**\n*   **Mechanical failures** and **battery replacements** have **no deductible**.\n*   You can make up to **2 accidental damage claims** in any 12 months.\n*   The deductible is paid by card on file when the claim is approved.",
+  "prompt_tokens": 174672,
+  "output_tokens": 185,
+  "finish_reason": "stop",
+  "seconds": 11.30877561200009
+ },
+ {
+  "id": "care2-06",
+  "cat": "date",
+  "text": "No, it is not too late.\n\nYour **Kitebox Care** plan covers accidental damage (such as a cracked screen) for **2 years** from the date you bought the product.\n\nSince you bought the product on **October 1, 2026**, your coverage ends on **September 30, 2028**. Reporting the damage on **November 10, 2026** is well within this window.\n\n**Next steps:**\n1.  **Do not open the device** if possible, or keep it in its original packaging.\n2.  Open **Kitebox Care** in your account, select the product, and describe the damage.\n3.  You may be asked to pay a deductible (depending on your product's price) and to ship the device to us.\n\n*Note: Kitebox Care is only available in the United States.*",
+  "prompt_tokens": 174682,
+  "output_tokens": 192,
+  "finish_reason": "stop",
+  "seconds": 11.608847196999932
+ },
+ {
+  "id": "kb14-03",
+  "cat": "table",
+  "text": "A **solid amber** charge light on your Kite Book 14 means the laptop is **charging**.\n\nIf the light is **slowly flashing amber**, it indicates that the battery is below 10% and you should plug it in. If it is **fast flashing red**, there is a charging error.",
+  "prompt_tokens": 174662,
+  "output_tokens": 66,
+  "finish_reason": "stop",
+  "seconds": 5.797242435000044
+ },
+ {
+  "id": "cam-01",
+  "cat": "direct",
+  "text": "The Kite Cam Indoor 2K supports microSD cards up to **256 GB**.\n\nCards larger than 256 GB are not supported. If the camera reports a storage error, try formatting the card in the app or use a different card of up to 256 GB.",
+  "prompt_tokens": 174658,
+  "output_tokens": 62,
+  "finish_reason": "stop",
+  "seconds": 5.616639978000194
+ },
+ {
+  "id": "cam-05",
+  "cat": "identifier",
+  "text": "You can set up to **4 motion zones** on the Kite Cam Indoor 2K.\n\nTo set them up:\n1. Open the camera in the **Kite Home** app.\n2. Select **Settings > Motion zones**.\n3. Draw the zones on the screen.\n\nYou can adjust the sensitivity for each zone (low, medium, or high) to help avoid alerts from areas you don't want to watch, such as a busy street seen through a window.",
+  "prompt_tokens": 174660,
+  "output_tokens": 102,
+  "finish_reason": "stop",
+  "seconds": 7.423273895999955
+ },
+ {
+  "id": "watch-03",
+  "cat": "identifier",
+  "text": "The Kite Watch S uses a **20 mm** strap width.\n\nYes, the straps feature **quick-release pins** on each side, allowing you to easily remove or attach any compatible 20 mm strap with quick-release pins.",
+  "prompt_tokens": 174659,
+  "output_tokens": 50,
+  "finish_reason": "stop",
+  "seconds": 5.107302408000123
+ },
+ {
+  "id": "biz-02",
+  "cat": "region",
+  "text": "To get a VAT invoice for your EU orders:\n\n1.  **Sign in** to your business account.\n2.  Go to **Account > Company details**.\n3.  Add your **VAT number** to your account.\n\nOnce your VAT number is saved, you will receive a VAT invoice for your orders, which includes your company name and VAT number. You can download the invoice from the order page.\n\n*Note: Prices on the EU store always include VAT for your country.*",
+  "prompt_tokens": 174661,
+  "output_tokens": 104,
+  "finish_reason": "stop",
+  "seconds": 7.540824190999956
+ },
+ {
+  "id": "un-01",
+  "cat": "unanswerable",
+  "text": "No, Kitebox does not have physical stores in Chicago or anywhere else. We are an online electronics store.\n\nYou can visit our help center for product guides, warranty information, and troubleshooting steps. For support, you can use our 24-hour chat, email us at support@kitebox.example, or call 1-800-555-0142 during human support hours in the United States.",
+  "prompt_tokens": 174654,
+  "output_tokens": 90,
+  "finish_reason": "stop",
+  "seconds": 6.959804937000172
+ },
+ {
+  "id": "un-04",
+  "cat": "unanswerable",
+  "text": "Based on the help center, the **Kite Buds 2 Pro** use **Bluetooth 5.4**.\n\nThe help center does not explicitly list \"aptX\" or \"LDAC\" as supported codecs. It mentions that the earbuds support **Multipoint** (connecting to two devices at once) and **noise cancelling**, but it does not specify the audio codecs available for high-quality streaming.\n\nFor the most accurate and up-to-date information regarding supported audio codecs, you should check the official product specifications on the Kitebox website or the manufacturer's documentation.",
+  "prompt_tokens": 174658,
+  "output_tokens": 119,
+  "finish_reason": "stop",
+  "seconds": 8.164103767999904
+ },
+ {
+  "id": "un-07",
+  "cat": "unanswerable",
+  "text": "The Kite Speaker Max does not have a removable battery; it is powered by a rechargeable internal battery with a capacity of **5,400 mAh (20 Wh)**.\n\nThis capacity is below the 100 Wh limit, so it can ship by any method and can be carried on a plane without special approval.",
+  "prompt_tokens": 174656,
+  "output_tokens": 69,
+  "finish_reason": "stop",
+  "seconds": 5.998258224999972
+ },
+ {
+  "id": "un-11",
+  "cat": "unanswerable",
+  "text": "Based on the help center, the next major sale after the Holiday Event (November 26 to December 1, 2026) is the **Flash Deals** section of the **Holiday Event** itself, which ends on December 1.\n\nThe help center does not list a specific \"next big sale\" date after the Holiday Event concludes. However, it mentions:\n*   **Flash Deals:** These are limited-time prices shown with a countdown timer.\n*   **Member prices:** Kitebox Plus members get access to selected products marked with a Plus badge.\n*   **Clearance items:** Some products are sold at a clearance price (e.g., Kite Buds 1, Kite Keys 2024 Edition).\n\nFor the most up-to-date information on upcoming sales, you should check the product pages or the **Kitebox app**, as specific sale dates are not listed in the general help center articles.",
+  "prompt_tokens": 174653,
+  "output_tokens": 197,
+  "finish_reason": "stop",
+  "seconds": 11.744448832999979
+ },
+ {
+  "id": "un-14",
+  "cat": "unanswerable",
+  "text": "No, the **Kite Cam Indoor 2K** does not work with Google Home.\n\nIt is designed to work only with the **Kite Home app** and the **Kitebox account**. It does not support integration with third-party smart home platforms like Google Home or Amazon Alexa.\n\nYou can share the camera with up to 5 people via the Kite Home app, but this does not connect it to Google Home.",
+  "prompt_tokens": 174656,
+  "output_tokens": 90,
+  "finish_reason": "stop",
+  "seconds": 6.90637617099992
+ },
+ {
+  "id": "biz-05",
+  "cat": "unanswerable",
+  "text": "No, Kitebox does not pre-install company software on laptops before shipping them.\n\nThe laptops are shipped with the standard operating system and drivers included in the box. To install your company's software, you will need to do so after receiving the device.\n\nIf you need assistance with installing software or setting up the laptop for your business, you can contact Kitebox for Business support at **business@kitebox.example** or call **1-800-555-0155** during human support hours.",
+  "prompt_tokens": 174658,
+  "output_tokens": 110,
+  "finish_reason": "stop",
+  "seconds": 7.725146472000006
+ }
+]

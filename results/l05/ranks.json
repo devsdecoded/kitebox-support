@@ -1,0 +1,10061 @@
+{
+ "ret-01": {
+  "cat": "direct",
+  "q": "How long do I have to return something? I'm in the US.",
+  "embeddings": [
+   16
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   33
+  ]
+ },
+ "ret-02": {
+  "cat": "paraphrase",
+  "q": "I'm in Texas. Does the return clock start when I place the order or when the package shows up?",
+  "embeddings": [
+   8
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   12
+  ]
+ },
+ "ret-03": {
+  "cat": "exception",
+  "q": "I opened my earbuds and I just don't like how they sound. Can I send them back? I'm in the US.",
+  "embeddings": [
+   11
+  ],
+  "BM25": [
+   31
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "ret-04": {
+  "cat": "exception",
+  "q": "Can I return over-ear headphones after I've opened them? US customer.",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "ret-05": {
+  "cat": "exception",
+  "q": "What's the restocking fee on an opened laptop in the US?",
+  "embeddings": [
+   12
+  ],
+  "BM25": [
+   17
+  ],
+  "RRF k=60": [
+   15
+  ]
+ },
+ "ret-06": {
+  "cat": "stale",
+  "q": "How many days do I have to return an opened laptop in the US?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   45
+  ],
+  "RRF k=60": [
+   13
+  ]
+ },
+ "ret-07": {
+  "cat": "exception",
+  "q": "I'm a Kitebox Plus member in the US. Do I get 60 days to return an opened tablet?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "ret-08": {
+  "cat": "direct",
+  "q": "Can you process my return if my tablet is still locked with Kite Find?",
+  "embeddings": [
+   8
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "ret-09": {
+  "cat": "direct",
+  "q": "Can I return a gift card I don't need?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   10
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "ret-10": {
+  "cat": "stale",
+  "q": "How much does return shipping cost in the US if I just changed my mind?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   22
+  ]
+ },
+ "ret-11": {
+  "cat": "direct",
+  "q": "Is return shipping free if the item arrived broken?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   12
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "ret-12": {
+  "cat": "paraphrase",
+  "q": "I already threw away the box. Am I out of luck on returning it?",
+  "embeddings": [
+   30
+  ],
+  "BM25": [
+   29
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "ret-13": {
+  "cat": "exception",
+  "q": "Can I return just one plug from the Kite Plug 4-pack?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ret-14": {
+  "cat": "direct",
+  "q": "Can I return something I bought on sale?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ret-15": {
+  "cat": "exception",
+  "q": "I ordered a custom-engraved Kite Speaker Mini. Can I return it?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   25
+  ]
+ },
+ "eu-01": {
+  "cat": "region",
+  "q": "I live in Germany. How long is my right of withdrawal?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   15
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "eu-02": {
+  "cat": "region",
+  "q": "I'm in Spain and I opened my Kite Buds 2. Can I still return them?",
+  "embeddings": [
+   38
+  ],
+  "BM25": [
+   29
+  ],
+  "RRF k=60": [
+   9
+  ]
+ },
+ "eu-03": {
+  "cat": "region",
+  "q": "Do you charge a restocking fee on opened laptops in France?",
+  "embeddings": [
+   29
+  ],
+  "BM25": [
+   18
+  ],
+  "RRF k=60": [
+   17
+  ]
+ },
+ "eu-04": {
+  "cat": "region",
+  "q": "I'm in Italy. If I withdraw from my whole order, do I get the delivery cost back?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "eu-05": {
+  "cat": "region",
+  "q": "How much is the return label in the Netherlands if I simply changed my mind?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   27
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "eu-06": {
+  "cat": "region",
+  "q": "EU customer here: when do I get my money after I withdraw?",
+  "embeddings": [
+   6,
+   6
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   22,
+   22
+  ]
+ },
+ "eu-07": {
+  "cat": "region",
+  "q": "I paid for Express delivery in Belgium. If I withdraw, is the Express fee refunded?",
+  "embeddings": [
+   17
+  ],
+  "BM25": [
+   9
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "eu-08": {
+  "cat": "region",
+  "q": "I'm in Austria. Is it 14 days or 30 days to return something?",
+  "embeddings": [
+   7
+  ],
+  "BM25": [
+   10
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "amb-01": {
+  "cat": "ambiguous",
+  "q": "Can I return earbuds I've already opened?",
+  "embeddings": [
+   6,
+   14
+  ],
+  "BM25": [
+   7,
+   14
+  ],
+  "RRF k=60": [
+   5,
+   14
+  ]
+ },
+ "amb-02": {
+  "cat": "ambiguous",
+  "q": "Is there a restocking fee for opened laptops?",
+  "embeddings": [
+   14,
+   47
+  ],
+  "BM25": [
+   14,
+   17
+  ],
+  "RRF k=60": [
+   15,
+   22
+  ]
+ },
+ "amb-03": {
+  "cat": "ambiguous",
+  "q": "How much does Express shipping cost?",
+  "embeddings": [
+   1,
+   6
+  ],
+  "BM25": [
+   3,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   3
+  ]
+ },
+ "amb-04": {
+  "cat": "ambiguous",
+  "q": "Do Kitebox gift cards expire?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "rma-01": {
+  "cat": "direct",
+  "q": "How long is my return authorization valid after I start a return?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rma-02": {
+  "cat": "paraphrase",
+  "q": "I don't own a printer. How am I supposed to send my return?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rma-03": {
+  "cat": "direct",
+  "q": "Can I put items from two different orders in one return box?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rma-04": {
+  "cat": "direct",
+  "q": "I checked out as a guest. How do I return my order?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rma-05": {
+  "cat": "direct",
+  "q": "Someone sent me a gift I don't want. Can I return it without them finding out?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rma-06": {
+  "cat": "identifier",
+  "q": "What does a Kitebox order number look like?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   57
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "ref-01": {
+  "cat": "table",
+  "q": "How long does a refund to my credit card take?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ref-02": {
+  "cat": "table",
+  "q": "I paid with PayPal. When will I see my refund?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   8
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ref-03": {
+  "cat": "direct",
+  "q": "My card expired. Can you send my refund to a different card?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "ref-04": {
+  "cat": "exception",
+  "q": "I paid with SplitPay and returned an item. What happens to my payments?",
+  "embeddings": [
+   10
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "ref-05": {
+  "cat": "direct",
+  "q": "Do I get my original shipping cost back when I return something?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ref-06": {
+  "cat": "direct",
+  "q": "What happens to my reward points if I return an item?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ref-07": {
+  "cat": "paraphrase",
+  "q": "You got my return ages ago and I still don't have my money. What do I do?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "ref-08": {
+  "cat": "arithmetic",
+  "q": "I bought a Kite Speaker Max for $150 and a Kite Charge 65 Duo for $50 with the code SAVE20 ($20 off $100 or more). If I return only the charger, how much do I get back?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ref-09": {
+  "cat": "arithmetic",
+  "q": "Same order: Kite Speaker Max $150 and Kite Charge 65 Duo $50 with SAVE20 ($20 off $100 or more). The speaker is defective so I'm returning it and keeping the charger. What's my refund?",
+  "embeddings": [
+   70
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "exc-01": {
+  "cat": "direct",
+  "q": "Can I exchange my Kite Buds 2 for the Kite Buds 2 Pro?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   6
+  ],
+  "RRF k=60": [
+   46
+  ]
+ },
+ "exc-02": {
+  "cat": "direct",
+  "q": "For an exchange, do I have to wait until you receive my return before you ship the new color?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "exc-03": {
+  "cat": "multi-hop",
+  "q": "I want to exchange my unopened 128 GB Kite Tab 11 for the 256 GB one. How much extra do I pay and when? US store.",
+  "embeddings": [
+   5,
+   null
+  ],
+  "BM25": [
+   6,
+   null
+  ],
+  "RRF k=60": [
+   3,
+   null
+  ]
+ },
+ "exc-04": {
+  "cat": "exception",
+  "q": "Can I swap my opened earbuds for a different color? I'm in Ohio.",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "hol-01": {
+  "cat": "date",
+  "q": "My Kite Speaker Mini was delivered on November 15, 2026. What's the last day I can return it?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   36
+  ],
+  "RRF k=60": [
+   73
+  ]
+ },
+ "hol-02": {
+  "cat": "exception",
+  "q": "Does the holiday return window apply to an opened laptop delivered on November 20?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "hol-03": {
+  "cat": "date",
+  "q": "My order was delivered on October 28, 2026 and I'm not a Plus member. Does the holiday return deadline apply to me?",
+  "embeddings": [
+   1,
+   35
+  ],
+  "BM25": [
+   21,
+   72
+  ],
+  "RRF k=60": [
+   4,
+   21
+  ]
+ },
+ "shp-01": {
+  "cat": "table",
+  "q": "How much is Express shipping in the US and how long does it take?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   39
+  ],
+  "RRF k=60": [
+   13
+  ]
+ },
+ "shp-02": {
+  "cat": "table",
+  "q": "What's the minimum order for free shipping in the US?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   29
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "shp-03": {
+  "cat": "date",
+  "q": "If I order Next Day delivery on a Friday at 3 p.m. Eastern, when will it arrive?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "shp-04": {
+  "cat": "exception",
+  "q": "Can I get Express shipping to my PO box?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "shp-05": {
+  "cat": "exception",
+  "q": "I live in Hawaii. Can I get Next Day delivery?",
+  "embeddings": [
+   6
+  ],
+  "BM25": [
+   7
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "shp-06": {
+  "cat": "identifier",
+  "q": "Can I get the Kite Bank 30K with Next Day delivery?",
+  "embeddings": [
+   10
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "shp-07": {
+  "cat": "multi-hop",
+  "q": "Can the Kite Bank 20K ship by Express?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   53,
+   48
+  ],
+  "RRF k=60": [
+   null,
+   75
+  ]
+ },
+ "shp-08": {
+  "cat": "identifier",
+  "q": "Will I have to sign for the Arcwell 32U when it's delivered?",
+  "embeddings": [
+   25
+  ],
+  "BM25": [
+   33
+  ],
+  "RRF k=60": [
+   20
+  ]
+ },
+ "shp-09": {
+  "cat": "direct",
+  "q": "Can I ask for a signature on a small package?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "shp-10": {
+  "cat": "direct",
+  "q": "My order came in two boxes. Did I pay shipping twice?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   9
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "shp-11": {
+  "cat": "table",
+  "q": "How long does Standard delivery take to Germany?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   23
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "shp-12": {
+  "cat": "region",
+  "q": "Is there Next Day delivery to Spain?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   8
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "shp-13": {
+  "cat": "region",
+  "q": "Will I have to pay customs on an order to Poland?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   40
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "shp-14": {
+  "cat": "exception",
+  "q": "Can I get Express delivery to Tenerife?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   17,
+   17
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "shp-15": {
+  "cat": "exception",
+  "q": "Can I have the Arcwell 32U sent to a parcel locker in Belgium?",
+  "embeddings": [
+   33
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   9
+  ]
+ },
+ "bat-01": {
+  "cat": "table",
+  "q": "Do you sell power banks bigger than 160 Wh?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "bat-02": {
+  "cat": "paraphrase",
+  "q": "My power bank is all puffy and swollen. Can I just mail it back with a normal return?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "bat-03": {
+  "cat": "arithmetic",
+  "q": "How many watt-hours is a 10,000 mAh power bank with 3.7 V cells?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "bat-04": {
+  "cat": "identifier",
+  "q": "Can I take the Kite Bank 30K on a plane?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   13
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "ord-01": {
+  "cat": "direct",
+  "q": "When exactly am I charged for my order?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ord-02": {
+  "cat": "table",
+  "q": "What does the status Payment authorized mean?",
+  "embeddings": [
+   6
+  ],
+  "BM25": [
+   6
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "ord-03": {
+  "cat": "paraphrase",
+  "q": "My order has been sitting on Placed for 3 hours, what's going on?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ord-04": {
+  "cat": "exception",
+  "q": "The ship date of my backordered item just moved by six weeks. What happens now?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "can-01": {
+  "cat": "direct",
+  "q": "How long do I have to cancel an order?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "can-02": {
+  "cat": "paraphrase",
+  "q": "The cancel button vanished 20 minutes after I ordered. Why?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "can-03": {
+  "cat": "direct",
+  "q": "Can you change my shipping address to another country?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "can-04": {
+  "cat": "direct",
+  "q": "Can I add another item to the order I placed this morning?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "can-05": {
+  "cat": "paraphrase",
+  "q": "It's already packed but I don't want it anymore. What are my options?",
+  "embeddings": [
+   11
+  ],
+  "BM25": [
+   46
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "pre-01": {
+  "cat": "direct",
+  "q": "Can I cancel a pre-order?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "pre-02": {
+  "cat": "direct",
+  "q": "If the price of my pre-order drops before it ships, do I pay less?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "pre-03": {
+  "cat": "identifier",
+  "q": "When will the Kite Buds 3 Pro ship?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   9
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "del-01": {
+  "cat": "paraphrase",
+  "q": "Tracking says delivered but there's no package. What should I do?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "del-02": {
+  "cat": "date",
+  "q": "My Standard shipment's tracking hasn't moved in 8 business days. Can you do anything?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "del-03": {
+  "cat": "exception",
+  "q": "I typed the wrong address and it was delivered there. Can you treat it as lost?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "del-04": {
+  "cat": "direct",
+  "q": "What happens if I miss the delivery and never pick it up?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   16
+  ]
+ },
+ "dmg-01": {
+  "cat": "direct",
+  "q": "My speaker arrived with a cracked case. How long do I have to report it?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   17
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "dmg-02": {
+  "cat": "direct",
+  "q": "You sent me the wrong item three weeks ago. Is it too late to report it?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "dmg-03": {
+  "cat": "multi-hop",
+  "q": "My Kite Speaker Max stopped working four months after delivery. Can I get a refund?",
+  "embeddings": [
+   null,
+   36
+  ],
+  "BM25": [
+   32,
+   null
+  ],
+  "RRF k=60": [
+   55,
+   58
+  ]
+ },
+ "dmg-04": {
+  "cat": "exception",
+  "q": "Is there a restocking fee if the laptop I'm returning is defective?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   9
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "war-01": {
+  "cat": "table",
+  "q": "How long is the warranty on Kite Buds 2 Pro?",
+  "embeddings": [
+   32
+  ],
+  "BM25": [
+   19
+  ],
+  "RRF k=60": [
+   18
+  ]
+ },
+ "war-02": {
+  "cat": "identifier",
+  "q": "What's the warranty on the Kite Over-Ear 700?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "war-03": {
+  "cat": "exception",
+  "q": "After 10 months my Kite Bank 20K only holds about 65% of its original charge. Is that covered?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   20
+  ],
+  "RRF k=60": [
+   41
+  ]
+ },
+ "war-04": {
+  "cat": "exception",
+  "q": "I took my Kite Buds 2 swimming and now they don't work. Is that covered by warranty?",
+  "embeddings": [
+   15
+  ],
+  "BM25": [
+   22
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "war-05": {
+  "cat": "table",
+  "q": "I lost one Kite Buds 2 Pro earbud. How much is a replacement?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "war-06": {
+  "cat": "direct",
+  "q": "Where do I find the serial number on my earbuds?",
+  "embeddings": [
+   15
+  ],
+  "BM25": [
+   25
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "war-07": {
+  "cat": "direct",
+  "q": "If you replace my product under warranty, how long is the replacement covered?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "war-08": {
+  "cat": "direct",
+  "q": "Do I need to register my Kite product to get the warranty?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "war-09": {
+  "cat": "multi-hop",
+  "q": "My Arcwell 27Q monitor broke five months after delivery. Who do I contact?",
+  "embeddings": [
+   null,
+   13
+  ],
+  "BM25": [
+   45,
+   27
+  ],
+  "RRF k=60": [
+   72,
+   19
+  ]
+ },
+ "war-10": {
+  "cat": "direct",
+  "q": "How do I get an invoice to make a warranty claim with the manufacturer?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   55
+  ],
+  "RRF k=60": [
+   15
+  ]
+ },
+ "care-01": {
+  "cat": "table",
+  "q": "Under Kitebox Care, what's the deductible for a cracked screen on an $899 laptop?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "care-02": {
+  "cat": "region",
+  "q": "Can I buy Kitebox Care in Germany?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   11
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "care-03": {
+  "cat": "date",
+  "q": "I bought headphones six weeks ago. Can I still add Kitebox Care?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   32
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "care-04": {
+  "cat": "direct",
+  "q": "Does Kitebox Care cover theft?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "care-05": {
+  "cat": "direct",
+  "q": "How many accidental damage claims can I make with Kitebox Care?",
+  "embeddings": [
+   19
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   8
+  ]
+ },
+ "leg-01": {
+  "cat": "region",
+  "q": "I'm in Portugal and a product I bought from you broke after 18 months because of a defect. Do I have any rights?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "leg-02": {
+  "cat": "region",
+  "q": "In the EU, do I have to prove a defect was there from the start if it appears after 8 months?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "pay-01": {
+  "cat": "table",
+  "q": "Can I pay with American Express in France?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "pay-02": {
+  "cat": "direct",
+  "q": "How many payments does SplitPay split my order into in the US?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "pay-03": {
+  "cat": "exception",
+  "q": "Can I use SplitPay on a $40 order?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   16
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "pay-04": {
+  "cat": "paraphrase",
+  "q": "Someone in your chat asked me for the 3-digit code on my card. Is that normal?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "pay-05": {
+  "cat": "direct",
+  "q": "Do you charge foreign transaction fees?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "prc-01": {
+  "cat": "date",
+  "q": "I paid $149 for a Kite Speaker Max delivered 10 days ago. It's now $119 and it's not a Flash Deal. What can I get?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "prc-02": {
+  "cat": "exception",
+  "q": "The price dropped in a Flash Deal right after I bought it. Can I get the difference?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "prc-03": {
+  "cat": "region",
+  "q": "Do you price match in Italy?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "prc-04": {
+  "cat": "exception",
+  "q": "Will you match a marketplace seller's price on another retailer's website?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "prc-05": {
+  "cat": "date",
+  "q": "Can I get a price match on November 27, 2026?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "prc-06": {
+  "cat": "exception",
+  "q": "Can I get a price adjustment on an open-box monitor?",
+  "embeddings": [
+   12
+  ],
+  "BM25": [
+   19
+  ],
+  "RRF k=60": [
+   9
+  ]
+ },
+ "prc-07": {
+  "cat": "multi-hop",
+  "q": "My Kite Bank 20K was delivered November 3, 2026 and the price dropped on November 19. Can I get a price adjustment?",
+  "embeddings": [
+   1,
+   7
+  ],
+  "BM25": [
+   10,
+   3
+  ],
+  "RRF k=60": [
+   3,
+   2
+  ]
+ },
+ "pro-01": {
+  "cat": "direct",
+  "q": "Can I use two promo codes on one order?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   6
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "pro-02": {
+  "cat": "exception",
+  "q": "Can I use a promo code to buy a gift card?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "pro-03": {
+  "cat": "paraphrase",
+  "q": "I totally forgot to put in my discount code. Can you add it now?",
+  "embeddings": [
+   7
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "pro-04": {
+  "cat": "region",
+  "q": "Why doesn't my US promo code work on the EU site?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "pro-05": {
+  "cat": "exception",
+  "q": "Can I combine my student discount with a promo code?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "gc-01": {
+  "cat": "region",
+  "q": "Do Kitebox gift cards expire in the EU?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "gc-02": {
+  "cat": "direct",
+  "q": "How many gift cards can I use on one order?",
+  "embeddings": [
+   6
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "gc-03": {
+  "cat": "exception",
+  "q": "I lost a gift card that I'd already used half of. Can you replace it?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "gc-04": {
+  "cat": "direct",
+  "q": "Can I buy a gift card with another gift card?",
+  "embeddings": [
+   8
+  ],
+  "BM25": [
+   17
+  ],
+  "RRF k=60": [
+   11
+  ]
+ },
+ "plus-01": {
+  "cat": "stale",
+  "q": "How much is Kitebox Plus per month in the US?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "plus-02": {
+  "cat": "exception",
+  "q": "Does Kitebox Plus include free Next Day shipping?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "plus-03": {
+  "cat": "date",
+  "q": "I was charged for yearly Plus 10 days ago and haven't used any benefits. If I cancel, do I get my money back?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "plus-04": {
+  "cat": "exception",
+  "q": "If I cancel Plus, do my earlier orders lose the 60-day return window?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rew-01": {
+  "cat": "direct",
+  "q": "How many points do I need for a $5 reward?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rew-02": {
+  "cat": "date",
+  "q": "I earned points on March 3, 2026. When do they expire?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rew-03": {
+  "cat": "exception",
+  "q": "Do I earn reward points on shipping fees?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "rew-04": {
+  "cat": "paraphrase",
+  "q": "Where are my points from last week's order? I don't see them.",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   16
+  ]
+ },
+ "stu-01": {
+  "cat": "direct",
+  "q": "Does the student discount work on Arcwell monitors?",
+  "embeddings": [
+   79
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "stu-02": {
+  "cat": "direct",
+  "q": "How many times a year can I use the student discount?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "tra-01": {
+  "cat": "direct",
+  "q": "Do you pay cash for trade-ins?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "tra-02": {
+  "cat": "exception",
+  "q": "The laptop I want to trade in still has Find My turned on. Will you accept it?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "tra-03": {
+  "cat": "direct",
+  "q": "How long is my trade-in quote valid?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ren-01": {
+  "cat": "table",
+  "q": "What does the Fair grade mean on Renewed products?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ren-02": {
+  "cat": "identifier",
+  "q": "If I open the Kite Book 14 Renewed and return it, is there a restocking fee?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "ren-03": {
+  "cat": "direct",
+  "q": "How long can I return an open-box item?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   26
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "acc-01": {
+  "cat": "direct",
+  "q": "How long does a password reset link work?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "acc-02": {
+  "cat": "paraphrase",
+  "q": "I kept typing the wrong password and now I can't get into my account.",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   58
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "acc-03": {
+  "cat": "direct",
+  "q": "How long do you keep my chats with the AI assistant?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "acc-04": {
+  "cat": "direct",
+  "q": "Can the chat assistant see my credit card number?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "acc-05": {
+  "cat": "table",
+  "q": "When can I talk to a human agent in the EU?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "acc-06": {
+  "cat": "region",
+  "q": "What's your support phone number for Germany?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   10
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "acc-07": {
+  "cat": "direct",
+  "q": "Can you change the email on my account over chat?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "acc-08": {
+  "cat": "direct",
+  "q": "If I delete my account, do you delete my order records too?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "chg-01": {
+  "cat": "identifier",
+  "q": "Will the Kite Charge 30 charge my Kite Book 14?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "chg-02": {
+  "cat": "identifier",
+  "q": "If I plug a laptop and a phone into the Kite Charge 65 Duo, how much power does each get?",
+  "embeddings": [
+   6
+  ],
+  "BM25": [
+   22
+  ],
+  "RRF k=60": [
+   9
+  ]
+ },
+ "chg-03": {
+  "cat": "table",
+  "q": "How is the power split on the Kite Charge 100 Quad when I use C1 and C3 together?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "chg-04": {
+  "cat": "identifier",
+  "q": "Can I charge my laptop at 100 W with the Kite Cable C-C 1 m?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "chg-05": {
+  "cat": "identifier",
+  "q": "Does the Kite Buds 2 case charge on the Kite MagPad 15?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "chg-06": {
+  "cat": "multi-hop",
+  "q": "Will I get the full 15 W wireless if I power my Kite MagPad 15 with a Kite Charge 30?",
+  "embeddings": [
+   2,
+   null
+  ],
+  "BM25": [
+   2,
+   68
+  ],
+  "RRF k=60": [
+   2,
+   null
+  ]
+ },
+ "bud-01": {
+  "cat": "identifier",
+  "q": "How do I reset Kite Buds 2 Pro?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   19
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "bud-02": {
+  "cat": "identifier",
+  "q": "How do I reset Kite Buds 2?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   18
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "bud-03": {
+  "cat": "identifier",
+  "q": "How do I reset my Kite Buds Sport? The case has no button.",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "bud-04": {
+  "cat": "table",
+  "q": "The light on my Kite Buds case is flashing red. What does it mean?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "bud-05": {
+  "cat": "identifier",
+  "q": "Can Kite Buds 2 stay connected to my laptop and my phone at the same time?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "bud-06": {
+  "cat": "direct",
+  "q": "How much battery does the case need for an earbud firmware update?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   7
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "bud-07": {
+  "cat": "multi-hop",
+  "q": "Which Kite earbuds have noise cancelling?",
+  "embeddings": [
+   1,
+   40
+  ],
+  "BM25": [
+   1,
+   5
+  ],
+  "RRF k=60": [
+   1,
+   12
+  ]
+ },
+ "bud-08": {
+  "cat": "multi-hop",
+  "q": "What's the difference in earbud battery life between Kite Buds 2 and Kite Buds 2 Pro?",
+  "embeddings": [
+   27,
+   17
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   63,
+   55
+  ]
+ },
+ "home-01": {
+  "cat": "identifier",
+  "q": "My Kite Plug shows error E03 during setup. How do I fix it?",
+  "embeddings": [
+   14,
+   19
+  ],
+  "BM25": [
+   8,
+   2
+  ],
+  "RRF k=60": [
+   6,
+   4
+  ]
+ },
+ "home-02": {
+  "cat": "identifier",
+  "q": "What does error E06 mean in the Kite Home app?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "home-03": {
+  "cat": "identifier",
+  "q": "My Kite Plug switched off with E07 while running my space heater. What happened?",
+  "embeddings": [
+   null,
+   1
+  ],
+  "BM25": [
+   13,
+   1
+  ],
+  "RRF k=60": [
+   36,
+   1
+  ]
+ },
+ "home-04": {
+  "cat": "identifier",
+  "q": "What's the maximum load of the Kite Plug in the EU?",
+  "embeddings": [
+   9
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "home-05": {
+  "cat": "identifier",
+  "q": "How do I factory reset a Kite Bulb Color?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "home-06": {
+  "cat": "identifier",
+  "q": "Does the Kite Cam Indoor 2K work on 5 GHz Wi-Fi?",
+  "embeddings": [
+   8
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "home-07": {
+  "cat": "identifier",
+  "q": "What's the largest microSD card the Kite Cam supports?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "pb-01": {
+  "cat": "table",
+  "q": "Does the Kite Bank 10K support pass-through charging?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "pb-02": {
+  "cat": "paraphrase",
+  "q": "My power bank keeps turning itself off when I charge my earbuds.",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "pb-03": {
+  "cat": "direct",
+  "q": "All four lights on my Kite Bank are flashing at once. Why?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "prd-01": {
+  "cat": "identifier",
+  "q": "What colors does the Kite Speaker Mini come in?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "prd-02": {
+  "cat": "identifier",
+  "q": "How much does the Kite Book 14 cost in the EU?",
+  "embeddings": [
+   9
+  ],
+  "BM25": [
+   20
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "prd-03": {
+  "cat": "identifier",
+  "q": "Does the Kite Book 14 come with a charger?",
+  "embeddings": [
+   20
+  ],
+  "BM25": [
+   38
+  ],
+  "RRF k=60": [
+   25
+  ]
+ },
+ "prd-04": {
+  "cat": "identifier",
+  "q": "Can the Kite Dock 9-in-1 drive two extended monitors on a Mac?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "prd-05": {
+  "cat": "identifier",
+  "q": "Can I return the Kite Keys 2024 Edition?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "prd-06": {
+  "cat": "identifier",
+  "q": "Can I swim with the Kite Watch S?",
+  "embeddings": [
+   9
+  ],
+  "BM25": [
+   77
+  ],
+  "RRF k=60": [
+   26
+  ]
+ },
+ "prd-07": {
+  "cat": "identifier",
+  "q": "Can the Kite Speaker Max link up with a Kite Speaker Mini?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "prd-08": {
+  "cat": "identifier",
+  "q": "What's the refresh rate of the Arcwell 27Q?",
+  "embeddings": [
+   11
+  ],
+  "BM25": [
+   7
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "upd-01": {
+  "cat": "stale",
+  "q": "Did the return window for opened laptops change recently?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "upd-02": {
+  "cat": "stale",
+  "q": "My opened laptop was delivered on September 28, 2026. Which return window applies?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "upd-03": {
+  "cat": "stale",
+  "q": "When did the free shipping threshold change?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   14
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "mq-01": {
+  "cat": "multi-question",
+  "q": "I'm in the US. How long can I return over-ear headphones, and what does return shipping cost if I just don't like them?",
+  "embeddings": [
+   2,
+   25
+  ],
+  "BM25": [
+   4,
+   null
+  ],
+  "RRF k=60": [
+   2,
+   54
+  ]
+ },
+ "mq-02": {
+  "cat": "multi-question",
+  "q": "How long does Express take in the EU, and is it free for Plus members?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "mq-03": {
+  "cat": "multi-question",
+  "q": "How do I reset Kite Buds 2, and how do I update their firmware?",
+  "embeddings": [
+   11,
+   10
+  ],
+  "BM25": [
+   64,
+   41
+  ],
+  "RRF k=60": [
+   16,
+   12
+  ]
+ },
+ "mq-04": {
+  "cat": "multi-question",
+  "q": "Can I cancel my pre-order, and when will my card actually be charged?",
+  "embeddings": [
+   3,
+   2
+  ],
+  "BM25": [
+   9,
+   26
+  ],
+  "RRF k=60": [
+   3,
+   9
+  ]
+ },
+ "mq-05": {
+  "cat": "multi-question",
+  "q": "What is the student discount, and can I stack it with a promo code?",
+  "embeddings": [
+   10,
+   2
+  ],
+  "BM25": [
+   25,
+   2
+  ],
+  "RRF k=60": [
+   16,
+   2
+  ]
+ },
+ "mq-06": {
+  "cat": "multi-question",
+  "q": "US customer: what's the restocking fee on an opened tablet, and how long do I have to return it?",
+  "embeddings": [
+   13,
+   13
+  ],
+  "BM25": [
+   19,
+   19
+  ],
+  "RRF k=60": [
+   12,
+   12
+  ]
+ },
+ "dt-01": {
+  "cat": "date",
+  "q": "My Kite Over-Ear 700 was delivered on October 15, 2026 and I'm not a Plus member. Can I still return it on November 20, 2026?",
+  "embeddings": [
+   39,
+   null
+  ],
+  "BM25": [
+   null,
+   20
+  ],
+  "RRF k=60": [
+   73,
+   38
+  ]
+ },
+ "dt-02": {
+  "cat": "date",
+  "q": "My Kite Over-Ear 700 was delivered on October 15, 2026 and I'm a Kitebox Plus member. Can I still return it on November 20, 2026?",
+  "embeddings": [
+   6
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   12
+  ]
+ },
+ "dt-03": {
+  "cat": "date",
+  "q": "I opened a tablet that was delivered on November 10, 2026. What's the last day I can return it?",
+  "embeddings": [
+   8,
+   26
+  ],
+  "BM25": [
+   28,
+   43
+  ],
+  "RRF k=60": [
+   7,
+   17
+  ]
+ },
+ "shp-17": {
+  "cat": "direct",
+  "q": "Can I choose a specific delivery day for my order?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "shp-16": {
+  "cat": "multi-hop",
+  "q": "Do you ship to Japan?",
+  "embeddings": [
+   3,
+   25
+  ],
+  "BM25": [
+   20,
+   74
+  ],
+  "RRF k=60": [
+   4,
+   22
+  ]
+ },
+ "tos-01": {
+  "cat": "paraphrase",
+  "q": "I got an order confirmation email. Does that mean Kitebox has accepted my order and we have a contract?",
+  "embeddings": [
+   2,
+   9
+  ],
+  "BM25": [
+   2,
+   3
+  ],
+  "RRF k=60": [
+   2,
+   4
+  ]
+ },
+ "tos-02": {
+  "cat": "multi-hop",
+  "q": "A laptop was listed at a tenth of its normal price by mistake and I ordered it. I even got a confirmation email. Can Kitebox cancel, and what do I get back?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   9,
+   9
+  ]
+ },
+ "tos-03": {
+  "cat": "exception",
+  "q": "How many units of a Holiday Event deal can I buy?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "tos-04": {
+  "cat": "identifier",
+  "q": "Which email address do I use to opt out of arbitration? I'm a US customer.",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "tos-05": {
+  "cat": "date",
+  "q": "I first bought from Kitebox on March 3, 2026 and ordered again on October 20, 2026. Can I still opt out of arbitration on October 25, 2026?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "tos-06": {
+  "cat": "multi-hop",
+  "q": "Tracking says my package was delivered, but it was stolen from my porch. Whose problem is that, and what should I do?",
+  "embeddings": [
+   12,
+   4
+  ],
+  "BM25": [
+   4,
+   1
+  ],
+  "RRF k=60": [
+   8,
+   1
+  ]
+ },
+ "tos-07": {
+  "cat": "region",
+  "q": "I live in Germany. If I have a dispute with Kitebox, do I have to go to arbitration?",
+  "embeddings": [
+   11,
+   11
+  ],
+  "BM25": [
+   9,
+   9
+  ],
+  "RRF k=60": [
+   4,
+   4
+  ]
+ },
+ "care2-01": {
+  "cat": "paraphrase",
+  "q": "Who actually reviews and pays my Kitebox Care claim?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "care2-02": {
+  "cat": "table",
+  "q": "I bought a Kite Tab 11 for $349 with a Kitebox Care plan. What is the deductible for accidental damage?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "care2-03": {
+  "cat": "multi-hop",
+  "q": "My Kite Watch S has Kitebox Care. When does coverage for a mechanical failure start?",
+  "embeddings": [
+   1,
+   62
+  ],
+  "BM25": [
+   1,
+   null
+  ],
+  "RRF k=60": [
+   1,
+   null
+  ]
+ },
+ "care2-04": {
+  "cat": "multi-hop",
+  "q": "Does a Kitebox Care battery replacement have a deductible, and how many can I get?",
+  "embeddings": [
+   73,
+   3
+  ],
+  "BM25": [
+   1,
+   4
+  ],
+  "RRF k=60": [
+   11,
+   1
+  ]
+ },
+ "care2-05": {
+  "cat": "exception",
+  "q": "I've already made 2 accidental damage claims in the last 12 months and I dropped my laptop again. Is the new claim covered?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "care2-06": {
+  "cat": "date",
+  "q": "I cracked my screen on October 1, 2026 and want to report it on November 10, 2026. Is that too late for my Care plan?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   27
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "kb14-01": {
+  "cat": "direct",
+  "q": "Which ports on the Kite Book 14 can charge it?",
+  "embeddings": [
+   43
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   13
+  ]
+ },
+ "kb14-02": {
+  "cat": "direct",
+  "q": "How many external monitors can I connect to the Kite Book 14, and at what resolution?",
+  "embeddings": [
+   21,
+   21
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   4,
+   4
+  ]
+ },
+ "kb14-03": {
+  "cat": "table",
+  "q": "The charge light on my Kite Book 14 is solid amber. What does that mean?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "kb14-04": {
+  "cat": "multi-hop",
+  "q": "My Kite Book 14 charges slowly from a Kite Charge 65 Duo since I plugged my phone into the other port. Why?",
+  "embeddings": [
+   11,
+   20
+  ],
+  "BM25": [
+   1,
+   27
+  ],
+  "RRF k=60": [
+   4,
+   18
+  ]
+ },
+ "kb14-05": {
+  "cat": "multi-hop",
+  "q": "My Kite Book 14 charge light is solid white but the battery isn't at 100%. Is something wrong?",
+  "embeddings": [
+   5,
+   null
+  ],
+  "BM25": [
+   1,
+   4
+  ],
+  "RRF k=60": [
+   1,
+   38
+  ]
+ },
+ "kb14-06": {
+  "cat": "identifier",
+  "q": "My Kite Book 14 won't turn on. How long should I hold the power button to force a restart?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   6
+  ],
+  "RRF k=60": [
+   22
+  ]
+ },
+ "cam-01": {
+  "cat": "direct",
+  "q": "What is the largest microSD card the Kite Cam Indoor 2K supports?",
+  "embeddings": [
+   7
+  ],
+  "BM25": [
+   9
+  ],
+  "RRF k=60": [
+   8
+  ]
+ },
+ "cam-02": {
+  "cat": "multi-hop",
+  "q": "How much is Kite Cloud for my Kite Cam, and how long are my clips kept?",
+  "embeddings": [
+   1,
+   6
+  ],
+  "BM25": [
+   4,
+   20
+  ],
+  "RRF k=60": [
+   1,
+   9
+  ]
+ },
+ "cam-03": {
+  "cat": "table",
+  "q": "The status light on my Kite Cam Indoor 2K is solid amber. What does that mean?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "cam-04": {
+  "cat": "paraphrase",
+  "q": "How many family members can I share my Kite Cam with?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "cam-05": {
+  "cat": "identifier",
+  "q": "How many motion zones can I set up on the Kite Cam Indoor 2K?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "watch-01": {
+  "cat": "table",
+  "q": "How long does the Kite Watch S battery last with continuous GPS?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "watch-02": {
+  "cat": "exception",
+  "q": "Can I wear my Kite Watch S while diving?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "watch-03": {
+  "cat": "identifier",
+  "q": "What strap width fits the Kite Watch S, and are the straps quick-release?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "watch-04": {
+  "cat": "multi-hop",
+  "q": "Which charger do I need for the Kite Watch S, and how do I put the watch on the puck?",
+  "embeddings": [
+   51,
+   6
+  ],
+  "BM25": [
+   6,
+   1
+  ],
+  "RRF k=60": [
+   15,
+   3
+  ]
+ },
+ "watch-05": {
+  "cat": "direct",
+  "q": "How do I update the firmware on my Kite Watch S, and how much battery does it need?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   8,
+   8
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "biz-01": {
+  "cat": "table",
+  "q": "What bulk discount do I get if my business buys 30 units of the same product in one order?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "biz-02": {
+  "cat": "region",
+  "q": "I run a business in the EU. How do I get a VAT invoice for my orders?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "biz-03": {
+  "cat": "exception",
+  "q": "I'm a Kitebox Plus member and I placed a business order in the US. Do I get 60 days to return it?",
+  "embeddings": [
+   37
+  ],
+  "BM25": [
+   9
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "biz-04": {
+  "cat": "date",
+  "q": "Kitebox sent my business a quote on November 2, 2026. Until what date is the price valid?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-p001": {
+  "cat": "region",
+  "q": "bought kite buds 2 ten days ago, took the seal off and wore them on two runs. they hurt my ears. im in texas, i want my money back",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-p002": {
+  "cat": "region",
+  "q": "Hello, I live in the Netherlands and I opened my new Kite Buds 2 a week ago. They were delivered 10 days ago and I find them uncomfortable. May I still send them back for a refund?",
+  "embeddings": [
+   34,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   67,
+   null,
+   null
+  ]
+ },
+ "sit-p003": {
+  "cat": "ambiguous",
+  "q": "hi, tried my new kite buds 2 for 3 days, the fit is bad. can i send them back?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p004": {
+  "cat": "date",
+  "q": "I'm a Plus member in Ohio. My Kite Book 14 arrived 2026-11-08, I've set it up and used it but I really don't like the keyboard. I want to send it back today, I assume I have 60 days with Plus?",
+  "embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p005": {
+  "cat": "date",
+  "q": "got my Kite Tab 11 on 2026-11-02, been using it, today i want to return it cause i changed my mind. i read holiday purchases can be returned till end of january so that should be fine right",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   36,
+   36
+  ],
+  "RRF k=60": [
+   null,
+   63,
+   63
+  ]
+ },
+ "sit-p006": {
+  "cat": "date",
+  "q": "Hello. I am in Germany. I get my Kite Book 14 on 2026-11-03, I open and use it. Now I dont like. Can I return, it is 17 days after delivery?",
+  "embeddings": [
+   68,
+   30,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   58,
+   null
+  ]
+ },
+ "sit-p007": {
+  "cat": "exception",
+  "q": "Hello dear. My grandson gave me a Kite Tab 11 and it came on 2026-11-06. It is still sealed in the box and I don't want it. Can I send it back, and will it cost me anything?",
+  "embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p008": {
+  "cat": "date",
+  "q": "Good morning. I am a Plus member living in Oregon. My Kite Over-Ear 700 headphones were delivered on 2026-10-05. I have used them for a month and I would like my money back today, 2026-11-20. Is that still possible?",
+  "embeddings": [
+   27,
+   7,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   69,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   53,
+   6,
+   null,
+   null
+  ]
+ },
+ "sit-p009": {
+  "cat": "date",
+  "q": "got over-ear headphones delivered 2026-10-15. wanna return them today 2026-11-20. i saw the holiday return news so im covered right. not plus btw",
+  "embeddings": [
+   76,
+   9
+  ],
+  "BM25": [
+   null,
+   22
+  ],
+  "RRF k=60": [
+   null,
+   9
+  ]
+ },
+ "sit-p010": {
+  "cat": "region",
+  "q": "Hi, I'm buying a Kite Speaker Max today as a Christmas present for my brother, it should get to him around December 1. If he doesn't like it, how long will he have to send it back? I'm not a Plus member.",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p011": {
+  "cat": "multi-hop",
+  "q": "I'm a Plus member and my Kite Speaker Max should be delivered on 2026-12-12. What's the last day I can return it?",
+  "embeddings": [
+   null,
+   null,
+   7
+  ],
+  "BM25": [
+   76,
+   62,
+   1
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   1
+  ]
+ },
+ "sit-p012": {
+  "cat": "region",
+  "q": "Hi! My Kite Speaker Max arrived in France on 2026-11-12. Today is the 20th and I'd like to send it back, the bass is not what I expected. I'm not a Plus member. Is it too late?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p013": {
+  "cat": "exception",
+  "q": "bought a cheap kite cable, product page said final sale. it works fine but i ordered the wrong length lol. can i send it back for a refund?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   29
+  ],
+  "RRF k=60": [
+   59
+  ]
+ },
+ "sit-p014": {
+  "cat": "exception",
+  "q": "Hola, I live in Spain. I received a cable on 2026-11-11, the shop page said final sale. Now 9 days later I changed my mind. Can I return it?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   15,
+   15
+  ]
+ },
+ "sit-p015": {
+  "cat": "exception",
+  "q": "oh no i bought a 100 dollar gift card by accident, for the wrong person. can i send it back for a refund??",
+  "embeddings": [
+   1,
+   9
+  ],
+  "BM25": [
+   6,
+   null
+  ],
+  "RRF k=60": [
+   1,
+   38
+  ]
+ },
+ "sit-p016": {
+  "cat": "exception",
+  "q": "Good day. I bought a digital gift card in Italy. I opened the email and looked at the code, then I decided I did not want it. Can I get a refund if I ask within a few days?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   16
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "sit-p017": {
+  "cat": "exception",
+  "q": "I got my initials engraved on my Kite thing and the engraving looks great but honestly I regret buying it. can I return it?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   44
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "sit-p018": {
+  "cat": "multi-hop",
+  "q": "I bought a Kite Tab 11 together with the protection plan two weeks ago. I'm sending the tablet back. What happens to the protection plan I paid for?",
+  "embeddings": [
+   1,
+   14,
+   49
+  ],
+  "BM25": [
+   13,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   3,
+   36,
+   null
+  ]
+ },
+ "sit-p019": {
+  "cat": "direct",
+  "q": "I bought the laptop bundle that comes with a sleeve. love the laptop but I just want to send back the sleeve and keep the rest, is that ok?",
+  "embeddings": [
+   22
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-p020": {
+  "cat": "multi-hop",
+  "q": "Hello, I'm not very good with this. I'm sending back my Kite Watch S and the package left yesterday but I forgot to remove it from my phone app and to turn off Kite Find. What do I do now?",
+  "embeddings": [
+   null,
+   null,
+   null,
+   65
+  ],
+  "BM25": [
+   null,
+   11,
+   11,
+   25
+  ],
+  "RRF k=60": [
+   null,
+   27,
+   27,
+   11
+  ]
+ },
+ "sit-p021": {
+  "cat": "direct",
+  "q": "I want to return a speaker but I dont have a printer at home. How can I send it back? Thank you",
+  "embeddings": [
+   19,
+   19
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p022": {
+  "cat": "exception",
+  "q": "I bought a Kite Charge 65 Duo without making an account and now I cant find a Return items button anywhere. I want to send it back",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   31
+  ],
+  "RRF k=60": [
+   59
+  ]
+ },
+ "sit-p023": {
+  "cat": "direct",
+  "q": "i ordered something 2 days ago, it says shipped but hasnt arrived and theres no button to return it?? why not and what can i do",
+  "embeddings": [
+   1,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   15,
+   null,
+   null
+  ]
+ },
+ "sit-p024": {
+  "cat": "date",
+  "q": "I started a return online on 2026-11-03 for a speaker that came on 2026-10-28 but I never dropped the package off. Now it's 2026-11-20 and the label doesn't work anymore. Not a Plus member. What can I do?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p026": {
+  "cat": "direct",
+  "q": "Hi. I got a Kite Speaker Max for my birthday and I don't want it. I'd rather the person who gave it to me doesn't find out I'm sending it back. Is that possible?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p028": {
+  "cat": "exception",
+  "q": "Hello, I bought a Renewed Kite Book 14 and used it for ten days. I changed my mind and want to return it. Since it's opened, will there be a restocking charge?",
+  "embeddings": [
+   17,
+   17
+  ],
+  "BM25": [
+   70,
+   70
+  ],
+  "RRF k=60": [
+   12,
+   12
+  ]
+ },
+ "sit-p029": {
+  "cat": "exception",
+  "q": "Plus member here. I bought an open-box Kite Tab 11 on sale, it was delivered 2026-11-10 and I want to return it now. I think Plus gives me 60 days and the holiday window gives me until January. Right?",
+  "embeddings": [
+   37,
+   37,
+   null
+  ],
+  "BM25": [
+   56,
+   56,
+   17
+  ],
+  "RRF k=60": [
+   11,
+   11,
+   32
+  ]
+ },
+ "sit-p030": {
+  "cat": "multi-hop",
+  "q": "Hi, I'm the office manager. Our company bought 3 opened laptops on a business account and one was delivered 12 days ago, I need to return it. I heard Plus gives 60 days and business orders get 30 days. Which is it?",
+  "embeddings": [
+   1,
+   1,
+   1,
+   1,
+   4
+  ],
+  "BM25": [
+   2,
+   2,
+   2,
+   2,
+   45
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1,
+   1,
+   6
+  ]
+ },
+ "sit-p031": {
+  "cat": "direct",
+  "q": "I returned my headphones but since then I replaced the card I paid with. can the refund go to my new card instead? this is annoying",
+  "embeddings": [
+   5,
+   5
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   31,
+   31
+  ]
+ },
+ "sit-p032": {
+  "cat": "date",
+  "q": "The order page says Refund issued on Friday 2026-11-13 and I paid with PayPal. It's 2026-11-20 and no money. Is something wrong?",
+  "embeddings": [
+   3,
+   2,
+   2
+  ],
+  "BM25": [
+   14,
+   3,
+   3
+  ],
+  "RRF k=60": [
+   3,
+   2,
+   2
+  ]
+ },
+ "sit-p033": {
+  "cat": "date",
+  "q": "ORDER PAGE SAID REFUND ISSUED ON MONDAY 2026-10-26, I PAID BY CARD. ITS 2026-11-20 AND MY STATEMENT SHOWS NOTHING!! WHAT IS GOING ON",
+  "embeddings": [
+   8,
+   1,
+   1
+  ],
+  "BM25": [
+   24,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   6,
+   1,
+   1
+  ]
+ },
+ "sit-p034": {
+  "cat": "multi-hop",
+  "q": "I bought a 600 dollar laptop with SplitPay in the US and I paid the first two installments. I'm returning it now, how does the refund work?",
+  "embeddings": [
+   3,
+   3,
+   3,
+   2
+  ],
+  "BM25": [
+   1,
+   1,
+   1,
+   5
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1,
+   4
+  ]
+ },
+ "sit-p035": {
+  "cat": "multi-hop",
+  "q": "I paid a 300 dollar order with a 100 dollar gift card and the rest with my Visa, and I returned the whole thing. Where does each part of the money go?",
+  "embeddings": [
+   1,
+   1,
+   28
+  ],
+  "BM25": [
+   11,
+   11,
+   12
+  ],
+  "RRF k=60": [
+   4,
+   4,
+   12
+  ]
+ },
+ "sit-p036": {
+  "cat": "direct",
+  "q": "I spent 500 dollars on stuff, my points turned into a 5 dollar reward which I already used, and now I'm returning a 100 dollar item from that order. Do the points matter for my refund?",
+  "embeddings": [
+   3,
+   3
+  ],
+  "BM25": [
+   5,
+   5
+  ],
+  "RRF k=60": [
+   4,
+   4
+  ]
+ },
+ "sit-p037": {
+  "cat": "arithmetic",
+  "q": "I'm not a Plus member. I bought a 60 dollar item with no promo code and I'm returning it because I changed my mind. Ignoring sales tax, how much do I get back?",
+  "embeddings": [
+   3,
+   5,
+   5
+  ],
+  "BM25": [
+   null,
+   12,
+   12
+  ],
+  "RRF k=60": [
+   17,
+   4,
+   4
+  ]
+ },
+ "sit-p038": {
+  "cat": "arithmetic",
+  "q": "Hello, I'm in the EU. I bought headphones for 120 euros, no code, I am not Plus, and I am sending them back on day 20 because I changed my mind. How much will arrive in my account?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   48
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "sit-p039": {
+  "cat": "arithmetic",
+  "q": "Hi, I ordered in Belgium a 32 euro item with Express delivery, which was 11.95 euros. Within a week I'm cancelling the whole order. Does the Express fee come back to me as well?",
+  "embeddings": [
+   2,
+   52,
+   52
+  ],
+  "BM25": [
+   26,
+   42,
+   42
+  ],
+  "RRF k=60": [
+   4,
+   17,
+   17
+  ]
+ },
+ "sit-p040": {
+  "cat": "region",
+  "q": "Hello, I ordered three things in Austria and paid standard delivery. I only want to return one of them. Will I get the delivery cost back?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-p041": {
+  "cat": "multi-hop",
+  "q": "Nobody was home for my order, the carrier tried twice and then left it at a pickup point and I didn't go get it. Now it went back to Kitebox. I expect ALL my money back, right?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   1,
+   44
+  ],
+  "RRF k=60": [
+   5,
+   null
+  ]
+ },
+ "sit-p042": {
+  "cat": "arithmetic",
+  "q": "Plus member. My order was a 150 dollar speaker and a 50 dollar charger, with code SAVE20 for 20 dollars off orders of 100 or more. I'm returning just the speaker. How much do I get back, ignoring tax?",
+  "embeddings": [
+   2,
+   5
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   13,
+   19
+  ]
+ },
+ "sit-p043": {
+  "cat": "multi-hop",
+  "q": "I bought 200 dollar headphones and a 40 dollar cable with a promo code for 24 dollars off orders of 150 or more. I only want to return the cable, changed my mind. How much do I get back, not counting sales tax?",
+  "embeddings": [
+   1,
+   1,
+   29,
+   6
+  ],
+  "BM25": [
+   20,
+   20,
+   null,
+   9
+  ],
+  "RRF k=60": [
+   4,
+   4,
+   54,
+   3
+  ]
+ },
+ "sit-p045": {
+  "cat": "direct",
+  "q": "got white kite buds 2 but id like black ones instead. how does that work and how long does it take?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   1,
+   1,
+   null
+  ],
+  "RRF k=60": [
+   10,
+   10,
+   null
+  ]
+ },
+ "sit-p046": {
+  "cat": "multi-hop",
+  "q": "hi, i want to swap my opened kite buds 2 for another color, theyre not broken. where do you even ship from, not sure how this works",
+  "embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p047": {
+  "cat": "arithmetic",
+  "q": "so I bought the Kite Tab 11 with 128 GB and I want the 256 GB one instead, its more expensive. what would I pay?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-p048": {
+  "cat": "direct",
+  "q": "I'm swapping my speaker for another color but the color sold out before the replacement shipped. What happens now?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   12
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-p050": {
+  "cat": "date",
+  "q": "Tracking says delivered 2026-11-17 but there is nothing at my door. Its 2026-11-20 now. I checked the porch, the mailbox and asked the neighbors. Where is my order",
+  "embeddings": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p051": {
+  "cat": "direct",
+  "q": "HELP the carrier marked my package delivered 3 hours ago and I'm home and there's nothing outside. should I call support right now??",
+  "embeddings": [
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p052": {
+  "cat": "direct",
+  "q": "my standard shipment hasnt moved in tracking for 8 business days. a friend said just wait till the carrier investigation finishes. is that right? this is ridiculous",
+  "embeddings": [
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p053": {
+  "cat": "direct",
+  "q": "Delivery guy just handed me my Kite Book box and the corner is crushed and wet. I'm still at the door, haven't taken it. What should I do?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   67,
+   67,
+   67
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p054": {
+  "cat": "date",
+  "q": "Sorry to bother you. My Kite Speaker Max was delivered on 2026-11-12 and the box looked fine, but I only opened it today, 2026-11-20, and the speaker casing is cracked. Can you help?",
+  "embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p055": {
+  "cat": "direct",
+  "q": "Hi, I ordered a Kite Charge 100 Quad but I received a Kite Charge 65 Duo. It was delivered on 2026-10-30 and today is 2026-11-20. What can I do?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p057": {
+  "cat": "multi-hop",
+  "q": "my kite buds 2 just stopped working, I bought them 5 months ago. I want to return them as defective",
+  "embeddings": [
+   23,
+   23,
+   22
+  ],
+  "BM25": [
+   5,
+   5,
+   null
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   44
+  ]
+ },
+ "sit-p058": {
+  "cat": "direct",
+  "q": "My mistake, I typed my old apartment number in the delivery address and the carrier left the package at the old address. Tracking says delivered. Can you treat it as lost and send me a new one?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p059": {
+  "cat": "multi-question",
+  "q": "I placed an order 20 minutes ago and the Cancel button is gone, why? Can I at least refuse the package when it arrives?",
+  "embeddings": [
+   3,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   1,
+   1
+  ]
+ },
+ "sit-p060": {
+  "cat": "region",
+  "q": "Hi! I ordered from Germany but then realized I want it sent to my sister in France instead. It hasn't been packed yet, can you change it?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   12
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-p061": {
+  "cat": "direct",
+  "q": "hey I placed an order this morning and want to add a charger to it. it hasnt been packed yet. is that possible? thanks!",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p063": {
+  "cat": "direct",
+  "q": "My order says Payment authorized but my bank shows a pending charge. Have I been charged yet or not?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   8
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-p064": {
+  "cat": "direct",
+  "q": "my order has said Placed for more than 3 hours and nothing is happening. is it stuck?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p065": {
+  "cat": "direct",
+  "q": "Something I ordered was backordered and I got an email saying the estimated ship date moved by 45 days. I'm not sure what to do about it.",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-p066": {
+  "cat": "direct",
+  "q": "I pre-ordered a Kite product at 249 dollars and before it shipped the price dropped to 219! Do I have to ask for the difference?",
+  "embeddings": [
+   11,
+   11
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "sit-p067": {
+  "cat": "direct",
+  "q": "Hi, my order was held for a security check and on 2026-11-18 I got an email asking me to confirm the delivery address. I haven't answered yet and it's now 2026-11-20. Is that a problem?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   24,
+   24
+  ],
+  "RRF k=60": [
+   5,
+   5
+  ]
+ },
+ "sit-p069": {
+  "cat": "direct",
+  "q": "I pre-ordered a Kite Watch S2 as a present but I changed my mind before it shipped. can I still cancel it?",
+  "embeddings": [
+   10
+  ],
+  "BM25": [
+   11
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "sit-p070": {
+  "cat": "arithmetic",
+  "q": "my cart is 38 dollars of products and I have a 5 dollar off promo code. I thought shipping would be free since 38 is over the free shipping limit?? why is it charging me",
+  "embeddings": [
+   6,
+   6
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   28,
+   28
+  ]
+ },
+ "sit-p071": {
+  "cat": "ambiguous",
+  "q": "if i have 38 in my cart is shipping free?",
+  "embeddings": [
+   5,
+   24
+  ],
+  "BM25": [
+   24,
+   40
+  ],
+  "RRF k=60": [
+   6,
+   17
+  ]
+ },
+ "sit-p072": {
+  "cat": "multi-question",
+  "q": "Hi, I'm a Plus member in Georgia. Is my fast shipping free? And is the next-day option free too?",
+  "embeddings": [
+   2,
+   2,
+   5
+  ],
+  "BM25": [
+   1,
+   1,
+   6
+  ],
+  "RRF k=60": [
+   2,
+   2,
+   5
+  ]
+ },
+ "sit-p073": {
+  "cat": "direct",
+  "q": "I need next-day delivery. If I order at 2 p.m. Eastern on a Friday, when will it arrive? It's a gift and I'm in a hurry",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p074": {
+  "cat": "exception",
+  "q": "I live in Honolulu and I want a speaker with Express shipping. Is that possible?",
+  "embeddings": [
+   4,
+   4
+  ],
+  "BM25": [
+   19,
+   19
+  ],
+  "RRF k=60": [
+   7,
+   7
+  ]
+ },
+ "sit-p075": {
+  "cat": "exception",
+  "q": "I have a PO box and I'd like to order a Kite Watch S with Next Day delivery. Can I?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   7
+  ],
+  "RRF k=60": [
+   20
+  ]
+ },
+ "sit-p076": {
+  "cat": "direct",
+  "q": "I'm ordering a 32-inch Arcwell monitor to my house in Michigan. I work days and nobody is home. How does delivery work with a big monitor like that?",
+  "embeddings": [
+   42,
+   null
+  ],
+  "BM25": [
+   null,
+   27
+  ],
+  "RRF k=60": [
+   80,
+   60
+  ]
+ },
+ "sit-p077": {
+  "cat": "multi-question",
+  "q": "Bonjour, I live in an apartment block in Lyon and I want the carrier to get a signature. Is there also another way to keep the package safe?",
+  "embeddings": [
+   1,
+   14
+  ],
+  "BM25": [
+   1,
+   null
+  ],
+  "RRF k=60": [
+   1,
+   26
+  ]
+ },
+ "sit-p078": {
+  "cat": "region",
+  "q": "I want to send a big 32-inch Arcwell monitor to a parcel locker near my office in Belgium. Is that possible?",
+  "embeddings": [
+   35
+  ],
+  "BM25": [
+   10
+  ],
+  "RRF k=60": [
+   12
+  ]
+ },
+ "sit-p079": {
+  "cat": "region",
+  "q": "Hello, I live in the Canary Islands and want to order with Express. Will delivery take the usual time?",
+  "embeddings": [
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p080": {
+  "cat": "region",
+  "q": "I'd like Next Day delivery to Spain for an order I make today. Is it possible?",
+  "embeddings": [
+   4,
+   4
+  ],
+  "BM25": [
+   57,
+   57
+  ],
+  "RRF k=60": [
+   11,
+   11
+  ]
+ },
+ "sit-p081": {
+  "cat": "multi-hop",
+  "q": "I want a power bank with 30,000 mAh and 3.7 volt cells and I plan to pay for Next Day delivery to Boston. Can that ship Next Day?",
+  "embeddings": [
+   37,
+   3
+  ],
+  "BM25": [
+   1,
+   15
+  ],
+  "RRF k=60": [
+   11,
+   5
+  ]
+ },
+ "sit-p083": {
+  "cat": "direct",
+  "q": "my kite power bank has started to swell!! can i just send it back in a normal return box? im scared of it",
+  "embeddings": [
+   10,
+   10
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   22,
+   22
+  ]
+ },
+ "sit-p084": {
+  "cat": "direct",
+  "q": "I want my Christmas gift speaker to arrive by December 24. I chose Standard shipping to Ohio. Today is November 20. Will it make it?",
+  "embeddings": [
+   2,
+   33
+  ],
+  "BM25": [
+   4,
+   5
+  ],
+  "RRF k=60": [
+   2,
+   10
+  ]
+ },
+ "sit-p085": {
+  "cat": "region",
+  "q": "I live in Anchorage and I need a gift to arrive by December 24 with the cheapest shipping. Is that doable?",
+  "embeddings": [
+   7
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "sit-p086": {
+  "cat": "region",
+  "q": "Hello, I live in Poland and I want a gift to arrive before Christmas with Express. When is the last chance to order?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   12
+  ]
+ },
+ "sit-p087": {
+  "cat": "multi-hop",
+  "q": "Hi, I'd like to get a big power bank of 150 Wh for my sister in Sweden for Christmas. Can you send that?",
+  "embeddings": [
+   5,
+   8,
+   8,
+   19
+  ],
+  "BM25": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   16,
+   21,
+   21,
+   37
+  ]
+ },
+ "sit-p089": {
+  "cat": "direct",
+  "q": "I live in Canada and I want to order a Kite Speaker Max. Do you ship here?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-p090": {
+  "cat": "multi-question",
+  "q": "I live in the UK, but a friend in Germany can receive the package. Can Kitebox ship there? And can I return it from the UK afterwards?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   5,
+   5
+  ]
+ },
+ "sit-p092": {
+  "cat": "ambiguous",
+  "q": "do you take american express? i want to pay with my amex",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-p093": {
+  "cat": "ambiguous",
+  "q": "can i pay in installments? how many payments are there and how often",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   3,
+   3
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p094": {
+  "cat": "region",
+  "q": "Hi, I'd like to pay for a 1,800 dollar order in installments. Can I do that?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-p095": {
+  "cat": "direct",
+  "q": "I have two gift cards and I want to pay the rest of a 700 dollar order in installments. Can I?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p096": {
+  "cat": "multi-question",
+  "q": "My relatives gave me six Kitebox gift cards and I want to use all of them on one order. Also can I add a promo code on top?",
+  "embeddings": [
+   23,
+   12
+  ],
+  "BM25": [
+   34,
+   1
+  ],
+  "RRF k=60": [
+   17,
+   4
+  ]
+ },
+ "sit-p097": {
+  "cat": "direct",
+  "q": "I placed an order 10 minutes ago with the wrong card!! can I swap the card?",
+  "embeddings": [
+   3,
+   1
+  ],
+  "BM25": [
+   7,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   1
+  ]
+ },
+ "sit-p098": {
+  "cat": "direct",
+  "q": "my order already shipped and I want to pay with another card instead. I also paid with SplitPay. please help",
+  "embeddings": [
+   25,
+   25,
+   1
+  ],
+  "BM25": [
+   2,
+   2,
+   15
+  ],
+  "RRF k=60": [
+   11,
+   11,
+   3
+  ]
+ },
+ "sit-p100": {
+  "cat": "region",
+  "q": "Hi, I live in the US but my card is from a European bank. Can I still order, and in which currency would I pay?",
+  "embeddings": [
+   3,
+   2,
+   2
+  ],
+  "BM25": [
+   1,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   3,
+   3
+  ]
+ },
+ "sit-p101": {
+  "cat": "region",
+  "q": "My aunt gave me a Kitebox gift card two years ago and I just found it in a drawer. I'm in the US. Did it expire?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-p102": {
+  "cat": "region",
+  "q": "Hello, I bought a gift card in Ireland on 2024-03-10 and I haven't used it yet. Will it expire, and when?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   25
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "sit-p103": {
+  "cat": "ambiguous",
+  "q": "I have an old Kitebox gift card, can it expire?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p104": {
+  "cat": "direct",
+  "q": "I bought a gift card on the US site while visiting New York, but I live in Germany. Can I use it for my German order?",
+  "embeddings": [
+   1,
+   3
+  ],
+  "BM25": [
+   13,
+   8
+  ],
+  "RRF k=60": [
+   3,
+   1
+  ]
+ },
+ "sit-p106": {
+  "cat": "arithmetic",
+  "q": "I bought a Kite Speaker Max for 149 dollars, it got here 5 days ago, and now I see it at 119. It's not a flash deal. Can I get the difference?",
+  "embeddings": [
+   16,
+   1,
+   16
+  ],
+  "BM25": [
+   12,
+   1,
+   12
+  ],
+  "RRF k=60": [
+   5,
+   1,
+   5
+  ]
+ },
+ "sit-p107": {
+  "cat": "multi-hop",
+  "q": "my Kite Tab 11 was delivered 2026-11-03, still sealed in the box, and the price dropped on 2026-11-19. I want the difference back",
+  "embeddings": [
+   9,
+   23,
+   null,
+   23
+  ],
+  "BM25": [
+   null,
+   2,
+   null,
+   2
+  ],
+  "RRF k=60": [
+   25,
+   1,
+   null,
+   1
+  ]
+ },
+ "sit-p108": {
+  "cat": "exception",
+  "q": "I bought a flash deal item with a countdown timer and a few days later the normal price went even lower. I want a price adjustment, this is annoying",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-p109": {
+  "cat": "multi-hop",
+  "q": "I bought a speaker at the normal price and a week later I saw a coupon code that makes it cheaper. Can I get a price adjustment for that price?",
+  "embeddings": [
+   4,
+   28
+  ],
+  "BM25": [
+   3,
+   null
+  ],
+  "RRF k=60": [
+   3,
+   49
+  ]
+ },
+ "sit-p110": {
+  "cat": "exception",
+  "q": "I found the Kite Book 14 for less on a big electronics chain's own website and also from a marketplace seller on that same site. Which price will Kitebox match?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   14,
+   14
+  ]
+ },
+ "sit-p111": {
+  "cat": "direct",
+  "q": "I plan to buy on November 28 and I'll ask for a price match with another store's cheaper page. Will that work?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   26
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "sit-p112": {
+  "cat": "region",
+  "q": "Hello, I found a Kite product cheaper in another store in Italy. Can Kitebox match that price?",
+  "embeddings": [
+   null,
+   9
+  ],
+  "BM25": [
+   2,
+   43
+  ],
+  "RRF k=60": [
+   10,
+   4
+  ]
+ },
+ "sit-p113": {
+  "cat": "ambiguous",
+  "q": "saw a lower price at another shop, will you match it?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p114": {
+  "cat": "direct",
+  "q": "I have two promo codes, 10 off and 20 off, can I use both on the same order? I also plan to use a gift card",
+  "embeddings": [
+   1,
+   3
+  ],
+  "BM25": [
+   3,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   2
+  ]
+ },
+ "sit-p115": {
+  "cat": "direct",
+  "q": "I have a 15 percent promo code. Can I use it to buy the yearly Kitebox Plus membership?",
+  "embeddings": [
+   23
+  ],
+  "BM25": [
+   6
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "sit-p116": {
+  "cat": "arithmetic",
+  "q": "My cart has 90 dollars of products plus 12 dollars shipping, so 102 total. I have a code for 20 dollars off 100 dollars and it won't apply. Why?",
+  "embeddings": [
+   6
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-p118": {
+  "cat": "direct",
+  "q": "I got an email confirming a 4K monitor at one tenth of its normal price! I assume the deal is locked in, right?",
+  "embeddings": [
+   null,
+   29,
+   62,
+   null,
+   1
+  ],
+  "BM25": [
+   37,
+   76,
+   3,
+   null,
+   1
+  ],
+  "RRF k=60": [
+   70,
+   14,
+   8,
+   null,
+   1
+  ]
+ },
+ "sit-p119": {
+  "cat": "direct",
+  "q": "A laptop I ordered at a mistaken price already shipped and Kitebox emailed me that it was an error. Do I have to pay the difference?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   10,
+   10
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-p120": {
+  "cat": "multi-question",
+  "q": "I want to buy 12 of the same Kite cable on my personal account for my team, and then 3 more of a Holiday Event item, twice in two orders. Any problem with that?",
+  "embeddings": [
+   1,
+   14,
+   1,
+   null
+  ],
+  "BM25": [
+   3,
+   2,
+   3,
+   37
+  ],
+  "RRF k=60": [
+   2,
+   4,
+   2,
+   66
+  ]
+ },
+ "sit-p121": {
+  "cat": "arithmetic",
+  "q": "I'm thinking about Plus. Does paying monthly for a full year cost more than paying yearly?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-p122": {
+  "cat": "exception",
+  "q": "I bought yearly Plus on 2026-11-10 and used the free Express shipping on one order. Today, 2026-11-20, I want to cancel and get my money back. Can I?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   17,
+   17
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-p123": {
+  "cat": "direct",
+  "q": "I pay 5.99 a month for Plus and now my statement shows 6.99. why? I'm on a budget",
+  "embeddings": [
+   4,
+   4,
+   4
+  ],
+  "BM25": [
+   2,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   3
+  ]
+ },
+ "sit-p124": {
+  "cat": "direct",
+  "q": "I'd like my wife to enjoy my Plus benefits when she orders from her own account. Is that possible?",
+  "embeddings": [
+   1,
+   14
+  ],
+  "BM25": [
+   1,
+   14
+  ],
+  "RRF k=60": [
+   1,
+   10
+  ]
+ },
+ "sit-p126": {
+  "cat": "arithmetic",
+  "q": "Plus member here. Last month I spent 480 dollars on products plus 20 on shipping and I have no other points. How many points do I get?",
+  "embeddings": [
+   1,
+   1,
+   11
+  ],
+  "BM25": [
+   5,
+   5,
+   null
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   27
+  ]
+ },
+ "sit-p127": {
+  "cat": "direct",
+  "q": "I got a reward on 2026-11-01. When does it expire?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   61
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "sit-p129": {
+  "cat": "direct",
+  "q": "I earned points on 2026-11-18, when do they expire? Also can I use a reward to buy a gift card?",
+  "embeddings": [
+   1,
+   2
+  ],
+  "BM25": [
+   3,
+   5
+  ],
+  "RRF k=60": [
+   1,
+   3
+  ]
+ },
+ "sit-p130": {
+  "cat": "direct",
+  "q": "Hi, I'm a student and I want to buy an Arcwell monitor with the student discount. Does that work?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   13,
+   13
+  ],
+  "RRF k=60": [
+   44,
+   44
+  ]
+ },
+ "sit-p131": {
+  "cat": "direct",
+  "q": "I have a verified student account and a 10 dollar promo code, can I use both on a Kite Book 14?",
+  "embeddings": [
+   24,
+   24
+  ],
+  "BM25": [
+   13,
+   13
+  ],
+  "RRF k=60": [
+   9,
+   9
+  ]
+ },
+ "sit-p132": {
+  "cat": "date",
+  "q": "I got verified as a student on 2025-11-15 and today there's no discount at checkout. what happened",
+  "embeddings": [
+   6,
+   4
+  ],
+  "BM25": [
+   18,
+   7
+  ],
+  "RRF k=60": [
+   9,
+   4
+  ]
+ },
+ "sit-p133": {
+  "cat": "ambiguous",
+  "q": "im 17 and in college, can i get the student discount? and how often can i use it",
+  "embeddings": [
+   2,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   3,
+   3
+  ],
+  "RRF k=60": [
+   1,
+   2,
+   2
+  ]
+ },
+ "sit-p135": {
+  "cat": "direct",
+  "q": "I'd like to trade in my old laptop for cash. How do I do that?",
+  "embeddings": [
+   4,
+   4,
+   4
+  ],
+  "BM25": [
+   3,
+   3,
+   3
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   3
+  ]
+ },
+ "sit-p136": {
+  "cat": "date",
+  "q": "I accepted a trade-in quote on 2026-11-06 and haven't shipped the device yet. Today is 2026-11-20. Is that a problem?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   3,
+   3
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p137": {
+  "cat": "multi-hop",
+  "q": "my old tablet still has a lock tied to my account and I already sent it in for trade-in. what now?",
+  "embeddings": [
+   1,
+   3
+  ],
+  "BM25": [
+   10,
+   3
+  ],
+  "RRF k=60": [
+   4,
+   2
+  ]
+ },
+ "sit-p138": {
+  "cat": "direct",
+  "q": "You received my trade-in device on Monday 2026-11-16. When should I expect the gift card?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   6,
+   6
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-p139": {
+  "cat": "date",
+  "q": "I bought a Kite Tab 11 on 2026-10-15 and now, 2026-11-20, I want to add the protection plan. Can I still?",
+  "embeddings": [
+   8,
+   8
+  ],
+  "BM25": [
+   77,
+   77
+  ],
+  "RRF k=60": [
+   8,
+   8
+  ]
+ },
+ "sit-p140": {
+  "cat": "arithmetic",
+  "q": "I dropped my 400 dollar tablet and cracked the screen. I have a Kitebox Care plan. What do I pay to get it fixed?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   65,
+   65
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-p142": {
+  "cat": "arithmetic",
+  "q": "My 1,100 dollar laptop has a Care plan. I already made two accidental damage claims in the last 12 months and I just dropped it a third time. What happens?",
+  "embeddings": [
+   4,
+   1,
+   12
+  ],
+  "BM25": [
+   2,
+   1,
+   19
+  ],
+  "RRF k=60": [
+   2,
+   1,
+   11
+  ]
+ },
+ "sit-p143": {
+  "cat": "region",
+  "q": "Hi, I live in the Netherlands and I want to protect my new laptop from drops with a Kitebox Care plan. Can I get one?",
+  "embeddings": [
+   3,
+   3
+  ],
+  "BM25": [
+   22,
+   22
+  ],
+  "RRF k=60": [
+   6,
+   6
+  ]
+ },
+ "sit-p144": {
+  "cat": "ambiguous",
+  "q": "can I buy a protection plan against accidental damage for my new tablet?",
+  "embeddings": [
+   78,
+   78,
+   11
+  ],
+  "BM25": [
+   21,
+   21,
+   9
+  ],
+  "RRF k=60": [
+   19,
+   19,
+   7
+  ]
+ },
+ "sit-p145": {
+  "cat": "multi-hop",
+  "q": "My Kite Buds 2 Pro, which I bought 18 months ago, stopped charging by themselves, no drop or damage. I have a 3-year protection plan. Who covers the repair?",
+  "embeddings": [
+   15,
+   52,
+   52
+  ],
+  "BM25": [
+   null,
+   17,
+   17
+  ],
+  "RRF k=60": [
+   37,
+   12,
+   12
+  ]
+ },
+ "sit-p146": {
+  "cat": "date",
+  "q": "I bought a Care plan on 2026-10-25 and I want to cancel it today, 2026-11-20. Do I get everything back?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   18
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-p147": {
+  "cat": "direct",
+  "q": "My laptop with a Care plan was stolen from my car. I want to make a claim.",
+  "embeddings": [
+   11
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   37
+  ]
+ },
+ "sit-p148": {
+  "cat": "direct",
+  "q": "dropped my tablet 5 weeks ago and only now thought about claiming under my Care plan. is it too late?",
+  "embeddings": [
+   10,
+   10
+  ],
+  "BM25": [
+   61,
+   61
+  ],
+  "RRF k=60": [
+   20,
+   20
+  ]
+ },
+ "sit-p150": {
+  "cat": "date",
+  "q": "My Kite Buds 2 Pro was delivered on 2025-09-15 and now the right earbud cuts out. Does the warranty still cover it?",
+  "embeddings": [
+   41,
+   41
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   79,
+   79
+  ]
+ },
+ "sit-p151": {
+  "cat": "date",
+  "q": "my Kite Watch S was delivered 2025-11-04 and the screen stopped responding. today is 2026-11-20. am I covered?",
+  "embeddings": [
+   79,
+   79
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-p152": {
+  "cat": "direct",
+  "q": "my earbuds lost half their battery life after ten months, I think that's a defect. what can I do?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   30,
+   30
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p153": {
+  "cat": "arithmetic",
+  "q": "Hi, I lost the left earbud of my Kite Buds 2 Pro and I'd like a new one. How much is it and what do I need to give you?",
+  "embeddings": [
+   13,
+   13,
+   13,
+   13
+  ],
+  "BM25": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   3,
+   3
+  ]
+ },
+ "sit-p154": {
+  "cat": "direct",
+  "q": "I lost one earbud while out running. Could you replace it under warranty please?",
+  "embeddings": [
+   4,
+   4
+  ],
+  "BM25": [
+   4,
+   4
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "sit-p155": {
+  "cat": "direct",
+  "q": "I wore my Kite Buds 2 Pro in the shower for weeks and now one earbud is dead. Can you fix it?",
+  "embeddings": [
+   75,
+   75
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-p157": {
+  "cat": "multi-hop",
+  "q": "My Arcwell monitor, which I got 3 months ago, has dead pixels. The return window is over for me. Who do I contact and what should I prepare?",
+  "embeddings": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   25,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   52,
+   null
+  ]
+ },
+ "sit-p158": {
+  "cat": "direct",
+  "q": "my kite charging cable frayed near the connector after eight months of daily use. I want a free replacement",
+  "embeddings": [
+   25,
+   6
+  ],
+  "BM25": [
+   19,
+   null
+  ],
+  "RRF k=60": [
+   7,
+   17
+  ]
+ },
+ "sit-p159": {
+  "cat": "direct",
+  "q": "My 240 watt Kite Cable C-C 2 m, delivered 2025-12-01, stopped carrying data. I assume it has 2 years of warranty like the Pro products. Does it?",
+  "embeddings": [
+   2,
+   68
+  ],
+  "BM25": [
+   1,
+   32
+  ],
+  "RRF k=60": [
+   1,
+   30
+  ]
+ },
+ "sit-p160": {
+  "cat": "multi-hop",
+  "q": "I live in Spain. My Arcwell monitor, from 20 months ago, started flickering. The manufacturer's contact is not helpful at all. What are my rights?",
+  "embeddings": [
+   66,
+   null,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   30,
+   null,
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   23,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-p161": {
+  "cat": "region",
+  "q": "I'm in Italy. My Kite Speaker Max stopped working after 8 months and I was told the Kite warranty covers it anyway. Do I have to prove the problem was already there?",
+  "embeddings": [
+   null,
+   73
+  ],
+  "BM25": [
+   1,
+   null
+  ],
+  "RRF k=60": [
+   11,
+   null
+  ]
+ },
+ "sit-p162": {
+  "cat": "direct",
+  "q": "I bought a Renewed Kite Book 14 and a Renewed monitor from another brand. How long is each covered?",
+  "embeddings": [
+   12,
+   4
+  ],
+  "BM25": [
+   77,
+   29
+  ],
+  "RRF k=60": [
+   13,
+   7
+  ]
+ },
+ "sit-p164": {
+  "cat": "arithmetic",
+  "q": "I read the safety notice about the white Kite Charge 30. The line starting with DC on the underside of my charger says 2523. Is mine affected?",
+  "embeddings": [
+   7,
+   24,
+   24
+  ],
+  "BM25": [
+   10,
+   19,
+   19
+  ],
+  "RRF k=60": [
+   6,
+   17,
+   17
+  ]
+ },
+ "sit-p165": {
+  "cat": "direct",
+  "q": "Hello, I live in Germany and the date code on my Kite Charge 30 is 2530. Do I need to stop using it?",
+  "embeddings": [
+   3,
+   13
+  ],
+  "BM25": [
+   18,
+   9
+  ],
+  "RRF k=60": [
+   7,
+   9
+  ]
+ },
+ "sit-p166": {
+  "cat": "direct",
+  "q": "I got the white Kite Charge 30 in a bundle as a gift so I have no order number. The label shows a code in the affected range. What do I do?",
+  "embeddings": [
+   12,
+   12,
+   12
+  ],
+  "BM25": [
+   3,
+   3,
+   3
+  ],
+  "RRF k=60": [
+   5,
+   5,
+   5
+  ]
+ },
+ "sit-p167": {
+  "cat": "multi-question",
+  "q": "I have an affected Kite Charge 30 and I'd rather get my money back. Also, does contacting you about the recall void my warranty?",
+  "embeddings": [
+   2,
+   2,
+   2
+  ],
+  "BM25": [
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p168": {
+  "cat": "multi-hop",
+  "q": "I have an affected Kite Charge 30 and I'd like to recycle it through the free recycling program instead of mailing it back with a replacement label. Is that ok?",
+  "embeddings": [
+   1,
+   4,
+   4
+  ],
+  "BM25": [
+   6,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   1,
+   1
+  ]
+ },
+ "sit-p170": {
+  "cat": "direct",
+  "q": "my Kite power bank got really hot charging overnight and the case is a bit swollen. do I have to try the usual fixes first or can I go straight to a warranty claim?",
+  "embeddings": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   12,
+   23,
+   23,
+   23,
+   11
+  ],
+  "RRF k=60": [
+   29,
+   45,
+   45,
+   45,
+   27
+  ]
+ },
+ "sit-p171": {
+  "cat": "multi-question",
+  "q": "I typed my password wrong 5 times and now I'm locked out. How long does the lock last? And does the reset email link stay valid?",
+  "embeddings": [
+   3,
+   3,
+   4
+  ],
+  "BM25": [
+   4,
+   4,
+   7
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   4
+  ]
+ },
+ "sit-p172": {
+  "cat": "direct",
+  "q": "I lost my phone and with it my authenticator app and my text messages, so I can't pass two-step verification. Can you switch it off for me right now in this chat?",
+  "embeddings": [
+   3,
+   1
+  ],
+  "BM25": [
+   5,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   1
+  ]
+ },
+ "sit-p173": {
+  "cat": "multi-hop",
+  "q": "I got a password reset email I didn't ask for, and then an email about an order I never placed. It hasn't shipped. What's going on?",
+  "embeddings": [
+   6,
+   9,
+   9,
+   9,
+   9,
+   8
+  ],
+  "BM25": [
+   null,
+   9,
+   9,
+   9,
+   9,
+   null
+  ],
+  "RRF k=60": [
+   39,
+   3,
+   3,
+   3,
+   3,
+   42
+  ]
+ },
+ "sit-p174": {
+  "cat": "direct",
+  "q": "got a text saying my package is held and I have to pay a small fee through a link to get it delivered. is this real?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p175": {
+  "cat": "multi-question",
+  "q": "I want to delete my account today (2026-11-20). I have a pending warranty claim. When will everything be gone, and will my purchase records be wiped too?",
+  "embeddings": [
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p176": {
+  "cat": "ambiguous",
+  "q": "I want a copy of all the data Kitebox has about me. How long does that take?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   3
+  ]
+ },
+ "sit-p177": {
+  "cat": "multi-question",
+  "q": "I chatted with your support bot. How long is my conversation stored, and is it used to train the bot?",
+  "embeddings": [
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   79,
+   79,
+   79
+  ],
+  "RRF k=60": [
+   6,
+   6,
+   6
+  ]
+ },
+ "sit-p178": {
+  "cat": "direct",
+  "q": "I have a Kite Cam Indoor 2K in my living room. When I call for help, can Kitebox staff watch the live video or my clips? That worries me.",
+  "embeddings": [
+   1,
+   1,
+   40,
+   40
+  ],
+  "BM25": [
+   5,
+   5,
+   30,
+   30
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   31,
+   31
+  ]
+ },
+ "sit-p179": {
+  "cat": "multi-hop",
+  "q": "I cancelled my Kite Cloud plan and I expect my camera clips to disappear immediately. Also, what happens to them if I delete my Kitebox account?",
+  "embeddings": [
+   7,
+   3,
+   3
+  ],
+  "BM25": [
+   4,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   5,
+   2,
+   2
+  ]
+ },
+ "sit-p180": {
+  "cat": "region",
+  "q": "Bonjour. I live in France and I want to phone a person about my order on a Sunday. Is that possible?",
+  "embeddings": [
+   1,
+   4,
+   2
+  ],
+  "BM25": [
+   null,
+   null,
+   36
+  ],
+  "RRF k=60": [
+   10,
+   14,
+   4
+  ]
+ },
+ "sit-p181": {
+  "cat": "region",
+  "q": "I live in Ohio and I want to talk to someone on the phone at 9 p.m. Eastern on a Saturday. Can I?",
+  "embeddings": [
+   2,
+   1
+  ],
+  "BM25": [
+   null,
+   1
+  ],
+  "RRF k=60": [
+   13,
+   1
+  ]
+ },
+ "sit-p182": {
+  "cat": "ambiguous",
+  "q": "how do I call Kitebox on the phone about a problem",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-p183": {
+  "cat": "direct",
+  "q": "I'm really unhappy with how chat support handled my problem. I want to complain to someone senior.",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   3,
+   3
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p184": {
+  "cat": "direct",
+  "q": "I can't make phone calls because I'm deaf. I need help from a real person about a delivery problem. How do I do that?",
+  "embeddings": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p185": {
+  "cat": "direct",
+  "q": "I have an old router from another brand and some chargers I want to get rid of. Does Kitebox take them, and do I get any credit?",
+  "embeddings": [
+   1,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   5,
+   9,
+   9,
+   9
+  ],
+  "RRF k=60": [
+   2,
+   16,
+   16,
+   16
+  ]
+ },
+ "sit-p188": {
+  "cat": "arithmetic",
+  "q": "Hi, my business account wants 12 of the same 20 dollar Kite cable in one order. What's the discount and the final price?",
+  "embeddings": [
+   14,
+   14
+  ],
+  "BM25": [
+   3,
+   3
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p189": {
+  "cat": "direct",
+  "q": "I buy 5 chargers and 4 cables for my company and I have a promo code. I expect a bulk discount for 9 items, right?",
+  "embeddings": [
+   5,
+   2,
+   5
+  ],
+  "BM25": [
+   1,
+   3,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   1,
+   3
+  ]
+ },
+ "sit-p190": {
+  "cat": "date",
+  "q": "I got a quote for my company on 2026-11-04 and I'm trying to order on 2026-11-20. Is it still good?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   38,
+   38
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "sit-p191": {
+  "cat": "direct",
+  "q": "Hello, my charity has a tax exemption certificate and I want to buy tablets without tax from my personal account. Can I?",
+  "embeddings": [
+   4,
+   4,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   4
+  ],
+  "RRF k=60": [
+   2,
+   2,
+   1
+  ]
+ },
+ "sit-p192": {
+  "cat": "date",
+  "q": "I received my order on 2026-10-25 and the invoice shows my name instead of my company. Can I correct it today, 2026-11-20?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-p193": {
+  "cat": "region",
+  "q": "Hallo, I live in Germany and I want my VAT number and company name on the invoice of a monitor I bought. How?",
+  "embeddings": [
+   1,
+   4
+  ],
+  "BM25": [
+   2,
+   3
+  ],
+  "RRF k=60": [
+   1,
+   4
+  ]
+ },
+ "sit-p194": {
+  "cat": "direct",
+  "q": "I made my first purchase on 2026-10-25 and I want to opt out of the arbitration and class-action rules in the terms. It's 2026-11-20. Am I still in time?",
+  "embeddings": [
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-p195": {
+  "cat": "region",
+  "q": "I live in Poland and I have a dispute with Kitebox. Where can I sue, and am I bound to arbitration?",
+  "embeddings": [
+   10,
+   10
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "sit-x001": {
+  "cat": "stale",
+  "q": "Hello. My Kite Book 14 was delivered 18 days ago. I took it out of the box and used it for a bit but I don't like it. Can I send it back for my money?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "sit-x002": {
+  "cat": "stale",
+  "q": "I have the yearly Plus membership. I bought a Kite Tab 11, it arrived 25 days ago and I've used it a lot. Plus gives 60 days on everything as far as I know, so I'd like to return it now.",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-x003": {
+  "cat": "stale",
+  "q": "Hello, I live in the Netherlands. I bought a Kite Tab 11, opened and used it, it was delivered 20 days ago. It doesn't fit how I work and I'd like to send it back. Is that possible?",
+  "embeddings": [
+   25,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   46,
+   null,
+   null
+  ]
+ },
+ "sit-x004": {
+  "cat": "stale",
+  "q": "Hello, I live in Spain. My Kite Book 14 laptop come 10 days ago and I already start to use it. Can I still send it back? And do you take any fee because the laptop is used?",
+  "embeddings": [
+   16,
+   16,
+   null
+  ],
+  "BM25": [
+   78,
+   78,
+   null
+  ],
+  "RRF k=60": [
+   9,
+   9,
+   null
+  ]
+ },
+ "sit-x005": {
+  "cat": "stale",
+  "q": "I'm sending back an unopened Kite Speaker Max in the US because the sound isn't what I hoped for. How much gets taken off my refund for the postage? A coworker said about six dollars.",
+  "embeddings": [
+   null,
+   5,
+   5
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   19,
+   19
+  ]
+ },
+ "sit-x006": {
+  "cat": "stale",
+  "q": "us here. whats the monthly price for plus if i dont do the yearly one",
+  "embeddings": [
+   5,
+   2
+  ],
+  "BM25": [
+   2,
+   4
+  ],
+  "RRF k=60": [
+   3,
+   2
+  ]
+ },
+ "sit-x007": {
+  "cat": "stale",
+  "q": "I live in Belgium and want to try the monthly Plus membership. How many euros is it each month?",
+  "embeddings": [
+   6,
+   1
+  ],
+  "BM25": [
+   21,
+   1
+  ],
+  "RRF k=60": [
+   11,
+   1
+  ]
+ },
+ "sit-x008": {
+  "cat": "stale",
+  "q": "Ciao! I want to buy a 300 euro product and pay it off in parts instead of all at once. A friend told me this option doesn't exist for people in Europe. Is it true?",
+  "embeddings": [
+   6,
+   1
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   13,
+   4
+  ]
+ },
+ "sit-x009": {
+  "cat": "stale",
+  "q": "Hi, I live in Germany and I'm going to buy a Kite Book 14 Pro and want to pay in installments. How many payments would there be, how far apart, and when does the first one come out?",
+  "embeddings": [
+   49,
+   49,
+   49,
+   2
+  ],
+  "BM25": [
+   5,
+   5,
+   5,
+   null
+  ],
+  "RRF k=60": [
+   6,
+   6,
+   6,
+   16
+  ]
+ },
+ "sit-x010": {
+  "cat": "stale",
+  "q": "I bought a Kite Tab 11 with 128 GB but want the 256 GB one instead, and I started a swap online. Is the new one sent right away or only after you get the old one back?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-x011": {
+  "cat": "stale",
+  "q": "im in france, swapping my black Kite Speaker Max for the other color. I post the old one back tomorrow. how long until the new speaker is shipped?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   69,
+   69
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-x012": {
+  "cat": "stale",
+  "q": "I have 30 dollars of cables in my cart, I'm in the US. Is postage free or not?",
+  "embeddings": [
+   6,
+   1
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   15,
+   8
+  ]
+ },
+ "sit-x013": {
+  "cat": "stale",
+  "q": "I have 38 dollars of stuff in my cart in the US and a coupon that takes 5 off. An older help page said a lower number so I'm sure shipping will be free. Is it?",
+  "embeddings": [
+   1,
+   8,
+   8
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   9,
+   23,
+   23
+  ]
+ },
+ "sit-x014": {
+  "cat": "stale",
+  "q": "Hello. I live in Austria and I have 38 euros of items in my basket. Does the delivery cost something?",
+  "embeddings": [
+   49,
+   4
+  ],
+  "BM25": [
+   null,
+   45
+  ],
+  "RRF k=60": [
+   null,
+   3
+  ]
+ },
+ "sit-x015": {
+  "cat": "stale",
+  "q": "Hi, I live in Ireland and I want a present to arrive before Christmas. My basket is 36 euros. Is postage free, and what is the last day to order with the cheap shipping?",
+  "embeddings": [
+   10,
+   2,
+   5
+  ],
+  "BM25": [
+   null,
+   59,
+   78
+  ],
+  "RRF k=60": [
+   33,
+   8,
+   10
+  ]
+ },
+ "sit-x016": {
+  "cat": "stale",
+  "q": "I'm giving a Kite Book 14 laptop as a Christmas present and I expect it to be delivered on December 3. I hope the holiday return rule means it can be sent back until the end of January even if it's opened. Is that right?",
+  "embeddings": [
+   null,
+   null,
+   36
+  ],
+  "BM25": [
+   21,
+   21,
+   79
+  ],
+  "RRF k=60": [
+   36,
+   36,
+   17
+  ]
+ },
+ "sit-x017": {
+  "cat": "stale",
+  "q": "A Kite Speaker Max arrived on November 12 as an early present. I saw a help page saying holiday gifts can be returned until the end of January 2026, so what's the real last day?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "sit-x018": {
+  "cat": "stale",
+  "q": "I live in Pennsylvania and want to order a gift with the normal, cheaper delivery so it's there by Christmas Eve. What's the last day to order?",
+  "embeddings": [
+   10,
+   2
+  ],
+  "BM25": [
+   null,
+   5
+  ],
+  "RRF k=60": [
+   26,
+   2
+  ]
+ },
+ "sit-x019": {
+  "cat": "stale",
+  "q": "I pay for the membership and want to use the faster free delivery for a present. Until what date and time can I still order for Christmas Eve?",
+  "embeddings": [
+   11,
+   14
+  ],
+  "BM25": [
+   null,
+   1
+  ],
+  "RRF k=60": [
+   26,
+   1
+  ]
+ },
+ "sit-x020": {
+  "cat": "stale",
+  "q": "Hello, I live in Poland. I want to order presents with the normal postage. What is the last order day so it all arrives before Christmas Eve?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   45
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "sit-x021": {
+  "cat": "stale",
+  "q": "Hi, I live in the Netherlands and want the fast delivery option for a Christmas present. Until which day and which hour can I place the order?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   23
+  ]
+ },
+ "sit-x022": {
+  "cat": "stale",
+  "q": "I live in Anchorage, Alaska, and I'd like a gift to be there before Christmas. What's the last day to order? I know shipping here is always late",
+  "embeddings": [
+   11,
+   33
+  ],
+  "BM25": [
+   26,
+   46
+  ],
+  "RRF k=60": [
+   7,
+   17
+  ]
+ },
+ "sit-x023": {
+  "cat": "stale",
+  "q": "Hello, I live on Tenerife in the Canary Islands and I want a present to arrive before Christmas. What is the last day to order?",
+  "embeddings": [
+   8,
+   6
+  ],
+  "BM25": [
+   40,
+   3
+  ],
+  "RRF k=60": [
+   9,
+   2
+  ]
+ },
+ "sit-x024": {
+  "cat": "stale",
+  "q": "Hi, I live in Sweden and I'll spend about 400 euros on Christmas presents. I'd like to pay in several smaller payments. Is that possible and how would it work?",
+  "embeddings": [
+   1,
+   1,
+   9,
+   1
+  ],
+  "BM25": [
+   33,
+   33,
+   null,
+   33
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   30,
+   3
+  ]
+ },
+ "sit-x025": {
+  "cat": "stale",
+  "q": "I bought a Kite Tab 11 (128 GB, $349) in the US, opened and tried it, it was delivered 12 days ago and I want to send it back because it's too big. Is that still allowed, and about how much money would I get back, ignoring sales tax?",
+  "embeddings": [
+   76,
+   76,
+   24
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   47
+  ]
+ },
+ "sit-x026": {
+  "cat": "community",
+  "q": "someone on the community forum said the return postage in the US is $5.95 and comes out of the refund. I'm sending back an unopened speaker because I changed my mind. What's the right amount?",
+  "embeddings": [
+   11,
+   2
+  ],
+  "BM25": [
+   9,
+   58
+  ],
+  "RRF k=60": [
+   5,
+   9
+  ]
+ },
+ "sit-x027": {
+  "cat": "community",
+  "q": "I opened a pair of Kite earbuds in the US. No problem with them, they just feel uncomfortable. A forum comment said earbuds can be returned within 30 days even when opened. I want to return them, ok?",
+  "embeddings": [
+   7,
+   7
+  ],
+  "BM25": [
+   10,
+   10
+  ],
+  "RRF k=60": [
+   9,
+   9
+  ]
+ },
+ "sit-x028": {
+  "cat": "community",
+  "q": "I got a Kite Tab 11 20 days ago, opened and used. I read on the forum that the short window is only for tablets that have been turned on and activated, so I think the full 30 days still applies to me. I want to send it back.",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   16,
+   20,
+   20
+  ],
+  "RRF k=60": [
+   31,
+   38,
+   38
+  ]
+ },
+ "sit-x029": {
+  "cat": "community",
+  "q": "I LIVE IN GERMANY AND I'M ABOUT TO SEND BACK AN OPENED TABLET. SOMEONE ON THE FORUM SAID THEY WERE CHARGED 52 EUROS AS A FEE FOR OPENING IT. WILL THAT FEE BE TAKEN FROM MY MONEY TOO?",
+  "embeddings": [
+   51,
+   null,
+   23
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   48
+  ]
+ },
+ "sit-x030": {
+  "cat": "community",
+  "q": "I ordered a speaker 36 days ago and it was delivered 21 days ago. A forum comment said the time to return counts from the day you order. Is it already too late?",
+  "embeddings": [
+   12,
+   31,
+   31
+  ],
+  "BM25": [
+   27,
+   15,
+   15
+  ],
+  "RRF k=60": [
+   7,
+   9,
+   9
+  ]
+ },
+ "sit-x031": {
+  "cat": "community",
+  "q": "I bought a bundle with a speaker and a charger together and I only want to send back the charger. A forum member said that works and that the charger is refunded at its normal separate price. Is that right?",
+  "embeddings": [
+   79
+  ],
+  "BM25": [
+   14
+  ],
+  "RRF k=60": [
+   12
+  ]
+ },
+ "sit-x032": {
+  "cat": "community",
+  "q": "I placed an order three hours ago by mistake. A forum member says you can cancel until the delivery company picks the parcel up, so I have a day or two. I want to cancel it now!",
+  "embeddings": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   7,
+   7,
+   7,
+   7
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   3,
+   3
+  ]
+ },
+ "sit-x033": {
+  "cat": "community",
+  "q": "Hello, I live in Portugal and I want to buy the accident protection plan for a new tablet. I read on the forum that it's sold in the EU too, through the account within 30 days. Is that so?",
+  "embeddings": [
+   3,
+   3
+  ],
+  "BM25": [
+   34,
+   34
+  ],
+  "RRF k=60": [
+   6,
+   6
+  ]
+ },
+ "sit-x034": {
+  "cat": "community",
+  "q": "I have three white Kite Charge 30 chargers. I heard on the forum that every one ever sold is recalled and all must be thrown away. One of them has 2603 on the underside label. Is that one affected?",
+  "embeddings": [
+   9,
+   9
+  ],
+  "BM25": [
+   3,
+   3
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-x035": {
+  "cat": "community",
+  "q": "I have a Kite Charge 65 Duo with two ports that charges my laptop. Someone on the forum said it's part of the charger recall and I can ask for a free one. Should I stop using it?",
+  "embeddings": [
+   29,
+   39
+  ],
+  "BM25": [
+   19,
+   58
+  ],
+  "RRF k=60": [
+   15,
+   26
+  ]
+ },
+ "sit-x036": {
+  "cat": "community",
+  "q": "I'm in the US and I found a Kitebox gift card from 14 months ago in a drawer. A forum post says these cards run out after a year so I assume it's dead. Can I still use it?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   61
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "sit-x037": {
+  "cat": "community",
+  "q": "A big gift arrived on November 18. A forum member said the holiday return period for gifts ends January 15. What's the actual last day to return it?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "sit-x038": {
+  "cat": "community",
+  "q": "I'm thinking about a Kite Book 14 sold as renewed. I read on the forum that the guarantee on these used-and-checked Kite items is only 90 days. How long is the guarantee really?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   33,
+   33
+  ],
+  "RRF k=60": [
+   64,
+   64
+  ]
+ },
+ "sit-x039": {
+  "cat": "community",
+  "q": "I typed the wrong password five times and now I can't sign in. A forum member said you're locked for 24 hours. I need to get in sooner. How long does it really take?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   10,
+   10
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "sit-x040": {
+  "cat": "community",
+  "q": "I asked for a new password email and only opened it after a few hours. The link doesn't work. A forum post said the link lasts a whole day, so I think something else is wrong.",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   10,
+   10
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "sit-x041": {
+  "cat": "community",
+  "q": "I pay for the yearly membership. A forum member said you can pick the fastest next-day delivery at checkout for free as a member. Is the next-day option free for me?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-x042": {
+  "cat": "community",
+  "q": "I get all my mail at a PO box and I want the quicker, paid delivery for a monitor stand. A forum post says choosing a different delivery company makes the faster option show up for PO boxes. Is that true?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   35
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-x043": {
+  "cat": "community",
+  "q": "I live in Honolulu and want the faster 1-3 day delivery. A forum comment said Hawaii gets it like everyone else since it's part of the US. Can I?",
+  "embeddings": [
+   7,
+   7
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   24,
+   24
+  ]
+ },
+ "sit-x044": {
+  "cat": "community",
+  "q": "I want to buy the biggest Kite power bank, the one the size of a brick, and have it in 2 days. A forum post says you can ask in the chat for the fast delivery to be added by hand even for the big batteries. Can you do that?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-x045": {
+  "cat": "community",
+  "q": "My speaker, bought in the US, dropped in price 20 days after it was delivered. A forum member said the price difference is refunded for 30 days, same as for returns. I want the difference back.",
+  "embeddings": [
+   6,
+   1,
+   1
+  ],
+  "BM25": [
+   23,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   4,
+   1,
+   1
+  ]
+ },
+ "sit-x046": {
+  "cat": "community",
+  "q": "I plan to order a monitor on November 28, during your big holiday sale, and I see it cheaper on another big retailer's own website. A forum member said price matching still works that week if you send the link in chat. I want a match.",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-x047": {
+  "cat": "community",
+  "q": "I'm considering the Kite Buds 2 Pro. A forum comment said Pro models only have the same one-year guarantee as other Kite products. How long is the guarantee on the Pro model?",
+  "embeddings": [
+   2,
+   5
+  ],
+  "BM25": [
+   10,
+   4
+  ],
+  "RRF k=60": [
+   2,
+   1
+  ]
+ },
+ "sit-x048": {
+  "cat": "community",
+  "q": "I sent a pair of speakers back and paid by credit card. A forum comment said every refund is back on the card within a day of the warehouse scanning it. It's been 3 days and nothing shows up. Did something go wrong?",
+  "embeddings": [
+   7,
+   7,
+   2
+  ],
+  "BM25": [
+   3,
+   3,
+   27
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   5
+  ]
+ },
+ "sit-x049": {
+  "cat": "community",
+  "q": "I had a five dollar reward in my account and now it's gone from checkout. It was created about two months ago. A forum post said such rewards never run out so this must be a bug. is it?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-x050": {
+  "cat": "community",
+  "q": "I have a $100 Kitebox gift card and I want to put it on a $600 laptop order and pay the rest in four parts. A forum member said that works if the gift card is applied first. True?",
+  "embeddings": [
+   4,
+   4,
+   4
+  ],
+  "BM25": [
+   7,
+   7,
+   7
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   3
+  ]
+ },
+ "sit-x051": {
+  "cat": "community",
+  "q": "I'm a verified student and I have a coupon from a newsletter. A forum comment said both can be used together for 25 percent off. Does that work?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   37,
+   37
+  ],
+  "RRF k=60": [
+   7,
+   7
+  ]
+ },
+ "sit-x052": {
+  "cat": "community",
+  "q": "I returned a laptop that cost $899 plus sales tax. A forum comment said the tax is never given back, only the sticker price, because it was already sent to the state. Is the tax part of my money back or not?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-x053": {
+  "cat": "community",
+  "q": "Hello, I want to sell my old Kite Book to the company. A forum post said you pay by bank transfer within a week if I give my IBAN in the form. How does it work and when does the money arrive?",
+  "embeddings": [
+   35,
+   35,
+   35
+  ],
+  "BM25": [
+   74,
+   74,
+   74
+  ],
+  "RRF k=60": [
+   5,
+   5,
+   5
+  ]
+ },
+ "sit-x054": {
+  "cat": "community",
+  "q": "I have a welcome coupon and a newsletter coupon. A forum member said both work if one is entered at the start and the other at the payment step. I want to use both on one order.",
+  "embeddings": [
+   4,
+   4
+  ],
+  "BM25": [
+   52,
+   52
+  ],
+  "RRF k=60": [
+   9,
+   9
+  ]
+ },
+ "sit-x055": {
+  "cat": "community",
+  "q": "Hi, I live in Finland and I want a normal-speed order to arrive for Christmas. A forum thread from last year said the last order day is December 12, so I planned to follow the same date this year. Is that right?",
+  "embeddings": [
+   6,
+   6
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   22,
+   22
+  ]
+ },
+ "sit-x056": {
+  "cat": "community",
+  "q": "I'm swapping a Kite Tab 11 for another color. A forum member said you only send the new one after the old one gets to the warehouse, about a week. How long will the swap take?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   50,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-t001": {
+  "cat": "multi-hop",
+  "q": "two laptops on your site look almost identical, the Kite Book 14 and the one with Pro on the end. I want the one that charges faster from the wall and stays under guarantee longer. which one?",
+  "embeddings": [
+   5,
+   null,
+   5
+  ],
+  "BM25": [
+   4,
+   null,
+   4
+  ],
+  "RRF k=60": [
+   3,
+   null,
+   3
+  ]
+ },
+ "sit-t002": {
+  "cat": "direct",
+  "q": "how much memory and storage do i actually get if i pick the Pro laptop instead of the normal kite book 14? broke student here so need to know",
+  "embeddings": [
+   7,
+   18
+  ],
+  "BM25": [
+   7,
+   14
+  ],
+  "RRF k=60": [
+   6,
+   8
+  ]
+ },
+ "sit-t003": {
+  "cat": "direct",
+  "q": "If I order the Kite Book 14 will there be a charger in the box or do I have to buy one on top? first laptop I'm buying",
+  "embeddings": [
+   20
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   42
+  ]
+ },
+ "sit-t004": {
+  "cat": "direct",
+  "q": "Hi, what do I get in the package with the Kite Book 14 Pro? I need to know if I have to buy a power adapter separately. Its for work",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   58
+  ],
+  "RRF k=60": [
+   7
+  ]
+ },
+ "sit-t005": {
+  "cat": "direct",
+  "q": "which kite earbuds cancel outside noise AND can sit on a wireless charging pad? the cheap ones or the pro ones",
+  "embeddings": [
+   31,
+   76
+  ],
+  "BM25": [
+   7,
+   null
+  ],
+  "RRF k=60": [
+   14,
+   null
+  ]
+ },
+ "sit-t006": {
+  "cat": "direct",
+  "q": "I have the Kite Buds Sport from last year and now I see theres a Sport 2. I want to listen on my phone and my laptop at the same time without re-pairing every time. does the new one do that and the old one not?",
+  "embeddings": [
+   44,
+   null,
+   1
+  ],
+  "BM25": [
+   null,
+   null,
+   10
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   3
+  ]
+ },
+ "sit-t007": {
+  "cat": "direct",
+  "q": "I left the charging case of my Kite Buds Sport 2 on a bus, brilliant. Where do I order just the case?",
+  "embeddings": [
+   26,
+   16
+  ],
+  "BM25": [
+   7,
+   3
+  ],
+  "RRF k=60": [
+   4,
+   3
+  ]
+ },
+ "sit-t008": {
+  "cat": "direct",
+  "q": "Sorry, this is embarrassing. The right earbud of my Kite Buds 2 Pro fell down a drain. Can I buy just one replacement and what would it cost?",
+  "embeddings": [
+   7,
+   21,
+   7
+  ],
+  "BM25": [
+   4,
+   33,
+   4
+  ],
+  "RRF k=60": [
+   3,
+   9,
+   3
+  ]
+ },
+ "sit-t009": {
+  "cat": "direct",
+  "q": "Dropped my Kite Buds 2 on the train. The case is gone but I still have both earbuds. How much is a new case?",
+  "embeddings": [
+   2,
+   27
+  ],
+  "BM25": [
+   37,
+   null
+  ],
+  "RRF k=60": [
+   6,
+   60
+  ]
+ },
+ "sit-t010": {
+  "cat": "direct",
+  "q": "I need a new case for my pro 2 buds, I thought I'd grab the cheap case since they look the same. Will the 49 dollar one work?",
+  "embeddings": [
+   15,
+   1,
+   4,
+   3
+  ],
+  "BM25": [
+   null,
+   7,
+   35,
+   68
+  ],
+  "RRF k=60": [
+   42,
+   1,
+   6,
+   10
+  ]
+ },
+ "sit-t011": {
+  "cat": "direct",
+  "q": "can i put my kite buds 2 case on a wireless charging pad like my friend does with hers?",
+  "embeddings": [
+   13,
+   4
+  ],
+  "BM25": [
+   5,
+   32
+  ],
+  "RRF k=60": [
+   5,
+   12
+  ]
+ },
+ "sit-t012": {
+  "cat": "arithmetic",
+  "q": "I put my phone on the Kite MagPad 15 but it charges really slowly. I'm using an old 10 watt wall plug. Why is that and what do I need?",
+  "embeddings": [
+   6,
+   1
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   19,
+   13
+  ]
+ },
+ "sit-t013": {
+  "cat": "direct",
+  "q": "you sell that wireless charger that stands up at an angle, the stand one. what size wall charger do I need to get the fastest speed and how fast is that?",
+  "embeddings": [
+   2,
+   6
+  ],
+  "BM25": [
+   1,
+   38
+  ],
+  "RRF k=60": [
+   1,
+   8
+  ]
+ },
+ "sit-t014": {
+  "cat": "direct",
+  "q": "Will the Kite MagPad Duo charge my Kite Watch S as well as my phone and earbuds?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t015": {
+  "cat": "arithmetic",
+  "q": "I'm buying the Kite Charge 65 for my laptop and my phone together. I thought 65 meant 65 watts on both plugs. I think mine is the one with two sockets. How much does the laptop really get when the phone is plugged in too?",
+  "embeddings": [
+   4,
+   4,
+   13
+  ],
+  "BM25": [
+   4,
+   4,
+   44
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   11
+  ]
+ },
+ "sit-t016": {
+  "cat": "arithmetic",
+  "q": "On my Kite Charge 100 Quad I plug the Kite Book 14 Pro into the first USB-C port and my phone into the third one. How many watts does the laptop get?",
+  "embeddings": [
+   13,
+   13
+  ],
+  "BM25": [
+   17,
+   17
+  ],
+  "RRF k=60": [
+   14,
+   14
+  ]
+ },
+ "sit-t017": {
+  "cat": "arithmetic",
+  "q": "I use a thin 60 W cable on my Kite Charge 100 Quad for my Pro laptop and it never gets to the speed on the box. Is the charger faulty??",
+  "embeddings": [
+   8,
+   12
+  ],
+  "BM25": [
+   5,
+   27
+  ],
+  "RRF k=60": [
+   4,
+   18
+  ]
+ },
+ "sit-t018": {
+  "cat": "multi-hop",
+  "q": "Which cable do I need for the Kite Charge 140 Trio? Is the cheap 1 m 60 W cable ok?",
+  "embeddings": [
+   3,
+   1,
+   18
+  ],
+  "BM25": [
+   2,
+   1,
+   6
+  ],
+  "RRF k=60": [
+   2,
+   1,
+   7
+  ]
+ },
+ "sit-t019": {
+  "cat": "troubleshooting",
+  "q": "My 2 TB Torvik drive is really slow with the 1 metre Kite cable that says 240 W on it. I thought the strongest cable would be the fastest!",
+  "embeddings": [
+   10,
+   10,
+   10
+  ],
+  "BM25": [
+   3,
+   3,
+   3
+  ],
+  "RRF k=60": [
+   2,
+   2,
+   2
+  ]
+ },
+ "sit-t020": {
+  "cat": "direct",
+  "q": "I plugged the USB-C to HDMI cable from Kitebox into my laptop to run a TV but my laptop isn't charging through it. Is it broken?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t021": {
+  "cat": "multi-hop",
+  "q": "I want a big power bank and I need it by next-day shipping. The 30K and the 27K Pro both look big. Which one can I get with the fastest shipping?",
+  "embeddings": [
+   1,
+   6
+  ],
+  "BM25": [
+   12,
+   2
+  ],
+  "RRF k=60": [
+   4,
+   1
+  ]
+ },
+ "sit-t022": {
+  "cat": "arithmetic",
+  "q": "I'm going to buy the biggest power bank Kite makes, the 40,000 one. How many watt-hours is it and can I just take it on the plane?",
+  "embeddings": [
+   2,
+   6
+  ],
+  "BM25": [
+   77,
+   1
+  ],
+  "RRF k=60": [
+   12,
+   1
+  ]
+ },
+ "sit-t023": {
+  "cat": "direct",
+  "q": "My Kite Bank 10K is plugged into the wall charging and I also plugged my phone into it at the same time. The phone doesnt charge. Is it broken?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-t024": {
+  "cat": "direct",
+  "q": "is the Kite Bank 5K Mini the same as the Mag 5K? I want one that sticks to the back of my phone",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t025": {
+  "cat": "direct",
+  "q": "whats the real difference between the Kite Bank 20K and the 20K Pro? Both are 20,000 so why pay 20 dollars more?",
+  "embeddings": [
+   1,
+   20
+  ],
+  "BM25": [
+   1,
+   38
+  ],
+  "RRF k=60": [
+   1,
+   18
+  ]
+ },
+ "sit-t026": {
+  "cat": "arithmetic",
+  "q": "How long will my empty Kite Bank 20K take to fill up with a 30 W charger?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   6
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-t027": {
+  "cat": "troubleshooting",
+  "q": "my power bank keeps cutting out when I charge my earbuds case. works fine with my phone. why?",
+  "embeddings": [
+   1,
+   1,
+   2
+  ],
+  "BM25": [
+   16,
+   16,
+   null
+  ],
+  "RRF k=60": [
+   2,
+   2,
+   26
+  ]
+ },
+ "sit-t028": {
+  "cat": "troubleshooting",
+  "q": "All four lights on my Kite power bank blink twice and then everything goes dark when I plug my laptop in. What does that mean?",
+  "embeddings": [
+   2,
+   6,
+   6
+  ],
+  "BM25": [
+   2,
+   6,
+   6
+  ],
+  "RRF k=60": [
+   2,
+   3,
+   3
+  ]
+ },
+ "sit-t029": {
+  "cat": "troubleshooting",
+  "q": "the four lights on my power bank are all flashing together and it wont charge anything. I left it in the car in the sun. what do I do",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t030": {
+  "cat": "troubleshooting",
+  "q": "my kite power bank is totally dead, I press the button and nothing happens. how do I reset it?",
+  "embeddings": [
+   2,
+   60
+  ],
+  "BM25": [
+   9,
+   7
+  ],
+  "RRF k=60": [
+   2,
+   14
+  ]
+ },
+ "sit-t031": {
+  "cat": "multi-hop",
+  "q": "I use my Kite Bank 20K Pro for my Kite Book 14 Pro and it charges way slower than at home with the wall charger and sometimes barely gains anything while I work. Is it defective?",
+  "embeddings": [
+   3,
+   null,
+   38,
+   3
+  ],
+  "BM25": [
+   1,
+   null,
+   null,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   null,
+   68,
+   2
+  ]
+ },
+ "sit-t032": {
+  "cat": "identifier",
+  "q": "The Kite Home app shows E03 when I try to add my new smart plug. My router only has one wifi name. What do I do?",
+  "embeddings": [
+   4,
+   16,
+   49,
+   23
+  ],
+  "BM25": [
+   5,
+   null,
+   6,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   42,
+   15,
+   9
+  ]
+ },
+ "sit-t033": {
+  "cat": "identifier",
+  "q": "I bought a Kite Plug from my neighbour and the app says E06 when I try to add it. what does that mean?",
+  "embeddings": [
+   58,
+   57
+  ],
+  "BM25": [
+   4,
+   17
+  ],
+  "RRF k=60": [
+   5,
+   9
+  ]
+ },
+ "sit-t034": {
+  "cat": "arithmetic",
+  "q": "my Kite Plug switched itself off and the app shows E07. I had a 2000 watt space heater plugged into it. I'm in the US. what's wrong",
+  "embeddings": [
+   25,
+   1,
+   1
+  ],
+  "BM25": [
+   7,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   8,
+   1,
+   1
+  ]
+ },
+ "sit-t035": {
+  "cat": "arithmetic",
+  "q": "Hi, I live in Germany. Can I use a 2200 watt kettle with the Kite Plug without problems?",
+  "embeddings": [
+   3,
+   4
+  ],
+  "BM25": [
+   35,
+   null
+  ],
+  "RRF k=60": [
+   1,
+   12
+  ]
+ },
+ "sit-t036": {
+  "cat": "direct",
+  "q": "how do I factory reset my Kite Plug?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t037": {
+  "cat": "direct",
+  "q": "my colour bulb has no button and no reset hole. how do I wipe it so I can start the setup again?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t038": {
+  "cat": "direct",
+  "q": "I changed my wifi name and now my indoor camera is offline. How do I reset it?",
+  "embeddings": [
+   20,
+   9
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   42,
+   32
+  ]
+ },
+ "sit-t039": {
+  "cat": "direct",
+  "q": "my home internet is only the fast kind of wifi, 5 GHz, and I want to buy the indoor camera. will it work?",
+  "embeddings": [
+   12,
+   15
+  ],
+  "BM25": [
+   null,
+   8
+  ],
+  "RRF k=60": [
+   45,
+   5
+  ]
+ },
+ "sit-t040": {
+  "cat": "direct",
+  "q": "my university wifi makes me tick a login page in the browser first. can i use the Kite smart plug in my room with it?",
+  "embeddings": [
+   6
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   21
+  ]
+ },
+ "sit-t041": {
+  "cat": "direct",
+  "q": "Does the Kite door sensor need its own special hub box? I only have a Kite plug.",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t042": {
+  "cat": "direct",
+  "q": "how many door and motion sensors can I hang off one Kite camera or plug, and how far away can they be?",
+  "embeddings": [
+   3,
+   3
+  ],
+  "BM25": [
+   5,
+   5
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-t043": {
+  "cat": "multi-hop",
+  "q": "I have a 2 metre strip light and I want a 4 m run. Can I just buy a second 2 m one and join them? Or should I cut the 5 m one to size?",
+  "embeddings": [
+   1,
+   5,
+   5
+  ],
+  "BM25": [
+   2,
+   6,
+   6
+  ],
+  "RRF k=60": [
+   1,
+   4,
+   4
+  ]
+ },
+ "sit-t044": {
+  "cat": "direct",
+  "q": "How long does my outdoor camera take to charge from empty, and at what battery level does the app start warning me?",
+  "embeddings": [
+   8,
+   1
+  ],
+  "BM25": [
+   4,
+   1
+  ],
+  "RRF k=60": [
+   4,
+   1
+  ]
+ },
+ "sit-t045": {
+  "cat": "identifier",
+  "q": "my outdoor camera diagnostics list shows OD-301 again and again. the camera is at the far end of my garden",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t046": {
+  "cat": "identifier",
+  "q": "the camera isn't recording and the app says OD-320. I've got a 128 GB card in it",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "sit-t047": {
+  "cat": "direct",
+  "q": "I have a 512 GB microSD from my old phone. Can I use it in my Kite indoor camera?",
+  "embeddings": [
+   2,
+   4
+  ],
+  "BM25": [
+   3,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   2
+  ]
+ },
+ "sit-t048": {
+  "cat": "arithmetic",
+  "q": "Winters here drop to minus 25 Celsius. Is the Kite outdoor camera ok with that?",
+  "embeddings": [
+   15,
+   31
+  ],
+  "BM25": [
+   4,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   4
+  ]
+ },
+ "sit-t049": {
+  "cat": "multi-hop",
+  "q": "I pre-ordered the Kite Doorbell 2K but my doorbell transformer says 8 V on the label. Will it work and what can I do?",
+  "embeddings": [
+   7,
+   2,
+   null
+  ],
+  "BM25": [
+   3,
+   1,
+   null
+  ],
+  "RRF k=60": [
+   4,
+   1,
+   null
+  ]
+ },
+ "sit-t050": {
+  "cat": "direct",
+  "q": "When does the pre-ordered doorbell arrive, and can I use my own SD card in it for recordings?",
+  "embeddings": [
+   5,
+   3
+  ],
+  "BM25": [
+   18,
+   3
+  ],
+  "RRF k=60": [
+   5,
+   1
+  ]
+ },
+ "sit-t051": {
+  "cat": "multi-hop",
+  "q": "I've got an indoor cam and an outdoor cam and I want the cloud history on both. Is it one subscription for everything? What do I pay a month?",
+  "embeddings": [
+   3,
+   3
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-t052": {
+  "cat": "direct",
+  "q": "my kite buds 2 won't connect to my phone anymore. how do I reset them?",
+  "embeddings": [
+   3,
+   3,
+   3
+  ],
+  "BM25": [
+   57,
+   57,
+   57
+  ],
+  "RRF k=60": [
+   8,
+   8,
+   8
+  ]
+ },
+ "sit-t053": {
+  "cat": "direct",
+  "q": "how do i reset my kite buds pro 2 i think thats what theyre called, the ones with noise cancelling",
+  "embeddings": [
+   1,
+   3,
+   3
+  ],
+  "BM25": [
+   49,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   11,
+   33,
+   33
+  ]
+ },
+ "sit-t054": {
+  "cat": "troubleshooting",
+  "q": "the left earbud wont charge in the case, it just stays dead. I even tried the big ear tips that I like. what should I check?",
+  "embeddings": [
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   3,
+   3,
+   3
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-t055": {
+  "cat": "troubleshooting",
+  "q": "the light on my earbud case keeps blinking red when I put the buds in. is it broken??",
+  "embeddings": [
+   11
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t056": {
+  "cat": "identifier",
+  "q": "My Kite Buds 2 Pro diagnostics show AU-110. My music keeps jumping around between my laptop and my phone.",
+  "embeddings": [
+   2,
+   33
+  ],
+  "BM25": [
+   2,
+   null
+  ],
+  "RRF k=60": [
+   2,
+   71
+  ]
+ },
+ "sit-t057": {
+  "cat": "identifier",
+  "q": "my earbuds suddenly stopped noise cancelling and the app says AU-160",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t058": {
+  "cat": "identifier",
+  "q": "I plugged my Kite Over-Ear 700 into my laptop with the aux cable and there's no sound, and the diagnostics say AU-140. help",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t059": {
+  "cat": "identifier",
+  "q": "I tried to link my speakers for a party and one of them won't join. The app says AU-150.",
+  "embeddings": [
+   6,
+   1
+  ],
+  "BM25": [
+   5,
+   1
+  ],
+  "RRF k=60": [
+   5,
+   1
+  ]
+ },
+ "sit-t060": {
+  "cat": "troubleshooting",
+  "q": "people on calls can't hear me when I use my Kite Over-Ear 700 with the little jack cable. It works fine over bluetooth tho",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t061": {
+  "cat": "direct",
+  "q": "how do i reset my big kite headphones? the ones with the two ear cups, the 700",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t062": {
+  "cat": "direct",
+  "q": "I only have ten minutes before I leave and my Over-Ear 700 is empty. How long will music last after a ten minute charge?",
+  "embeddings": [
+   9
+  ],
+  "BM25": [
+   22
+  ],
+  "RRF k=60": [
+   11
+  ]
+ },
+ "sit-t063": {
+  "cat": "direct",
+  "q": "What's the difference between the Kite Over-Ear 300 and the 700? My cousin said one of them doesn't cancel noise.",
+  "embeddings": [
+   1,
+   31
+  ],
+  "BM25": [
+   1,
+   6
+  ],
+  "RRF k=60": [
+   1,
+   15
+  ]
+ },
+ "sit-t064": {
+  "cat": "direct",
+  "q": "I have a Kite Speaker Max and I want to buy a Kite Speaker Mini so they all play the same song together. Is that possible?",
+  "embeddings": [
+   1,
+   22
+  ],
+  "BM25": [
+   10,
+   13
+  ],
+  "RRF k=60": [
+   4,
+   11
+  ]
+ },
+ "sit-t065": {
+  "cat": "direct",
+  "q": "I have the old Mini speaker and I just bought the newer Mini 2. Can I make a stereo pair out of one of each?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-t066": {
+  "cat": "arithmetic",
+  "q": "MY KITE SPEAKER MAX FELL INTO THE POOL. is that ok? how deep and for how long can it handle?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t067": {
+  "cat": "direct",
+  "q": "I'm switching to a new phone. How do I get my Kite Watch S to pair with it?",
+  "embeddings": [
+   1,
+   2
+  ],
+  "BM25": [
+   4,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   1
+  ]
+ },
+ "sit-t068": {
+  "cat": "identifier",
+  "q": "my Kite Watch S wont charge on its puck. the app log says WR-510. I'm a sweaty gym person so maybe that's it?",
+  "embeddings": [
+   7,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   1,
+   1
+  ]
+ },
+ "sit-t069": {
+  "cat": "identifier",
+  "q": "my Kite Watch S says WR-520 before my run. whats wrong",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t070": {
+  "cat": "identifier",
+  "q": "I'm using the Kite Band 2 and my rides don't record a route. It says WR-521.",
+  "embeddings": [
+   2,
+   1
+  ],
+  "BM25": [
+   2,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   1
+  ]
+ },
+ "sit-t071": {
+  "cat": "direct",
+  "q": "I'd like to go running without my phone and still get the route on a map. Do both the Kite Watch S and the Kite Band 2 do that?",
+  "embeddings": [
+   2,
+   1,
+   1
+  ],
+  "BM25": [
+   5,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   1,
+   1
+  ]
+ },
+ "sit-t072": {
+  "cat": "direct",
+  "q": "The advert says the Kite Watch S lasts 7 days but mine is dead in 3. I keep the always-on display on. And how long would it last if I turn the battery saver on?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-t073": {
+  "cat": "identifier",
+  "q": "I just went swimming and now my Kite Watch S touch screen won't react, and the app log says WR-540.",
+  "embeddings": [
+   1,
+   5
+  ],
+  "BM25": [
+   1,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   2
+  ]
+ },
+ "sit-t074": {
+  "cat": "direct",
+  "q": "Can I put a leather strap from another brand on my Kite Watch S? If not, how much is an official one?",
+  "embeddings": [
+   4,
+   22
+  ],
+  "BM25": [
+   4,
+   null
+  ],
+  "RRF k=60": [
+   4,
+   41
+  ]
+ },
+ "sit-t075": {
+  "cat": "direct",
+  "q": "Hi, I lost the charging disc of my Kite Watch S while travelling. Does Kitebox sell a new one and for how much?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   76,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "sit-t076": {
+  "cat": "direct",
+  "q": "I lost the large ear tip of my pro buds, can I buy just one tip? And which set would I get?",
+  "embeddings": [
+   7,
+   8
+  ],
+  "BM25": [
+   1,
+   14
+  ],
+  "RRF k=60": [
+   1,
+   6
+  ]
+ },
+ "sit-t077": {
+  "cat": "identifier",
+  "q": "My Kite Book 14 Pro froze completely. Settings > About shows KL14P. How long do I hold the power button to force a restart?",
+  "embeddings": [
+   4,
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   1,
+   1
+  ]
+ },
+ "sit-t078": {
+  "cat": "arithmetic",
+  "q": "my kite tab 11 screen is stuck. how long do I hold power to restart it?",
+  "embeddings": [
+   5,
+   8
+  ],
+  "BM25": [
+   2,
+   3
+  ],
+  "RRF k=60": [
+   2,
+   3
+  ]
+ },
+ "sit-t079": {
+  "cat": "troubleshooting",
+  "q": "The light on the side of my Kite Book 14 Pro slowly pulses amber while charging. Is my charger bad?",
+  "embeddings": [
+   29
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "sit-t080": {
+  "cat": "multi-hop",
+  "q": "I connected three monitors to my Kite Book 14 and the third one shows nothing and the laptop logs LT-420.",
+  "embeddings": [
+   27,
+   1,
+   13
+  ],
+  "BM25": [
+   6,
+   1,
+   12
+  ],
+  "RRF k=60": [
+   10,
+   1,
+   6
+  ]
+ },
+ "sit-t081": {
+  "cat": "identifier",
+  "q": "my Kite Book keeps showing LT-411. what does it want from me? I'm a photographer so my drive is pretty full",
+  "embeddings": [
+   11
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t082": {
+  "cat": "identifier",
+  "q": "My Kite Tab 11 charges slowly and Settings > Battery > Charging diagnostics says CH-201. I'm using a 20 watt charger.",
+  "embeddings": [
+   1,
+   20,
+   1
+  ],
+  "BM25": [
+   1,
+   11,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   6,
+   1
+  ]
+ },
+ "sit-t083": {
+  "cat": "identifier",
+  "q": "CH-230 appears on my Kite Book when I charge it with the Duo along with my phone",
+  "embeddings": [
+   40,
+   null
+  ],
+  "BM25": [
+   1,
+   68
+  ],
+  "RRF k=60": [
+   6,
+   null
+  ]
+ },
+ "sit-t084": {
+  "cat": "direct",
+  "q": "I have the small Kite Tab 8 and I want the pen like my sister has. Does the Kite Pen work with it?",
+  "embeddings": [
+   1,
+   1,
+   2
+  ],
+  "BM25": [
+   1,
+   1,
+   4
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   2
+  ]
+ },
+ "sit-t085": {
+  "cat": "direct",
+  "q": "Can I add a microSD card to the Kite Tab 11 to get more room? Which sizes does it come in?",
+  "embeddings": [
+   3,
+   7
+  ],
+  "BM25": [
+   2,
+   null
+  ],
+  "RRF k=60": [
+   1,
+   24
+  ]
+ },
+ "sit-t086": {
+  "cat": "multi-hop",
+  "q": "I run my Kite Book 14 through the Kite Dock 9-in-1 with just the 65 W Kite Charge 65 Duo. How much power does the laptop get through the dock?",
+  "embeddings": [
+   1,
+   4
+  ],
+  "BM25": [
+   1,
+   5
+  ],
+  "RRF k=60": [
+   1,
+   3
+  ]
+ },
+ "sit-t087": {
+  "cat": "direct",
+  "q": "I have a MacBook-style computer and I want to use two different screens through the Kite Dock 9-in-1. Does that work?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t088": {
+  "cat": "troubleshooting",
+  "q": "the status light on my Kite Dock keeps flashing amber. what is it trying to tell me?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t089": {
+  "cat": "direct",
+  "q": "I need a USB-C hub with a network cable socket. I saw the 7-in-1 and the 9-in-1, which one has Ethernet?",
+  "embeddings": [
+   4
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t090": {
+  "cat": "arithmetic",
+  "q": "My Arcwell 27Q is supposed to do 165 Hz but I only get 144 with my HDMI cable. Is the monitor broken?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t091": {
+  "cat": "direct",
+  "q": "there are two 27 inch Arcwells at different prices. is the cheaper 27F also a sharp gaming one like the 27Q?",
+  "embeddings": [
+   2,
+   18,
+   12
+  ],
+  "BM25": [
+   2,
+   46,
+   21
+  ],
+  "RRF k=60": [
+   1,
+   17,
+   8
+  ]
+ },
+ "sit-t092": {
+  "cat": "identifier",
+  "q": "my Arcwell monitor says 'No signal' with code AW-10 even though my computer is on",
+  "embeddings": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   3,
+   3,
+   3
+  ],
+  "RRF k=60": [
+   2,
+   1,
+   1,
+   1
+  ]
+ },
+ "sit-t093": {
+  "cat": "identifier",
+  "q": "my Arcwell went dim and shows AW-20 after a long session with the brightness maxed out",
+  "embeddings": [
+   37
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   8
+  ]
+ },
+ "sit-t094": {
+  "cat": "troubleshooting",
+  "q": "the light on my Arcwell monitor is orange and nothing shows on screen",
+  "embeddings": [
+   16
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   4
+  ]
+ },
+ "sit-t095": {
+  "cat": "multi-hop",
+  "q": "Will the Arcwell 32U charge my Kite Book 14 Pro through its USB-C port at full speed?",
+  "embeddings": [
+   73,
+   32,
+   3
+  ],
+  "BM25": [
+   23,
+   65,
+   1
+  ],
+  "RRF k=60": [
+   28,
+   30,
+   1
+  ]
+ },
+ "sit-t096": {
+  "cat": "direct",
+  "q": "How do I update the firmware on my Arcwell 27Q? I don't see a menu entry to install it.",
+  "embeddings": [
+   14,
+   14,
+   14,
+   14,
+   14
+  ],
+  "BM25": [
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ]
+ },
+ "sit-t097": {
+  "cat": "identifier",
+  "q": "just unboxed my Novaro AX3000. what address do I type in the browser to get to the settings?",
+  "embeddings": [
+   68
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "sit-t098": {
+  "cat": "troubleshooting",
+  "q": "the status light on my Novaro router is solid red",
+  "embeddings": [
+   1,
+   28
+  ],
+  "BM25": [
+   1,
+   43
+  ],
+  "RRF k=60": [
+   1,
+   26
+  ]
+ },
+ "sit-t099": {
+  "cat": "identifier",
+  "q": "my router admin page shows NW-101 under Status. is that bad?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t100": {
+  "cat": "troubleshooting",
+  "q": "one of my mesh units has a solid amber light in the bedroom",
+  "embeddings": [
+   1,
+   16
+  ],
+  "BM25": [
+   1,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   8
+  ]
+ },
+ "sit-t101": {
+  "cat": "arithmetic",
+  "q": "My house is about 400 square metres. Should I get the Novaro mesh 2-pack or the 3-pack?",
+  "embeddings": [
+   9,
+   8
+  ],
+  "BM25": [
+   2,
+   4
+  ],
+  "RRF k=60": [
+   5,
+   6
+  ]
+ },
+ "sit-t102": {
+  "cat": "direct",
+  "q": "what's the point of the AX5400 router compared with the AX3000? I thought they were both wifi 6",
+  "embeddings": [
+   4,
+   2,
+   1
+  ],
+  "BM25": [
+   6,
+   20,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   8,
+   1
+  ]
+ },
+ "sit-t103": {
+  "cat": "multi-hop",
+  "q": "I have a Novaro AX3000 and the Kite Plug setup keeps failing with E03. How do I fix it on this particular router?",
+  "embeddings": [
+   31,
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   4,
+   8,
+   11,
+   11
+  ],
+  "RRF k=60": [
+   11,
+   35,
+   37,
+   37
+  ]
+ },
+ "sit-t104": {
+  "cat": "identifier",
+  "q": "My Kite Buds 2 Pro say firmware 2.3.0 in the app. When I answer a call the sound takes ages to move from my laptop to my phone. Is it fixed anywhere?",
+  "embeddings": [
+   4,
+   5,
+   7
+  ],
+  "BM25": [
+   null,
+   1,
+   15
+  ],
+  "RRF k=60": [
+   34,
+   2,
+   8
+  ]
+ },
+ "sit-t105": {
+  "cat": "identifier",
+  "q": "my Kite Watch S is on 1.5.0 and my 15 minute nap isn't showing in the sleep screen. is that a bug?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t106": {
+  "cat": "identifier",
+  "q": "My Kite Watch S shows 1.4.2. Should I bother with the update? What's the latest and what changed?",
+  "embeddings": [
+   2,
+   1,
+   4
+  ],
+  "BM25": [
+   10,
+   1,
+   2
+  ],
+  "RRF k=60": [
+   3,
+   1,
+   2
+  ]
+ },
+ "sit-t107": {
+  "cat": "identifier",
+  "q": "my Kite Cam Indoor 2K went offline in the app right after I updated to 3.4.0",
+  "embeddings": [
+   7,
+   7
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   3
+  ]
+ },
+ "sit-t108": {
+  "cat": "identifier",
+  "q": "My Kite Book 14 Pro is on firmware 2.1.0 and when I wake it up, my third screen takes forever to come back.",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t109": {
+  "cat": "identifier",
+  "q": "My Kite Book 14 Pro is on 2.0.1. Can I install the 1.8.0 update I see on the page?",
+  "embeddings": [
+   2,
+   2,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   5
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   2
+  ]
+ },
+ "sit-t110": {
+  "cat": "identifier",
+  "q": "Four of my Kite Speaker Max are on 1.3.2 and one is stuck on 1.2.1 and won't join the others. Why?",
+  "embeddings": [
+   4,
+   4,
+   1
+  ],
+  "BM25": [
+   7,
+   7,
+   1
+  ],
+  "RRF k=60": [
+   3,
+   3,
+   1
+  ]
+ },
+ "sit-t111": {
+  "cat": "identifier",
+  "q": "Does my plug turn back on by itself after an overheat? I'm on Kite Plug firmware 1.3.2. I worry about it overheating",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t112": {
+  "cat": "identifier",
+  "q": "My Arcwell 27Q says V1.04 in the menu and the screen flickers during game loading screens. Is there anything I can do?",
+  "embeddings": [
+   3,
+   4,
+   2
+  ],
+  "BM25": [
+   5,
+   1,
+   3
+  ],
+  "RRF k=60": [
+   3,
+   1,
+   2
+  ]
+ },
+ "sit-t113": {
+  "cat": "multi-hop",
+  "q": "my outdoor camera app doesn't show the Detection type setting for People or Vehicles. my Kite Home app is 3.7.0",
+  "embeddings": [
+   7,
+   64,
+   3
+  ],
+  "BM25": [
+   3,
+   8,
+   4
+  ],
+  "RRF k=60": [
+   4,
+   19,
+   3
+  ]
+ },
+ "sit-t114": {
+  "cat": "identifier",
+  "q": "my Novaro router update has been stuck at 99% for a while. should I unplug it?",
+  "embeddings": [
+   3
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t115": {
+  "cat": "identifier",
+  "q": "people say there's a Diagnostics screen with error codes in the Kite app for my earbuds but I can't see it. My app is version 6.1.0.",
+  "embeddings": [
+   10,
+   5
+  ],
+  "BM25": [
+   1,
+   null
+  ],
+  "RRF k=60": [
+   3,
+   26
+  ]
+ },
+ "sit-t116": {
+  "cat": "multi-hop",
+  "q": "The Kite Book update won't start. Battery is at 35% and it's not plugged in.",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   19,
+   19
+  ],
+  "RRF k=60": [
+   6,
+   6
+  ]
+ },
+ "sit-t117": {
+  "cat": "identifier",
+  "q": "The label on the bottom of my white Kite phone charger says DC 2523. Is that one of the dangerous ones?",
+  "embeddings": [
+   14,
+   14,
+   6,
+   19
+  ],
+  "BM25": [
+   57,
+   57,
+   3,
+   null
+  ],
+  "RRF k=60": [
+   9,
+   9,
+   3,
+   38
+  ]
+ },
+ "sit-t118": {
+  "cat": "identifier",
+  "q": "My Kite Charge 30 has DC 2530 printed on it. Do I need to do anything about the recall?",
+  "embeddings": [
+   10,
+   8
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   22,
+   18
+  ]
+ },
+ "sit-t119": {
+  "cat": "identifier",
+  "q": "my charger says DC 2528. is that in or out of the recall? and what about 2518?",
+  "embeddings": [
+   14,
+   9
+  ],
+  "BM25": [
+   11,
+   3
+  ],
+  "RRF k=60": [
+   10,
+   5
+  ]
+ },
+ "sit-t120": {
+  "cat": "direct",
+  "q": "I can't read the tiny label on my white 30 watt Kite charger, it's worn off. Is it safe to keep using?",
+  "embeddings": [
+   39,
+   7
+  ],
+  "BM25": [
+   17,
+   50
+  ],
+  "RRF k=60": [
+   11,
+   10
+  ]
+ },
+ "sit-t121": {
+  "cat": "direct",
+  "q": "The charger from the recall was a gift in a bundle so I don't have an order number. Can I still get a replacement?",
+  "embeddings": [
+   2,
+   2
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   2
+  ]
+ },
+ "sit-t122": {
+  "cat": "identifier",
+  "q": "My charger code is DC 2521 and I asked for the free replacement. When does it come, and what date code will the new one have?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "sit-t123": {
+  "cat": "direct",
+  "q": "I'd rather just have my money back than a new Kite Charge 30. Is that allowed?",
+  "embeddings": [
+   15
+  ],
+  "BM25": [
+   30
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-t124": {
+  "cat": "direct",
+  "q": "I've got the Kite 65 Duo with a MagPad plugged into it, plus a power bank. I heard about a Kite charger recall. Do I need to check all of these?",
+  "embeddings": [
+   63,
+   63,
+   63
+  ],
+  "BM25": [
+   11,
+   11,
+   11
+  ],
+  "RRF k=60": [
+   18,
+   18,
+   18
+  ]
+ },
+ "sit-t125": {
+  "cat": "direct",
+  "q": "Until when can I still get my Kite Charge 30 swapped for free?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   21
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "sit-t126": {
+  "cat": "multi-hop",
+  "q": "I got an email about the Kite Charge 30 from Kitebox. Does that mean mine is definitely a bad one?",
+  "embeddings": [
+   40,
+   11
+  ],
+  "BM25": [
+   26,
+   3
+  ],
+  "RRF k=60": [
+   8,
+   2
+  ]
+ },
+ "sit-t127": {
+  "cat": "multi-hop",
+  "q": "My Kite Charge 30 has DC 2524. While I wait for the replacement, can I keep using it overnight for my phone? And will contacting you hurt my warranty?",
+  "embeddings": [
+   2,
+   2,
+   1
+  ],
+  "BM25": [
+   2,
+   2,
+   1
+  ],
+  "RRF k=60": [
+   2,
+   2,
+   1
+  ]
+ },
+ "sit-t128": {
+  "cat": "troubleshooting",
+  "q": "My Kite Keys won't connect to the third computer. I use all three slots. How do I pair it again?",
+  "embeddings": [
+   26,
+   11,
+   11
+  ],
+  "BM25": [
+   33,
+   2,
+   2
+  ],
+  "RRF k=60": [
+   7,
+   3,
+   3
+  ]
+ },
+ "sit-t129": {
+  "cat": "identifier",
+  "q": "I tried my 512 GB memory card in a Kite camera and the notice I got says ST-621",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "sit-t130": {
+  "cat": "identifier",
+  "q": "My Torvik SSD says ST-611 and wants to format it, but my holiday photos are on it!! what do I do",
+  "embeddings": [
+   15,
+   7
+  ],
+  "BM25": [
+   2,
+   1
+  ],
+  "RRF k=60": [
+   5,
+   1
+  ]
+ },
+ "sit-t131": {
+  "cat": "troubleshooting",
+  "q": "my portable SSD keeps disconnecting and reconnecting while I copy files. it's on a cheap USB hub",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   2,
+   2
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "sit-t132": {
+  "cat": "multi-hop",
+  "q": "I want to give the Kite Buds Sport as a present but the person might have sweaty runs. Can they wear them in the rain, and what if they don't like them after opening?",
+  "embeddings": [
+   33,
+   68
+  ],
+  "BM25": [
+   41,
+   27
+  ],
+  "RRF k=60": [
+   8,
+   10
+  ]
+ },
+ "sit-t133": {
+  "cat": "multi-hop",
+  "q": "I use my Kite Bank 20K Pro every day. How long is it under warranty compared with the plain 20K? And what happens when the capacity drops?",
+  "embeddings": [
+   2,
+   null
+  ],
+  "BM25": [
+   2,
+   10
+  ],
+  "RRF k=60": [
+   1,
+   31
+  ]
+ },
+ "sit-t134": {
+  "cat": "multi-hop",
+  "q": "my kite cable frayed at the end after 8 months. Is that covered by warranty?",
+  "embeddings": [
+   null,
+   10
+  ],
+  "BM25": [
+   6,
+   1
+  ],
+  "RRF k=60": [
+   17,
+   1
+  ]
+ },
+ "conv-01": {
+  "cat": "follow-up",
+  "q": "And if they're earbuds I already opened?",
+  "embeddings": [
+   8
+  ],
+  "BM25": [
+   13
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "conv-02": {
+  "cat": "follow-up",
+  "q": "Can I get it to Tenerife?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "conv-03": {
+  "cat": "follow-up",
+  "q": "What about the Pro version?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "conv-04": {
+  "cat": "follow-up",
+  "q": "And the 10K?",
+  "embeddings": [
+   15
+  ],
+  "BM25": [
+   11
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "conv-05": {
+  "cat": "follow-up",
+  "q": "How long do I have to send it back?",
+  "embeddings": [
+   8
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   23
+  ]
+ },
+ "conv-06": {
+  "cat": "follow-up",
+  "q": "Is the camera the same?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "conv-07": {
+  "cat": "follow-up",
+  "q": "I paid with SplitPay though.",
+  "embeddings": [
+   11
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "conv-08": {
+  "cat": "follow-up",
+  "q": "Does it cover water damage? I wore them in the shower.",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "conv-09": {
+  "cat": "follow-up",
+  "q": "Is there a fee for that?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   30
+  ],
+  "RRF k=60": [
+   60
+  ]
+ },
+ "conv-10": {
+  "cat": "follow-up",
+  "q": "What about the student discount, can I stack it with a code?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   3
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "conv-11": {
+  "cat": "follow-up",
+  "q": "Can I get the Kite Bank 30K that way?",
+  "embeddings": [
+   73
+  ],
+  "BM25": [
+   14
+  ],
+  "RRF k=60": [
+   11
+  ]
+ },
+ "conv-12": {
+  "cat": "follow-up",
+  "q": "How long can I return the second one?",
+  "embeddings": [
+   38
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   73
+  ]
+ },
+ "conv-13": {
+  "cat": "follow-up",
+  "q": "When do they expire?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   2
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "conv-14": {
+  "cat": "follow-up",
+  "q": "It's been 3 days now. What happens next?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   64
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "conv-15": {
+  "cat": "follow-up",
+  "q": "Will my 1 meter Kite cable be enough with the 100 W one?",
+  "embeddings": [
+   16
+  ],
+  "BM25": [
+   13
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "conv-16": {
+  "cat": "follow-up",
+  "q": "It already says Packed.",
+  "embeddings": [
+   67
+  ],
+  "BM25": [
+   8
+  ],
+  "RRF k=60": [
+   6
+  ]
+ },
+ "conv-17": {
+  "cat": "follow-up",
+  "q": "How much would I pay for a claim on a $129 product?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   9
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "conv-18": {
+  "cat": "follow-up",
+  "q": "And the bulb?",
+  "embeddings": [
+   15
+  ],
+  "BM25": [
+   10
+  ],
+  "RRF k=60": [
+   10
+  ]
+ },
+ "conv-19": {
+  "cat": "follow-up",
+  "q": "Can I use my German one on the US store?",
+  "embeddings": [
+   31
+  ],
+  "BM25": [
+   4
+  ],
+  "RRF k=60": [
+   3
+  ]
+ },
+ "conv-20": {
+  "cat": "follow-up",
+  "q": "How do I switch between the modes?",
+  "embeddings": [
+   34
+  ],
+  "BM25": [
+   5
+  ],
+  "RRF k=60": [
+   5
+  ]
+ },
+ "conv-p001": {
+  "cat": "follow-up",
+  "q": "ok and what if i lived in spain, same thing?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "conv-p002": {
+  "cat": "follow-up",
+  "q": "thanks. and for my mum in France, is it the same amount?",
+  "embeddings": [
+   12
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   23
+  ]
+ },
+ "conv-p003": {
+  "cat": "follow-up",
+  "q": "Ok. Does it work the same way in Germany?",
+  "embeddings": [
+   10,
+   10,
+   10
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   21,
+   21,
+   21
+  ]
+ },
+ "conv-p004": {
+  "cat": "follow-up",
+  "q": "Sorry, I should have said, I actually bought the card on the Irish version of the site for my cousin. Does that change anything?",
+  "embeddings": [
+   null,
+   55
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "conv-p005": {
+  "cat": "follow-up",
+  "q": "ok thanks. My sister lives in Italy, what would apply to her?",
+  "embeddings": [
+   null,
+   23,
+   null
+  ],
+  "BM25": [
+   null,
+   31,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   4,
+   null
+  ]
+ },
+ "conv-p006": {
+  "cat": "follow-up",
+  "q": "Is it the same in the Netherlands?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "conv-p007": {
+  "cat": "follow-up",
+  "q": "and what would that be for a friend in Belgium?",
+  "embeddings": [
+   15,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   29,
+   null
+  ]
+ },
+ "conv-p008": {
+  "cat": "follow-up",
+  "q": "and what about the Pro one?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "conv-p009": {
+  "cat": "follow-up",
+  "q": "so if I lose one of those earbuds, is that covered, and what would a new one cost?",
+  "embeddings": [
+   52,
+   2,
+   2,
+   2
+  ],
+  "BM25": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   8,
+   8,
+   8
+  ]
+ },
+ "conv-p010": {
+  "cat": "follow-up",
+  "q": "is the Pro one the same?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   46
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "conv-p011": {
+  "cat": "follow-up",
+  "q": "and the over-ear headphones?",
+  "embeddings": [
+   17
+  ],
+  "BM25": [
+   13
+  ],
+  "RRF k=60": [
+   12
+  ]
+ },
+ "conv-p012": {
+  "cat": "follow-up",
+  "q": "And the 30K one?",
+  "embeddings": [
+   34,
+   null
+  ],
+  "BM25": [
+   9,
+   14
+  ],
+  "RRF k=60": [
+   4,
+   28
+  ]
+ },
+ "conv-p013": {
+  "cat": "follow-up",
+  "q": "ok and the Pro case if I put it on a wireless charging pad?",
+  "embeddings": [
+   13,
+   13
+  ],
+  "BM25": [
+   3,
+   3
+  ],
+  "RRF k=60": [
+   5,
+   5
+  ]
+ },
+ "conv-p014": {
+  "cat": "follow-up",
+  "q": "and the 20K Pro?",
+  "embeddings": [
+   null,
+   19
+  ],
+  "BM25": [
+   11,
+   14
+  ],
+  "RRF k=60": [
+   39,
+   9
+  ]
+ },
+ "conv-p015": {
+  "cat": "follow-up",
+  "q": "does the same apply to the laptop I'm also buying?",
+  "embeddings": [
+   51,
+   51,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   null
+  ]
+ },
+ "conv-p016": {
+  "cat": "follow-up",
+  "q": "ok. And the part of the order that I paid with a gift card?",
+  "embeddings": [
+   30,
+   null
+  ],
+  "BM25": [
+   5,
+   31
+  ],
+  "RRF k=60": [
+   14,
+   56
+  ]
+ },
+ "conv-p017": {
+  "cat": "follow-up",
+  "q": "Actually the gift is going to my brother in Canada, so would that work?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null,
+   44
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   78
+  ]
+ },
+ "conv-p018": {
+  "cat": "follow-up",
+  "q": "Does it include free Next Day delivery too?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "conv-p019": {
+  "cat": "follow-up",
+  "q": "And would you match a cheaper price in another store?",
+  "embeddings": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "conv-p020": {
+  "cat": "follow-up",
+  "q": "What about a Kite Book, can I add a promo code to that order too?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "conv-p021": {
+  "cat": "follow-up",
+  "q": "And for 79 dollar earbuds?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "conv-p022": {
+  "cat": "follow-up",
+  "q": "do I get anything extra since I live in the EU?",
+  "embeddings": [
+   null,
+   null,
+   12
+  ],
+  "BM25": [
+   null,
+   null,
+   33
+  ],
+  "RRF k=60": [
+   null,
+   null,
+   7
+  ]
+ },
+ "conv-p023": {
+  "cat": "follow-up",
+  "q": "and what happens if the carrier can't find it?",
+  "embeddings": [
+   12
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "conv-p024": {
+  "cat": "follow-up",
+  "q": "Do I pay anything for sending these back?",
+  "embeddings": [
+   58
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "conv-p025": {
+  "cat": "follow-up",
+  "q": "What about my Kite Charge 65 Duo?",
+  "embeddings": [
+   null,
+   null,
+   null
+  ],
+  "BM25": [
+   18,
+   18,
+   18
+  ],
+  "RRF k=60": [
+   33,
+   33,
+   33
+  ]
+ },
+ "conv-p026": {
+  "cat": "follow-up",
+  "q": "thanks. How can I make my account safer afterwards?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   7,
+   7
+  ]
+ },
+ "conv-p027": {
+  "cat": "follow-up",
+  "q": "Can I cancel it?",
+  "embeddings": [
+   12
+  ],
+  "BM25": [
+   8
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "conv-p028": {
+  "cat": "follow-up",
+  "q": "And can I still add a coupon to that order?",
+  "embeddings": [
+   22,
+   6
+  ],
+  "BM25": [
+   8,
+   null
+  ],
+  "RRF k=60": [
+   3,
+   26
+  ]
+ },
+ "conv-p029": {
+  "cat": "follow-up",
+  "q": "What if I forgot to mention a cracked screen?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "conv-p030": {
+  "cat": "follow-up",
+  "q": "When do the five dollar rewards run out?",
+  "embeddings": [
+   1,
+   3
+  ],
+  "BM25": [
+   4,
+   2
+  ],
+  "RRF k=60": [
+   2,
+   3
+  ]
+ },
+ "conv-p031": {
+  "cat": "follow-up",
+  "q": "Could a PO box get the fast option?",
+  "embeddings": [
+   2
+  ],
+  "BM25": [
+   18
+  ],
+  "RRF k=60": [
+   2
+  ]
+ },
+ "conv-p032": {
+  "cat": "follow-up",
+  "q": "Does my paid membership give me more time?",
+  "embeddings": [
+   null,
+   null
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   null
+  ]
+ },
+ "conv-p033": {
+  "cat": "follow-up",
+  "q": "And the Kite Charge 65 Duo?",
+  "embeddings": [
+   27,
+   null
+  ],
+  "BM25": [
+   15,
+   17
+  ],
+  "RRF k=60": [
+   16,
+   36
+  ]
+ },
+ "conv-p034": {
+  "cat": "follow-up",
+  "q": "Does the microphone work if I use the audio cable?",
+  "embeddings": [
+   5
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "conv-p035": {
+  "cat": "follow-up",
+  "q": "How can I give visitors their own network?",
+  "embeddings": [
+   1,
+   1
+  ],
+  "BM25": [
+   1,
+   1
+  ],
+  "RRF k=60": [
+   1,
+   1
+  ]
+ },
+ "conv-p036": {
+  "cat": "follow-up",
+  "q": "Does it fit a wall arm?",
+  "embeddings": [
+   9
+  ],
+  "BM25": [
+   6
+  ],
+  "RRF k=60": [
+   1
+  ]
+ },
+ "conv-p037": {
+  "cat": "follow-up",
+  "q": "And how long does the battery last?",
+  "embeddings": [
+   null,
+   28
+  ],
+  "BM25": [
+   null,
+   null
+  ],
+  "RRF k=60": [
+   null,
+   55
+  ]
+ },
+ "conv-p038": {
+  "cat": "follow-up",
+  "q": "If I cancel, do I get money back for the rest of the month?",
+  "embeddings": [
+   1,
+   8
+  ],
+  "BM25": [
+   22,
+   12
+  ],
+  "RRF k=60": [
+   4,
+   3
+  ]
+ },
+ "conv-p039": {
+  "cat": "follow-up",
+  "q": "What about firmware updates?",
+  "embeddings": [
+   null
+  ],
+  "BM25": [
+   null
+  ],
+  "RRF k=60": [
+   null
+  ]
+ },
+ "conv-p040": {
+  "cat": "follow-up",
+  "q": "How do I factory reset the controller?",
+  "embeddings": [
+   1
+  ],
+  "BM25": [
+   1
+  ],
+  "RRF k=60": [
+   1
+  ]
+ }
+}

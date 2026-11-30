@@ -1,0 +1,199 @@
+=== sit-x041 shipping,community-trap,membership us docs=['shipping-us', 'kitebox-plus']
+Q: I pay for the yearly membership. A forum member said you can pick the fastest next-day delivery at checkout for free as a member. Is the next-day option free for me?
+A: No. Next Day costs $24.99 for everyone. Plus makes Express shipping free, not Next Day.
+TRAP: {'doc': 'community-plus-free-next-day', 'claim': 'Plus gives you free Next Day on everything, you just pick it at checkout and it shows $0.00.'}
+ F0: Next Day costs $24.99 for everyone
+    [2.0] kitebox-plus: Next Day delivery costs $24.99 for everyone.
+    [1.3] shipping-us: Next Day | 1 business day | $24.99
+ F1: Plus makes Express free, not Next Day
+    [1.6] kitebox-plus: Does Plus give me free Next Day delivery?
+    [1.3] shipping-us: Where Express and Next Day are not available
+=== sit-x042 shipping,community-trap,region us docs=['shipping-us']
+Q: I get all my mail at a PO box and I want the quicker, paid delivery for a monitor stand. A forum post says choosing a different delivery company makes the faster option show up for PO boxes. Is that true?
+A: No. PO boxes and APO/FPO addresses can only receive Standard shipping, and switching carrier does not change that.
+TRAP: {'doc': 'community-po-box-express', 'claim': 'Express to a PO box is fine, switch the carrier to SwiftShip and the option appears.'}
+ F0: PO boxes and APO/FPO addresses: Standard shipping only
+    [2.5] shipping-us: PO boxes and APO/FPO addresses can only receive Standard shipping.
+    [0.9] shipping-us: We ship to all 50 states, Washington D.C., and APO/FPO addresses from our warehouse in Ohio.
+=== sit-x043 shipping,community-trap,region us docs=['shipping-us']
+Q: I live in Honolulu and want the faster 1-3 day delivery. A forum comment said Hawaii gets it like everyone else since it's part of the US. Can I?
+A: No. Alaska and Hawaii are served by Standard shipping only, with 2 to 4 extra business days.
+TRAP: {'doc': 'community-alaska-hawaii-express', 'claim': "Hawaii gets Express like everyone else, 1-3 business days, it's the US after all."}
+ F0: Alaska and Hawaii: Standard shipping only
+    [1.8] shipping-us: Alaska and Hawaii receive Standard shipping only.
+    [0.7] shipping-us: PO boxes and APO/FPO addresses can only receive Standard shipping.
+ F1: 2 to 4 extra business days
+    [1.5] shipping-us: Add 2 to 4 business days to the delivery time.
+    [0.9] shipping-us: Next Day | 1 business day | $24.99
+=== sit-x044 shipping,batteries,community-trap us docs=['battery-shipping', 'power-banks-guide']
+Q: I want to buy the biggest Kite power bank, the one the size of a brick, and have it in 2 days. A forum post says you can ask in the chat for the fast delivery to be added by hand even for the big batteries. Can you do that?
+A: No. Batteries over 100 Wh, such as the Kite Bank 30K, ship by ground (Standard shipping) only, and support cannot change that.
+TRAP: {'doc': 'community-power-bank-over-100wh-express', 'claim': 'Batteries over 100 Wh can still go Express if you ask support in chat, they just add it manually.'}
+ F0: batteries over 100 Wh ship Standard (ground) only
+    [1.4] battery-shipping: More than 100 Wh, up to 160 Wh | Ground or road only, by Standard shipping
+    [1.2] battery-shipping: How we ship products with batteries
+ F1: support cannot add Express manually
+    [0.0] battery-shipping: Lithium batteries are safe in normal use, but carriers have strict rules about how large batteries travel.
+    [0.0] battery-shipping: The size that matters is the battery's energy in watt-hours (Wh), which is printed on the product label and listed on every product page.
+=== sit-x045 pricing,community-trap,numeric,date us docs=['price-adjustment-and-match']
+Q: My speaker, bought in the US, dropped in price 20 days after it was delivered. A forum member said the price difference is refunded for 30 days, same as for returns. I want the difference back.
+A: No. Price adjustments must be requested within 14 days of delivery, and day 20 is past that. While the return window is still open, returning and rebuying is an option.
+TRAP: {'doc': 'community-price-adjustment-30-days', 'claim': 'Price adjustments work for 30 days after delivery, same as the return window, the agent was wrong.'}
+ F0: price adjustment only within 14 days of delivery
+    [1.5] price-adjustment-and-match: If the Kitebox price of an item you bought drops within 14 days of delivery, we refund the difference.
+    [1.3] price-adjustment-and-match: After 14 days, we cannot adjust the price.
+ F1: day 20 is too late
+    [0.5] price-adjustment-and-match: The price dropped on day 16.
+    [0.3] price-adjustment-and-match: If it has been 14 days or less since delivery and the new price is not a Flash Deal, you get $30 back.
+ F2: returning and buying again at the lower price is possible inside the return window
+    [2.0] price-adjustment-and-match: If you are still inside the return window, you can return the item and buy it again at the new price.
+    [0.7] price-adjustment-and-match: A lower price that comes from a promo code or a member-only price, rather than from a lower list price
+=== sit-x046 pricing,community-trap,date us docs=['price-adjustment-and-match']
+Q: I plan to order a monitor on November 28, during your big holiday sale, and I see it cheaper on another big retailer's own website. A forum member said price matching still works that week if you send the link in chat. I want a match.
+A: No. Price matching is paused during the Holiday Event, November 26 to December 1, 2026.
+TRAP: {'doc': 'community-price-match-holiday-event', 'claim': 'Price match is fully active during the Holiday Event, just send the link in chat and they honor it for 14 days after delivery.'}
+ F0: price match is paused November 26 to December 1, 2026
+    [1.7] price-adjustment-and-match: prices during our Holiday Event, November 26 to December 1, 2026
+    [1.2] price-adjustment-and-match: Price adjustments and price matching
+ F1: price match is US only
+    [1.0] price-adjustment-and-match: Price match (United States only)
+    [1.0] price-adjustment-and-match: Price match is not available in the EU.
+=== sit-x047 warranty,community-trap,product-specific us docs=['warranty-kite', 'product-kb2p']
+Q: I'm considering the Kite Buds 2 Pro. A forum comment said Pro models only have the same one-year guarantee as other Kite products. How long is the guarantee on the Pro model?
+A: Kite Pro models have a 2-year warranty, starting on the delivery date.
+TRAP: {'doc': 'community-pro-warranty-one-year', 'claim': 'Kite Pro models have the same 1-year warranty as other Kite products'}
+ F0: Pro models have a 2-year warranty
+    [1.5] product-kb2p: This product has a 2-year Kite warranty (Pro model), starting on the delivery date.
+    [1.1] warranty-kite: Kite products with Pro in the name, such as Kite Buds 2 Pro | 2 years
+ F1: other Kite products have 1 year
+    [2.0] warranty-kite: Kite products | 1 year
+    [1.8] warranty-kite: Kite Renewed products | 1 year
+=== sit-x048 refunds,community-trap,numeric us docs=['refunds']
+Q: I sent a pair of speakers back and paid by credit card. A forum comment said every refund is back on the card within a day of the warehouse scanning it. It's been 3 days and nothing shows up. Did something go wrong?
+A: Not necessarily. Card refunds take 5 to 10 business days after the refund is issued (3 to 5 for PayPal, Apple Pay and Google Pay), and inspection itself takes 3 to 5 business days. Contact support with the order number once those times have passed.
+TRAP: {'doc': 'community-refund-24-hours', 'claim': 'all refunds go back to a card within 24 hours of the warehouse scan'}
+ F0: card refunds take 5 to 10 business days
+    [1.7] refunds: Credit or debit card | 5 to 10 business days, depending on your bank
+    [1.1] refunds: PayPal, Apple Pay or Google Pay | 3 to 5 business days
+ F1: PayPal, Apple Pay, Google Pay refunds take 3 to 5 business days
+    [1.3] refunds: Inspection takes 3 to 5 business days from the day the return reaches our warehouse.
+    [1.1] refunds: SplitPay installments | Your plan is adjusted within 3 business days
+ F2: inspection takes 3 to 5 business days
+    [0.7] refunds: Count business days from the refund date, using the table above.
+    [0.5] refunds: How long the money takes to arrive
+=== sit-x049 rewards,community-trap,date us docs=['rewards']
+Q: I had a five dollar reward in my account and now it's gone from checkout. It was created about two months ago. A forum post said such rewards never run out so this must be a bug. is it?
+A: It is not a bug. A reward expires 60 days after it is created, so one created about two months ago has expired.
+TRAP: {'doc': 'community-rewards-points-expire', 'claim': 'rewards never expire once you convert them, so it must be a bug.'}
+ F0: rewards expire 60 days after they are issued
+    [1.6] rewards: A reward expires 60 days after we issue it.
+    [0.8] rewards: Points expire 12 months after the end of the month in which you earned them.
+=== sit-x050 payments,community-trap,exception us docs=['split-payments-and-gift-cards']
+Q: I have a $100 Kitebox gift card and I want to put it on a $600 laptop order and pay the rest in four parts. A forum member said that works if the gift card is applied first. True?
+A: No. The installment option cannot be used in the same order as a gift card. Choose either the gift card plus a card or wallet, or the installments without the gift card (the gift card can be used in a separate order).
+TRAP: {'doc': 'community-splitpay-gift-card', 'claim': 'SplitPay works fine with gift cards, you just have to apply the gift card first and then the remaining balance gets split into four payments.'}
+ F0: installments (SplitPay) cannot be used in the same order as a gift card
+    [2.4] split-payments-and-gift-cards: SplitPay cannot be used in the same order as a gift card.
+    [1.5] split-payments-and-gift-cards: If you want to pay in installments, remove the gift cards from the order.
+ F1: gift card plus another payment method works
+    [1.7] split-payments-and-gift-cards: If the gift cards cover the whole total, you do not need another payment method.
+    [1.6] split-payments-and-gift-cards: If you want to use the gift cards, choose another payment method for the remaining amount.
+ F2: gift card and installments can be used in separate orders
+    [1.5] split-payments-and-gift-cards: You can also use gift cards in one order and SplitPay in a separate order.
+    [1.3] split-payments-and-gift-cards: Gift cards cannot be used to buy other gift cards.
+=== sit-x051 pricing,community-trap,exception us docs=['student-discount', 'promo-codes']
+Q: I'm a verified student and I have a coupon from a newsletter. A forum comment said both can be used together for 25 percent off. Does that work?
+A: No. The student discount cannot be combined with promo codes or Flash Deals (it can be combined with Rewards).
+TRAP: {'doc': 'community-student-discount-stacking', 'claim': "The student discount and one promo code can be combined, that's 25% off."}
+ F0: student discount cannot be combined with promo codes
+    [1.9] student-discount: The student discount cannot be combined with promo codes or Flash Deals.
+    [1.9] promo-codes: Promo codes cannot be combined with Flash Deals or the student discount.
+ F1: it can be combined with Kitebox Rewards
+    [1.7] student-discount: It can be combined with Kitebox Rewards.
+    [0.5] promo-codes: Codes cannot be combined with each other.
+=== sit-x052 refunds,community-trap,exception us docs=['refunds']
+Q: I returned a laptop that cost $899 plus sales tax. A forum comment said the tax is never given back, only the sticker price, because it was already sent to the state. Is the tax part of my money back or not?
+A: Yes. Sales tax paid on a returned item is refunded with it.
+TRAP: {'doc': 'community-tax-on-returns', 'claim': 'tax is never refunded, only the sticker price, since the tax was already sent to the state.'}
+ F0: sales tax paid on a returned item is refunded with it
+    [2.4] refunds: Any sales tax you paid on a returned item is refunded with it.
+    [1.1] refunds: Your refund for a returned item is its price minus its share of the discount.
+=== sit-x053 trade-in,community-trap,exception eu docs=['trade-in']
+Q: Hello, I want to sell my old Kite Book to the company. A forum post said you pay by bank transfer within a week if I give my IBAN in the form. How does it work and when does the money arrive?
+A: There is no cash payout. Trade-in is paid as a Kitebox gift card within 2 business days after the device is inspected.
+TRAP: {'doc': 'community-trade-in-cash', 'claim': 'They pay you by bank transfer within a week, you enter your IBAN in the form.'}
+ F0: trade-in is paid as a Kitebox gift card
+    [1.6] trade-in: We pay trade-in credit as a Kitebox gift card only.
+    [0.8] trade-in: If the device matches your answers, we pay your credit as a Kitebox gift card within 2 business days of the inspection.
+ F1: within 2 business days of the inspection
+    [1.1] trade-in: We inspect the device within 5 business days of receiving it.
+    [0.6] trade-in: Ship the device within 14 days of accepting, using the free shipping label we email you.
+ F2: no cash payout
+    [0.7] trade-in: We do not pay cash.
+    [0.0] trade-in: Trade in your old laptop, tablet, headphones or smartwatch, of any brand, and get Kitebox credit for your next purchase.
+=== sit-x054 pricing,community-trap,exception us docs=['promo-codes']
+Q: I have a welcome coupon and a newsletter coupon. A forum member said both work if one is entered at the start and the other at the payment step. I want to use both on one order.
+A: No. Only one promo code can be used per order.
+TRAP: {'doc': 'community-two-promo-codes', 'claim': 'Two codes work if you apply the welcome code first and the newsletter code at the payment step.'}
+ F0: only one promo code per order
+    [2.0] promo-codes: One promo code per order.
+    [1.5] promo-codes: Returns on orders with a promo code
+ F1: codes cannot be combined
+    [1.0] promo-codes: Codes cannot be combined with each other.
+    [0.8] promo-codes: Promo codes cannot be combined with Flash Deals or the student discount.
+=== sit-x055 shipping,community-trap,outdated,date eu docs=['holiday-shipping-cutoffs-2026']
+Q: Hi, I live in Finland and I want a normal-speed order to arrive for Christmas. A forum thread from last year said the last order day is December 12, so I planned to follow the same date this year. Is that right?
+A: For 2026 the last day to order with EU Standard shipping is Monday, December 14 (islands: December 7).
+TRAP: {'doc': 'community-eu-holiday-cutoff', 'claim': 'so figure the same date this year, December 12, for Standard and islands.'}
+ F0: EU Standard order-by date for 2026 is December 14
+    [1.2] holiday-shipping-cutoffs-2026: Standard | Monday, December 14 | Arrives by December 23
+    [0.9] holiday-shipping-cutoffs-2026: Order by these dates to have your gifts delivered by Thursday, December 24, 2026.
+ F1: islands and remote areas: December 7
+    [1.4] holiday-shipping-cutoffs-2026: Islands and remote areas (Standard only) | Monday, December 7 | 2 to 6 extra business days included
+    [0.6] holiday-shipping-cutoffs-2026: Power banks above 100 Wh ship by Standard only and must be ordered by Monday, December 7.
+=== sit-x056 returns,community-trap,outdated us docs=['exchanges', 'policy-updates']
+Q: I'm swapping a Kite Tab 11 for another color. A forum member said you only send the new one after the old one gets to the warehouse, about a week. How long will the swap take?
+A: The replacement ships as soon as the carrier scans the return (since March 4, 2026), without waiting for it to reach the warehouse.
+TRAP: {'doc': 'community-exchange-wait', 'claim': 'They only ship the replacement after the return reaches the warehouse, which takes about a week.'}
+ F0: replacement ships when the carrier scans the return
+    [1.6] exchanges: We ship the replacement by Standard shipping, free of charge, as soon as the carrier scans your return.
+    [1.4] policy-updates: We now ship the replacement for an exchange as soon as the carrier scans your return, instead of waiting until the return reaches us.
+ F1: rule since March 4, 2026
+    [1.3] policy-updates: March 4, 2026: faster exchanges
+    [0.4] policy-updates: June 30, 2026: SplitPay in the EU
+=== sit-x057 company,unanswerable us docs=[]
+Q: I live in Denver and I'd like to walk into a shop and hold the Kite Book laptop before I pay. Where is the nearest Kitebox shop?
+A: ABSTAIN
+=== sit-x058 company,unanswerable None docs=[]
+Q: Hi, I'm writing a school report about online electronics shops. Who runs Kitebox and who is the boss of the company?
+A: ABSTAIN
+=== sit-x059 products,unanswerable,product-specific us docs=[]
+Q: I edit video on my laptop and need to plug in a very fast external drive. I'm looking at the Kite Book 14 Pro, does one of its USB-C ports do Thunderbolt?
+A: ABSTAIN
+=== sit-x060 products,unanswerable,product-specific eu docs=[]
+Q: I have a high-end music phone and want to know which high-quality bluetooth audio formats the Kite Over-Ear 700 can receive, like LDAC or aptX
+A: ABSTAIN
+=== sit-x061 products,unanswerable,product-specific us docs=[]
+Q: My son wants to wear the Kite Over-Ear 700 headphones while playing on his PlayStation 5. Do they connect to it?
+A: ABSTAIN
+=== sit-x062 products,unanswerable,product-specific us docs=[]
+Q: I want to buy the big Kite Speaker Max for the kitchen and talk to it to ask Alexa for the weather. Does it work with Alexa?
+A: ABSTAIN
+=== sit-x063 products,unanswerable,product-specific eu docs=[]
+Q: iphone user here, thinking of Kite Buds 2 Pro. does saying hey Siri through the earbuds work, so I can control calls and music by voice?
+A: ABSTAIN
+=== sit-x064 products,unanswerable,product-specific us docs=[]
+Q: I'm comparing portable speakers in a spreadsheet and I have everyone's battery size in mAh except the Kite Speaker Max. How many mAh is its battery?
+A: ABSTAIN
+=== sit-x065 orders,unanswerable us docs=[]
+Q: Hi, I'm buying a pair of earbuds as a birthday present and I'd like the box to arrive already wrapped with a card. How do I add that at checkout?
+A: ABSTAIN
+=== sit-x066 pricing,unanswerable us docs=[]
+Q: I'm a high school teacher and I'd like a cheaper price on a tablet for my classroom. Is there a discount for people who teach?
+A: ABSTAIN
+=== sit-x067 pricing,unanswerable us docs=[]
+Q: I'm currently serving in the army. Is there a special price for soldiers on a Kite Book laptop?
+A: ABSTAIN
+=== sit-x068 pricing,unanswerable us docs=[]
+Q: I'm buying a simple tablet for my 72-year-old grandmother. do older people get a cheaper price?
+A: ABSTAIN

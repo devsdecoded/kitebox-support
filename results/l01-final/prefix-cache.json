@@ -1,0 +1,44 @@
+[
+ {
+  "step": "1 cold X",
+  "tokens_sent": 174664,
+  "question": "I'm in Texas. Does the return clock start when I place the order or when the package shows up?",
+  "prompt_tokens_evaluated": 174664,
+  "prefill_s": 309.95,
+  "gen_tokens": 64,
+  "gen_s": 83.12,
+  "load_s": 11.9,
+  "total_s": 405.78,
+  "placement": "29% GPU",
+  "gpu_mib": 3719,
+  "answer": "For customers in Texas (United States), the return window starts on the day the carrier marks your order as **delivered**, not on the day you placed the order.\n\nYou can return most items within **30 days** of the delivery date. Kitebox Plus members get **60 days**.\n\n*"
+ },
+ {
+  "step": "2 new question Y",
+  "tokens_sent": 174664,
+  "question": "I opened my earbuds and I just don't like how they sound. Can I send them back? I'm in the US.",
+  "prompt_tokens_evaluated": 174670,
+  "prefill_s": 10.26,
+  "gen_tokens": 64,
+  "gen_s": 81.03,
+  "load_s": 0.08,
+  "total_s": 92.13,
+  "placement": "29% GPU",
+  "gpu_mib": 3719,
+  "answer": "In the United States, earbuds and in-ear headphones can only be returned **unopened**, with the factory seal intact, unless they are defective.\n\nSince you opened the earbuds, you cannot return them for a change of mind. However, if the sound issue is due to a defect (e"
+ },
+ {
+  "step": "3 repeat X",
+  "tokens_sent": 174664,
+  "question": "I'm in Texas. Does the return clock start when I place the order or when the package shows up?",
+  "prompt_tokens_evaluated": 174664,
+  "prefill_s": 5.05,
+  "gen_tokens": 64,
+  "gen_s": 81.66,
+  "load_s": 0.06,
+  "total_s": 87.51,
+  "placement": "29% GPU",
+  "gpu_mib": 3719,
+  "answer": "For customers in Texas (United States), the return window starts on the day the carrier marks your order as **delivered**, not on the day you placed the order.\n\nYou can return most items within **30 days** of the delivery date. Kitebox Plus members get **60 days**.\n\n*"
+ }
+]

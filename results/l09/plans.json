@@ -1,0 +1,116 @@
+{
+ "versions": {
+  "postgres": "PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu",
+  "pgvector": "0.8.7",
+  "psycopg": "3.3.9"
+ },
+ "partial index": {
+  "filter written as a literal": [
+   "Limit",
+   "Index Scan using chunks_hnsw_eu"
+  ],
+  "filter bound as a parameter": [
+   "Limit",
+   "Index Scan using chunks_hnsw_eu"
+  ],
+  "prepared statement, force_custom_plan": [
+   "Limit",
+   "Index Scan using chunks_hnsw_eu"
+  ],
+  "prepared statement, force_generic_plan": [
+   "Limit",
+   "Sort",
+   "Seq Scan"
+  ]
+ },
+ "by table size (padded with random vectors in the real region mix)": [
+  {
+   "rows": 1912,
+   "hnsw build seconds": 2.0,
+   "hnsw only": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": false
+   },
+   "hnsw and a btree on region": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Index Scan using chunks_region"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": true
+   }
+  },
+  {
+   "rows": 5000,
+   "hnsw build seconds": 9.6,
+   "hnsw only": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": false
+   },
+   "hnsw and a btree on region": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Index Scan using chunks_region"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": true
+   }
+  },
+  {
+   "rows": 20000,
+   "hnsw build seconds": 70.9,
+   "hnsw only": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": false
+   },
+   "hnsw and a btree on region": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Index Scan using chunks_region"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": true
+   }
+  },
+  {
+   "rows": 50000,
+   "hnsw build seconds": 209.0,
+   "hnsw only": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Seq Scan"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": false
+   },
+   "hnsw and a btree on region": {
+    "plan": [
+     "Limit",
+     "Sort",
+     "Index Scan using chunks_region"
+    ],
+    "uses_hnsw": false,
+    "reads_an_index": true
+   }
+  }
+ ]
+}

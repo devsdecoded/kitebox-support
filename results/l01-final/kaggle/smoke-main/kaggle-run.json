@@ -1,0 +1,73 @@
+{
+ "mode": "smoke",
+ "steps": [
+  "B",
+  "C"
+ ],
+ "phases": {
+  "machine": 0,
+  "python packages": 20,
+  "ollama install": 79,
+  "servers and model": 37,
+  "smoke: GPU 1 warm check": 143,
+  "smoke: prefix-cache test on GPU 0": 314,
+  "full: B,C": 10909
+ },
+ "exit_codes": {
+  "prefix_cache": 0,
+  "experiment_B": 0,
+  "experiment_C": 0
+ },
+ "python": "3.13.16",
+ "gpus": [
+  "0, Tesla T4, 15360 MiB, 580.178.04",
+  "1, Tesla T4, 15360 MiB, 580.178.04"
+ ],
+ "cpus": 4,
+ "ram_gb": 32.9,
+ "pins": [
+  "openai==3.50.0",
+  "httpx==0.28.1",
+  "numpy==2.5.4",
+  "pydantic==2.14.3",
+  "pyyaml==6.0.3",
+  "rich==15.0.0",
+  "tokenizers==0.23.3",
+  "huggingface_hub==1.33.0"
+ ],
+ "elapsed_s": 11504,
+ "ollama_version": "Warning: could not connect to a running Ollama instance\nWarning: client version is 0.40.16",
+ "ollama_list": "NAME          ID              SIZE      MODIFIED               \nqwen3.5:4b    d8b0f5e9760c    3.3 GB    Less than a second ago",
+ "model_identical_to_laptop": true,
+ "model_digests_missing": [],
+ "model_digests_extra": [],
+ "warm_gpu1": {
+  "seconds": 143.4,
+  "reply": "OK",
+  "ps": {
+   "models": [
+    {
+     "name": "qwen3.5:4b",
+     "model": "qwen3.5:4b",
+     "size": 3140495604,
+     "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+     "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+       "qwen35"
+      ],
+      "parameter_size": "4.2B",
+      "quantization_level": "Q4_K_M"
+     },
+     "expires_at": "2026-11-18T12:58:34.61307129Z",
+     "size_vram": 3140495604,
+     "context_length": 4096,
+     "runner": "llamacpp"
+    }
+   ]
+  }
+ },
+ "gate_problems": []
+}

@@ -1,0 +1,2728 @@
+# Step 3 evidence mapping: policies + traps situations (golden format). Changed ids:
+# sit-p012: answer now opens with "No, it is not too late" (it opened with "Yes" to the question "Is it too late?")
+# sit-p107: q gained "still sealed" because the holiday-return advice in the answer needs an unopened tablet (opened tablets keep 15 days)
+
+- id: sit-p001
+  cat: region
+  region: us
+  q: bought kite buds 2 ten days ago, took the seal off and wore them on two runs. they hurt my ears. im in texas, i want my money back
+  a: No. In the US, earbuds and other in-ear headphones can only be returned unopened with the factory seal intact. Opened ones come back only if they are defective.
+  facts: [in the US opened in-ear headphones cannot be returned, only unopened with the seal intact, exception only if defective]
+  ev:
+  - [returns-us, 'For hygiene reasons, earbuds and other in-ear headphones can only be returned unopened, with the factory seal intact.']
+  - [returns-us, 'If your earbuds are defective, you can return them opened within the return window, or claim under the warranty after it.']
+  tags: [returns, region]
+- id: sit-p002
+  cat: region
+  region: eu
+  q: Hello, I live in the Netherlands and I opened my new Kite Buds 2 a week ago. They were delivered 10 days ago and I find them uncomfortable. May I still send them back for a refund?
+  a: Yes. In the EU opened earbuds can be returned, inside the 14-day withdrawal period or the 30-day policy. Unless she is a Plus member she pays the 4.95 euro prepaid return label, which is deducted from the refund.
+  facts: [in the EU opened earbuds can be returned, within the 14-day withdrawal period or the 30-day policy, EUR 4.95 return label deducted unless Plus]
+  ev:
+  - [returns-eu, 'In the EU you can return earbuds and in-ear headphones even if you have opened them, within the withdrawal period or the 30-day policy.']
+  - [returns-eu, 'We offer a prepaid return label for €4.95, which we deduct from your refund.']
+  - [returns-eu, Kitebox Plus members never pay for return labels.]
+  tags: [returns, region]
+- id: sit-p003
+  cat: ambiguous
+  region: null
+  q: hi, tried my new kite buds 2 for 3 days, the fit is bad. can i send them back?
+  a: It depends on the region. In the US opened earbuds cannot be returned unless defective. In the EU opened earbuds can be returned within the 14-day withdrawal period or the 30-day policy.
+  facts: ['US: opened in-ear headphones cannot be returned unless defective', 'EU: opened earbuds can be returned', answer depends on where she lives]
+  ev:
+  - [returns-us, 'For hygiene reasons, earbuds and other in-ear headphones can only be returned unopened, with the factory seal intact.']
+  - [returns-us, 'If your earbuds are defective, you can return them opened within the return window, or claim under the warranty after it.']
+  - [returns-eu, 'In the EU you can return earbuds and in-ear headphones even if you have opened them, within the withdrawal period or the 30-day policy.']
+  tags: [returns, region-ambiguous]
+- id: sit-p004
+  cat: date
+  region: us
+  q: I'm a Plus member in Ohio. My Kite Book 14 arrived 2026-11-08, I've set it up and used it but I really don't like the keyboard. I want to send it back today, I assume I have 60 days with Plus?
+  a: Opened laptops have a 15-day window from delivery and Plus does not extend it, so he can return it until 2026-11-23. A 15% charge applies because it is opened and not defective, but Plus members pay no return shipping.
+  facts: [opened laptop window is 15 days and Plus does not extend it, last day is 2026-11-23, 15% restocking fee applies in the US, Plus pays no return shipping]
+  ev:
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  - [returns-us, Kitebox Plus does not extend the 15-day window.]
+  - [returns-us, A 15% restocking fee applies to opened laptops and tablets that are not defective.]
+  - [returns-us, Kitebox Plus members never pay return shipping.]
+  tags: [returns, date]
+- id: sit-p005
+  cat: date
+  region: us
+  q: got my Kite Tab 11 on 2026-11-02, been using it, today i want to return it cause i changed my mind. i read holiday purchases can be returned till end of january so that should be fine right
+  a: No. An opened tablet has a 15-day window and the holiday window does not apply to it. His window ended on 2026-11-17, so a change-of-mind return is no longer possible. If the tablet is faulty, the warranty applies.
+  facts: [opened tablets have a 15-day window, holiday extension does not apply to opened laptops and tablets, window ended 2026-11-17]
+  ev:
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  - [holiday-returns-2026, Opened laptops and tablets keep their 15-day return window.]
+  - [holiday-returns-2026, The holiday extension does not apply to them.]
+  tags: [returns, date]
+- id: sit-p006
+  cat: date
+  region: eu
+  q: Hello. I am in Germany. I get my Kite Book 14 on 2026-11-03, I open and use it. Now I dont like. Can I return, it is 17 days after delivery?
+  a: No. The legal withdrawal right lasts 14 days from receipt and the store policy for opened laptops is 15 days, so both ended by 2026-11-18. The holiday extension does not cover opened laptops and tablets.
+  facts: [14-day withdrawal period has ended, opened laptops have 15 days under store policy, holiday window does not apply to opened laptops]
+  ev:
+  - [returns-eu, In the first 14 days you have the full legal right of withdrawal.]
+  - [returns-eu, Opened laptops and tablets can be returned within 15 days of delivery under the store policy.]
+  - [holiday-returns-2026, The holiday extension does not apply to them.]
+  tags: [returns, region, date]
+- id: sit-p007
+  cat: exception
+  region: us
+  q: Hello dear. My grandson gave me a Kite Tab 11 and it came on 2026-11-06. It is still sealed in the box and I don't want it. Can I send it back, and will it cost me anything?
+  a: Yes. An unopened tablet follows the normal window with no charge for opening it. Because it was delivered between Nov 1 and Dec 24, she can return it until 2027-01-31. She pays the 6.95 dollar return shipping unless she is a Plus member.
+  facts: [unopened tablets follow the normal window with no restocking fee, holiday window gives until 2027-01-31, return shipping fee of $6.95 for change of mind]
+  ev:
+  - [returns-us, Unopened laptops and tablets follow the normal 30-day window with no fee.]
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  - [returns-us, 'For any other return, a $6.95 return shipping fee is deducted from your refund.']
+  - [returns-us, Kitebox Plus members never pay return shipping.]
+  tags: [returns, exception]
+- id: sit-p008
+  cat: date
+  region: us
+  q: Good morning. I am a Plus member living in Oregon. My Kite Over-Ear 700 headphones were delivered on 2026-10-05. I have used them for a month and I would like my money back today, 2026-11-20. Is that still possible?
+  a: Yes. Plus members have 60 days from delivery, so he can return until 2026-12-04. Over-ear headphones can be returned opened, and Plus members never pay return shipping. The holiday window does not matter because delivery was before November 1.
+  facts: [Plus members have 60 days from delivery, last day is 2026-12-04, over-ear headphones can be returned opened, no return shipping for Plus]
+  ev:
+  - [returns-us, Kitebox Plus members get 60 days.]
+  - [returns-us, Over-ear and on-ear headphones follow the normal 30-day window and can be returned opened.]
+  - [returns-us, Kitebox Plus members never pay return shipping.]
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  tags: [returns, date]
+- id: sit-p009
+  cat: date
+  region: us
+  q: got over-ear headphones delivered 2026-10-15. wanna return them today 2026-11-20. i saw the holiday return news so im covered right. not plus btw
+  a: No. The standard 30-day window ended on 2026-11-14. The holiday window only covers items delivered between November 1 and December 24, 2026, and his were delivered earlier.
+  facts: [30 days from delivery ended 2026-11-14, 'holiday window only for items delivered Nov 1 to Dec 24, 2026']
+  ev:
+  - [returns-us, Most items bought from Kitebox can be returned within 30 days of the delivery date for a refund to your original payment method.]
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  tags: [returns, date]
+- id: sit-p010
+  cat: region
+  region: us
+  q: Hi, I'm buying a Kite Speaker Max today as a Christmas present for my brother, it should get to him around December 1. If he doesn't like it, how long will he have to send it back? I'm not a Plus member.
+  a: Delivered between Nov 1 and Dec 24, 2026 means the holiday window applies, so it can be returned until 2027-01-31. The recipient can start a return with the packing slip and gets a gift card.
+  facts: [holiday window until 2027-01-31 for deliveries Nov 1 to Dec 24, recipient can return a gift with the packing slip]
+  ev:
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  - [start-a-return, Select Return a gift on the returns page and enter the order number from the packing slip.]
+  - [start-a-return, 'If someone sent you a gift, you can return it for a Kitebox gift card instead of a refund to the buyer.']
+  tags: [returns, region]
+- id: sit-p011
+  cat: multi-hop
+  region: us
+  q: I'm a Plus member and my Kite Speaker Max should be delivered on 2026-12-12. What's the last day I can return it?
+  a: Plus gives 60 days, which ends 2027-02-10. That is later than the holiday date of January 31, 2027, so the later date applies.
+  facts: [Plus window is 60 days from delivery, ends 2027-02-10, later of the holiday date and the normal window applies]
+  ev:
+  - [kitebox-plus, 60-day returns instead of 30 days (opened laptops and tablets keep their 15-day window)]
+  - [holiday-returns-2026, 'If your normal return window ends later than January 31, the later date applies.']
+  - [holiday-returns-2026, 'Two more cases, both delivered on December 10, 2026: a Kitebox Plus member''s speaker can be returned until February 8, 2027, because the 60-day window ends after January 31, so the later date applies.']
+  tags: [returns, date, multi-hop]
+- id: sit-p012
+  cat: region
+  region: eu
+  q: Hi! My Kite Speaker Max arrived in France on 2026-11-12. Today is the 20th and I'd like to send it back, the bass is not what I expected. I'm not a Plus member. Is it too late?
+  a: No, it is not too late. It was delivered during the holiday period, so she can return it until 2027-01-31. She pays the 4.95 euro prepaid return label, deducted from the refund. Starting the return is done from the order with Return items.
+  facts: [holiday window until 2027-01-31, EUR 4.95 return label deducted for non-Plus, start from Return items in the order]
+  ev:
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  - [returns-eu, 'We offer a prepaid return label for €4.95, which we deduct from your refund.']
+  - [start-a-return, Find the order and select Return items.]
+  tags: [returns, region]
+- id: sit-p013
+  cat: exception
+  region: us
+  q: bought a cheap kite cable, product page said final sale. it works fine but i ordered the wrong length lol. can i send it back for a refund?
+  a: No. In the US items marked Final Sale cannot be returned.
+  facts: [Final Sale items cannot be returned in the US]
+  ev:
+  - [returns-us, Items marked Final Sale on the product page]
+  tags: [returns, exception]
+- id: sit-p014
+  cat: exception
+  region: eu
+  q: Hola, I live in Spain. I received a cable on 2026-11-11, the shop page said final sale. Now 9 days later I changed my mind. Can I return it?
+  a: Yes, because he is still within 14 days of receiving it. Final Sale items in the EU can be returned during the legal 14-day withdrawal period, but the 30-day store policy does not apply to them.
+  facts: [Final Sale items in the EU can be returned during the 14-day withdrawal right, the 30-day policy does not apply to Final Sale, he is inside 14 days]
+  ev:
+  - [returns-eu, Items marked Final Sale can still be returned within your 14-day right of withdrawal.]
+  - [returns-eu, The 30-day Kitebox return policy does not apply to them.]
+  tags: [returns, region, exception]
+- id: sit-p015
+  cat: exception
+  region: us
+  q: oh no i bought a 100 dollar gift card by accident, for the wrong person. can i send it back for a refund??
+  a: No. Gift cards cannot be returned or exchanged for cash, except where the law requires it.
+  facts: [gift cards cannot be returned, no exchange for cash except where required by law]
+  ev:
+  - [gift-cards, 'Gift cards cannot be returned or exchanged for cash, except where the law requires it.']
+  - [returns-us, Gift cards]
+  tags: [returns, exception]
+- id: sit-p016
+  cat: exception
+  region: eu
+  q: Good day. I bought a digital gift card in Italy. I opened the email and looked at the code, then I decided I did not want it. Can I get a refund if I ask within a few days?
+  a: No. Digital gift card codes cannot be returned once the code has been revealed and the customer has agreed to lose the right of withdrawal.
+  facts: [digital gift card codes cannot be returned once revealed, the right of withdrawal is lost once revealed]
+  ev:
+  - [returns-eu, 'Digital gift card codes, once you have revealed the code and agreed to lose your right of withdrawal']
+  tags: [returns, region, exception]
+- id: sit-p017
+  cat: exception
+  region: us
+  q: I got my initials engraved on my Kite thing and the engraving looks great but honestly I regret buying it. can I return it?
+  a: No. Custom-engraved items cannot be returned.
+  facts: [custom-engraved items cannot be returned]
+  ev:
+  - [returns-us, Custom-engraved items]
+  tags: [returns, exception]
+- id: sit-p018
+  cat: multi-hop
+  region: us
+  q: I bought a Kite Tab 11 together with the protection plan two weeks ago. I'm sending the tablet back. What happens to the protection plan I paid for?
+  a: The plan is cancelled automatically and refunded in full when the product is returned. Care plans cannot be returned in the usual way, they are cancelled instead.
+  facts: [returning the product cancels the Kitebox Care plan automatically, refunded in full, Care plans are cancelled instead of returned]
+  ev:
+  - [kitebox-care, 'If you return the product itself, the plan is cancelled automatically and refunded in full.']
+  - [kitebox-care-terms, 'Kitebox Care plans cannot be returned in the usual way, so you cancel them instead, as the return policy explains.']
+  - [returns-us, Kitebox Care protection plans (you cancel these instead; see Kitebox Care)]
+  tags: [returns, care, multi-hop, exception]
+- id: sit-p019
+  cat: direct
+  region: us
+  q: I bought the laptop bundle that comes with a sleeve. love the laptop but I just want to send back the sleeve and keep the rest, is that ok?
+  a: No. Bundles must be returned complete because the bundle price is a single price.
+  facts: [bundles cannot be partly returned, bundle price is a single price]
+  ev:
+  - [returns-us, 'Bundles must be returned complete, because the bundle price is a single price.']
+  tags: [returns]
+- id: sit-p020
+  cat: multi-hop
+  region: us
+  q: Hello, I'm not very good with this. I'm sending back my Kite Watch S and the package left yesterday but I forgot to remove it from my phone app and to turn off Kite Find. What do I do now?
+  a: A device still locked to an account cannot be processed. She should contact support with her order number; they may ask her to remove the lock remotely from her account.
+  facts: [devices still locked to an account cannot be processed, contact us with the order number, may be asked to remove the lock remotely]
+  ev:
+  - [wipe-device-before-return, We cannot process a return for a device that is still locked to an account.]
+  - [wipe-device-before-return, Contact us with the order number.]
+  - [wipe-device-before-return, 'For a locked device, we may ask you to remove the lock remotely from your account.']
+  - [returns-us, 'Sign out of every account on it and turn off any device lock, such as Kite Find.']
+  tags: [returns, multi-hop]
+- id: sit-p021
+  cat: direct
+  region: us
+  q: I want to return a speaker but I dont have a printer at home. How can I send it back? Thank you
+  a: She can pick a QR code instead of a printed label when she starts the return and show it at a carrier drop-off point. No printer is needed.
+  facts: [choose the QR code option when starting the return, show it at a carrier drop-off point, no printer needed]
+  ev:
+  - [start-a-return, 'Pick how you want to send it back: a printable prepaid label, or a QR code you show at a carrier drop-off point.']
+  - [start-a-return, No printer is needed for the QR code.]
+  tags: [returns]
+- id: sit-p022
+  cat: exception
+  region: us
+  q: I bought a Kite Charge 65 Duo without making an account and now I cant find a Return items button anywhere. I want to send it back
+  a: Guest orders are returned through chat. He gives the assistant the order number and the email used at checkout.
+  facts: [guest orders are returned through chat, needs the order number and checkout email]
+  ev:
+  - [start-a-return, 'Guest orders are returned through chat: give the assistant your order number and the email address you used at checkout.']
+  tags: [returns, exception]
+- id: sit-p023
+  cat: direct
+  region: null
+  q: i ordered something 2 days ago, it says shipped but hasnt arrived and theres no button to return it?? why not and what can i do
+  a: The return button only shows after the order is delivered. Once shipped, it can no longer be cancelled, so she can refuse the delivery or return it after it arrives.
+  facts: [Return items does not appear until the order is delivered, she can refuse the delivery for a full refund, or return it after it arrives]
+  ev:
+  - [start-a-return, 'the order has not been delivered yet (you can cancel it instead, or refuse the delivery),']
+  - [cancel-or-change-order, 'Return it after it arrives, under the normal return policy for your region.']
+  - [cancel-or-change-order, 'When it comes back to us, we refund you in full, including shipping.']
+  tags: [returns, orders]
+- id: sit-p024
+  cat: date
+  region: us
+  q: I started a return online on 2026-11-03 for a speaker that came on 2026-10-28 but I never dropped the package off. Now it's 2026-11-20 and the label doesn't work anymore. Not a Plus member. What can I do?
+  a: The return authorization is valid 14 days, so it expired on 2026-11-17. He can start a new return as long as he is inside the 30-day window, which runs until 2026-11-27.
+  facts: [return authorization valid for 14 days, expired 2026-11-17, start a new return before the window ends on 2026-11-27]
+  ev:
+  - [start-a-return, Your return authorization is valid for 14 days.]
+  - [start-a-return, 'If we have not received a carrier scan within 14 days of starting the return, the authorization expires and you will need to start a new return, as long as you are still inside the return window.']
+  - [returns-us, Most items bought from Kitebox can be returned within 30 days of the delivery date for a refund to your original payment method.]
+  tags: [returns, date]
+- id: sit-p026
+  cat: direct
+  region: us
+  q: Hi. I got a Kite Speaker Max for my birthday and I don't want it. I'd rather the person who gave it to me doesn't find out I'm sending it back. Is that possible?
+  a: She can use Return a gift on the returns page and enter the order number from the packing slip. She gets a Kitebox gift card instead of a refund to the buyer, and the buyer is not told.
+  facts: [use Return a gift with the order number from the packing slip, she receives a Kitebox gift card, the buyer is not told]
+  ev:
+  - [start-a-return, Select Return a gift on the returns page and enter the order number from the packing slip.]
+  - [start-a-return, 'If someone sent you a gift, you can return it for a Kitebox gift card instead of a refund to the buyer.']
+  - [start-a-return, The buyer is not told about the return.]
+  tags: [returns]
+- id: sit-p028
+  cat: exception
+  region: us
+  q: Hello, I bought a Renewed Kite Book 14 and used it for ten days. I changed my mind and want to return it. Since it's opened, will there be a restocking charge?
+  a: No restocking fee is ever charged on Renewed products. Renewed laptops follow the normal window including the 15-day limit for laptops and tablets, so he is inside it.
+  facts: [no restocking fee on Renewed products, Renewed laptops follow the 15-day window]
+  ev:
+  - [renewed-and-open-box, The restocking fee is never charged on Renewed products.]
+  - [renewed-and-open-box, 'Returns: Renewed products follow the normal return window, including the 15-day window for laptops and tablets.']
+  tags: [returns, exception]
+- id: sit-p029
+  cat: exception
+  region: us
+  q: Plus member here. I bought an open-box Kite Tab 11 on sale, it was delivered 2026-11-10 and I want to return it now. I think Plus gives me 60 days and the holiday window gives me until January. Right?
+  a: Open-box products can be returned within 15 days of delivery, and neither Plus nor the holiday window extends that. He has until 2026-11-25.
+  facts: [open-box products can be returned within 15 days, Plus does not extend the window, holiday window does not extend it, last day 2026-11-25]
+  ev:
+  - [renewed-and-open-box, 'Returns: open-box products can be returned within 15 days of delivery.']
+  - [renewed-and-open-box, 'Kitebox Plus does not extend this window, and neither does the holiday return window.']
+  - [holiday-returns-2026, Open-box items keep their 15-day return window.]
+  tags: [returns, exception]
+- id: sit-p030
+  cat: multi-hop
+  region: us
+  q: Hi, I'm the office manager. Our company bought 3 opened laptops on a business account and one was delivered 12 days ago, I need to return it. I heard Plus gives 60 days and business orders get 30 days. Which is it?
+  a: Business orders have 30 days, with no Plus extension, but opened laptops and tablets still follow the 15-day window and a 15% restocking fee if not defective. 12 days is inside the 15 days.
+  facts: [business orders have a 30-day window without Plus, opened laptops keep the 15-day window, 15% restocking fee in the US]
+  ev:
+  - [business-orders, Business orders can be returned within 30 days of the delivery date.]
+  - [business-orders, The Kitebox Plus extension to 60 days does not apply to business orders.]
+  - [business-orders, Opened laptops and tablets can be returned within 15 days of delivery.]
+  - [business-orders, A 15% restocking fee applies to opened laptops and tablets that are not defective.]
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  tags: [returns, business, multi-hop]
+- id: sit-p031
+  cat: direct
+  region: us
+  q: I returned my headphones but since then I replaced the card I paid with. can the refund go to my new card instead? this is annoying
+  a: No. Refunds always go to the original payment method; they cannot be sent to a different card or account.
+  facts: [refund goes to the original payment method, cannot be sent to a different card or account]
+  ev:
+  - [refunds, 'Once we have received and inspected your return, we issue the refund to the original payment method.']
+  - [refunds, We cannot send a refund to a different card or account.]
+  tags: [refunds]
+- id: sit-p032
+  cat: date
+  region: us
+  q: The order page says Refund issued on Friday 2026-11-13 and I paid with PayPal. It's 2026-11-20 and no money. Is something wrong?
+  a: PayPal refunds show up within 3 to 5 business days after issue. Counted from 2026-11-13, day 5 is today, 2026-11-20. If it does not appear after today, he should contact support with the order number.
+  facts: [PayPal refund takes 3 to 5 business days, 5th business day is 2026-11-20, if it is late contact us with the order number]
+  ev:
+  - [refunds, 'PayPal, Apple Pay or Google Pay | 3 to 5 business days']
+  - [refunds, 'Count business days from the refund date, using the table above.']
+  - [refunds, 'If the time in the table has passed, contact us with your order number and we will send you the refund reference to give to your bank.']
+  tags: [refunds, date]
+- id: sit-p033
+  cat: date
+  region: us
+  q: ORDER PAGE SAID REFUND ISSUED ON MONDAY 2026-10-26, I PAID BY CARD. ITS 2026-11-20 AND MY STATEMENT SHOWS NOTHING!! WHAT IS GOING ON
+  a: Card refunds take 5 to 10 business days after issue, which ended on 2026-11-09. As that time has passed, he should contact support with the order number so they send the refund reference for his bank.
+  facts: [card refunds take 5 to 10 business days, that period ended 2026-11-09, contact us for the refund reference to give the bank]
+  ev:
+  - [refunds, 'Credit or debit card | 5 to 10 business days, depending on your bank']
+  - [refunds, 'Count business days from the refund date, using the table above.']
+  - [refunds, 'If the time in the table has passed, contact us with your order number and we will send you the refund reference to give to your bank.']
+  tags: [refunds, date]
+- id: sit-p034
+  cat: multi-hop
+  region: us
+  q: I bought a 600 dollar laptop with SplitPay in the US and I paid the first two installments. I'm returning it now, how does the refund work?
+  a: The refund first reduces the installments he still owes and the plan is adjusted within 3 business days. If the refund is larger than what he still owes, the rest goes back to the card he used for SplitPay.
+  facts: [plan adjusted within 3 business days, refund reduces remaining installments first, any excess goes back to the card]
+  ev:
+  - [refunds, SplitPay installments | Your plan is adjusted within 3 business days]
+  - [refunds, 'For SplitPay, the refund first reduces the installments you still owe.']
+  - [refunds, 'If the refund is larger than what you still owe, the rest goes back to the card you used for your SplitPay payments.']
+  - [payment-methods, 'If you return an item, SplitPay adjusts your plan.']
+  tags: [refunds, payments, multi-hop]
+- id: sit-p035
+  cat: multi-hop
+  region: us
+  q: I paid a 300 dollar order with a 100 dollar gift card and the rest with my Visa, and I returned the whole thing. Where does each part of the money go?
+  a: The 100 dollars paid with the gift card comes back as a new gift card sent by email right away, and the 200 dollars paid by card goes back to the Visa card.
+  facts: [gift card portion refunded to a new gift card by email immediately, card portion goes back to the card]
+  ev:
+  - [split-payments-and-gift-cards, 'If you return an item you paid for partly with gift cards, the amount you paid with gift cards is refunded to a new gift card, which you receive by email right away.']
+  - [split-payments-and-gift-cards, The amount you paid with a card goes back to the card.]
+  - [refunds, 'Kitebox gift card | Immediately, as a new gift card']
+  tags: [refunds, payments, multi-hop]
+- id: sit-p036
+  cat: direct
+  region: us
+  q: I spent 500 dollars on stuff, my points turned into a 5 dollar reward which I already used, and now I'm returning a 100 dollar item from that order. Do the points matter for my refund?
+  a: Points earned on the returned item are removed. If they were already turned into a reward, the value of the reward is deducted from his refund.
+  facts: [points earned on returned items are removed, if already turned into a reward the reward value is deducted from the refund]
+  ev:
+  - [refunds, Points you earned on returned items are removed from your account.]
+  - [refunds, 'If you have already turned those points into a reward, we deduct the reward''s value from your refund.']
+  tags: [refunds, rewards]
+- id: sit-p037
+  cat: arithmetic
+  region: us
+  q: I'm not a Plus member. I bought a 60 dollar item with no promo code and I'm returning it because I changed my mind. Ignoring sales tax, how much do I get back?
+  a: The 60 dollars minus the 6.95 dollar return shipping fee, so 53.05 dollars, plus the sales tax he paid on it. The original shipping is not refunded because the return is not Kitebox's mistake.
+  facts: [refund is $60 minus $6.95 = $53.05, sales tax on the item is refunded too, original shipping not refunded]
+  ev:
+  - [returns-us, 'For any other return, a $6.95 return shipping fee is deducted from your refund.']
+  - [refunds, Any sales tax you paid on a returned item is refunded with it.]
+  - [refunds, 'We refund the original shipping cost only when the return is our mistake: the item was defective, damaged in transit, or not what you ordered.']
+  tags: [refunds, numeric, returns]
+- id: sit-p038
+  cat: arithmetic
+  region: eu
+  q: Hello, I'm in the EU. I bought headphones for 120 euros, no code, I am not Plus, and I am sending them back on day 20 because I changed my mind. How much will arrive in my account?
+  a: 120 euros minus the 4.95 euro prepaid return label, so 115.05 euros.
+  facts: [EUR 4.95 prepaid return label is deducted, refund is EUR 115.05]
+  ev:
+  - [returns-eu, 'We offer a prepaid return label for €4.95, which we deduct from your refund.']
+  tags: [refunds, region, numeric]
+- id: sit-p039
+  cat: arithmetic
+  region: eu
+  q: Hi, I ordered in Belgium a 32 euro item with Express delivery, which was 11.95 euros. Within a week I'm cancelling the whole order. Does the Express fee come back to me as well?
+  a: She gets the item price and the cost of the cheapest standard delivery (4.95 euros for this order), but not the extra for Express.
+  facts: [whole-order withdrawal refunds standard delivery, 'only the cheapest standard delivery cost is refunded, not Express']
+  ev:
+  - [shipping-eu, 'Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95']
+  - [returns-eu, 'If you withdraw from the whole order, we refund standard delivery too.']
+  - [returns-eu, 'If you chose a delivery method more expensive than standard delivery, such as Express, we refund only the cost of our cheapest standard delivery option.']
+  tags: [refunds, region, numeric, exception]
+- id: sit-p040
+  cat: region
+  region: eu
+  q: Hello, I ordered three things in Austria and paid standard delivery. I only want to return one of them. Will I get the delivery cost back?
+  a: No. Returning only part of the order is the store policy and not a legal right, so the items are refunded but not the standard delivery cost.
+  facts: [partial return is store policy, standard delivery cost is not refunded for part of the order]
+  ev:
+  - [returns-eu, 'If you send back only part of your order, that is our own return policy rather than a legal right, and we refund the items but not the standard delivery cost.']
+  tags: [refunds, region]
+- id: sit-p041
+  cat: multi-hop
+  region: us
+  q: Nobody was home for my order, the carrier tried twice and then left it at a pickup point and I didn't go get it. Now it went back to Kitebox. I expect ALL my money back, right?
+  a: If a package comes back because nobody collected it, the order is refunded minus the original shipping cost.
+  facts: [uncollected package returned to Kitebox is refunded minus original shipping]
+  ev:
+  - [delivery-problems, 'When it comes back, we refund the order, minus the original shipping cost.']
+  - [refunds, 'We refund the original shipping cost only when the return is our mistake: the item was defective, damaged in transit, or not what you ordered.']
+  tags: [refunds, delivery, multi-hop]
+- id: sit-p042
+  cat: arithmetic
+  region: us
+  q: Plus member. My order was a 150 dollar speaker and a 50 dollar charger, with code SAVE20 for 20 dollars off orders of 100 or more. I'm returning just the speaker. How much do I get back, ignoring tax?
+  a: 150 dollars minus 20 dollars, so 130 dollars. After the return the order is only 50 dollars, below the 100 dollar minimum, so the full discount is deducted. Plus members pay no return shipping.
+  facts: [remaining order falls below the minimum spend, the full 20 dollar discount is deducted, refund is $130, no return fee for Plus]
+  ev:
+  - [promo-codes, 'If you return enough items that the order no longer meets the code''s minimum spend, the full discount is deducted from your refund.']
+  - [returns-us, Kitebox Plus members never pay return shipping.]
+  tags: [refunds, numeric, exception]
+- id: sit-p043
+  cat: multi-hop
+  region: us
+  q: I bought 200 dollar headphones and a 40 dollar cable with a promo code for 24 dollars off orders of 150 or more. I only want to return the cable, changed my mind. How much do I get back, not counting sales tax?
+  a: The 24 dollar discount is shared by price, so the cable carries 4 dollars. The remaining 200 dollar order still meets the 150 dollar minimum. Refund is 40 minus 4 minus the 6.95 dollar return fee, so 29.05 dollars, plus the sales tax on the cable.
+  facts: ['discount is shared in proportion to price: cable share $4', order still meets minimum spend, return shipping fee $6.95 deducted, refund is $29.05 plus tax]
+  ev:
+  - [promo-codes, 'When you return part of an order that used a promo code, the discount is shared across all the items in proportion to their price, and each item''s share is deducted from its refund.']
+  - [promo-codes, 'If you return enough items that the order no longer meets the code''s minimum spend, the full discount is deducted from your refund.']
+  - [returns-us, 'For any other return, a $6.95 return shipping fee is deducted from your refund.']
+  - [refunds, Any sales tax you paid on a returned item is refunded with it.]
+  tags: [refunds, numeric, multi-hop]
+- id: sit-p045
+  cat: direct
+  region: us
+  q: got white kite buds 2 but id like black ones instead. how does that work and how long does it take?
+  a: That is an exchange for the same product in another color. Exchanges follow the return deadlines. He starts it with Return items, picks Exchange and the new color. The replacement ships free by Standard as soon as the carrier scans his return.
+  facts: [exchange is the same product in another color or capacity, same deadlines as returns, replacement ships free by Standard when the carrier scans the return]
+  ev:
+  - [exchanges, 'An exchange swaps an item for the same product in a different color or capacity, for example Kite Buds 2 in white instead of black, or a Kite Tab 11 with 256 GB instead of 128 GB.']
+  - [exchanges, 'Exchanges follow the same deadlines as returns, so you can exchange an item for as long as you could return it.']
+  - [exchanges, 'We ship the replacement by Standard shipping, free of charge, as soon as the carrier scans your return.']
+  tags: [exchanges]
+- id: sit-p046
+  cat: multi-hop
+  region: null
+  q: hi, i want to swap my opened kite buds 2 for another color, theyre not broken. where do you even ship from, not sure how this works
+  a: It depends on region. In the US opened earbuds cannot be returned or exchanged unless defective. In the EU opened earbuds can be exchanged within the return period.
+  facts: ['US: opened earbuds cannot be exchanged unless defective', 'EU: opened earbuds can be exchanged within the return period']
+  ev:
+  - [returns-us, 'For hygiene reasons, earbuds and other in-ear headphones can only be returned unopened, with the factory seal intact.']
+  - [returns-eu, 'In the EU you can return earbuds and in-ear headphones even if you have opened them, within the withdrawal period or the 30-day policy.']
+  - [exchanges, 'In the United States, opened earbuds and in-ear headphones cannot be returned, and that includes exchanges, unless they are defective.']
+  - [exchanges, 'In the EU, opened earbuds can be exchanged within the return period.']
+  tags: [exchanges, multi-hop]
+- id: sit-p047
+  cat: arithmetic
+  region: us
+  q: so I bought the Kite Tab 11 with 128 GB and I want the 256 GB one instead, its more expensive. what would I pay?
+  a: He pays only the price difference, charged to his original payment method when the replacement ships. If the new version were cheaper, the difference would be refunded after they receive the return.
+  facts: [price difference charged to the original payment method when the replacement ships, 'cheaper version: difference refunded after the return arrives']
+  ev:
+  - [exchanges, 'If the new version costs more, we charge the difference to your original payment method when the replacement ships.']
+  - [exchanges, 'If it costs less, we refund the difference after we receive your return.']
+  tags: [exchanges, numeric]
+- id: sit-p048
+  cat: direct
+  region: us
+  q: I'm swapping my speaker for another color but the color sold out before the replacement shipped. What happens now?
+  a: The exchange is cancelled and the original item is refunded once it reaches Kitebox.
+  facts: [if the color runs out the exchange is cancelled, the original item is refunded once it arrives]
+  ev:
+  - [exchanges, 'If the color or capacity you picked runs out before we ship it, we cancel the exchange and refund the original item instead, once it reaches us.']
+  tags: [exchanges]
+- id: sit-p050
+  cat: date
+  region: us
+  q: Tracking says delivered 2026-11-17 but there is nothing at my door. Its 2026-11-20 now. I checked the porch, the mailbox and asked the neighbors. Where is my order
+  a: He has waited more than 48 hours, so he can contact support now. He must do it within 14 days of the delivery date, which is until 2026-12-01. They open an investigation that takes up to 5 business days and then send a replacement or refund.
+  facts: [wait 48 hours after the delivered scan, 'contact within 14 days of delivery, until 2026-12-01', investigation takes up to 5 business days, replacement or refund]
+  ev:
+  - [delivery-problems, Wait 48 hours after the delivered scan.]
+  - [delivery-problems, 'If it still has not turned up, contact us within 14 days of the delivery date.']
+  - [delivery-problems, 'We open an investigation with the carrier, which takes up to 5 business days.']
+  - [delivery-problems, 'If the carrier cannot find the package, we send a replacement or refund you, whichever you prefer.']
+  tags: [delivery, date]
+- id: sit-p051
+  cat: direct
+  region: us
+  q: HELP the carrier marked my package delivered 3 hours ago and I'm home and there's nothing outside. should I call support right now??
+  a: Carriers sometimes mark a package a little before delivering it. He should wait 48 hours after the delivered scan, check around the home, ask neighbors and look at the delivery photo before contacting support.
+  facts: [wait 48 hours after the delivered scan, 'check porch, mailbox, neighbors and delivery photo']
+  ev:
+  - [delivery-problems, Wait 48 hours after the delivered scan.]
+  - [delivery-problems, 'Check the delivery photo in the carrier''s tracking page, if there is one.']
+  - [delivery-problems, 'Check around your home: porch, mailbox, garage, side doors and your building''s mailroom.']
+  tags: [delivery]
+- id: sit-p052
+  cat: direct
+  region: us
+  q: my standard shipment hasnt moved in tracking for 8 business days. a friend said just wait till the carrier investigation finishes. is that right? this is ridiculous
+  a: After 7 business days without change on a Standard shipment it may be lost. He can contact support now and they either reship or refund; he does not need to wait for the carrier's investigation.
+  facts: [7 business days without change on Standard means possibly lost, reship or refund, no need to wait for the carrier's investigation]
+  ev:
+  - [delivery-problems, 'If tracking has not changed for 7 business days on a Standard shipment, or for 3 business days on an Express or Next Day shipment, the package may be lost in transit.']
+  - [delivery-problems, 'Contact us and we will either reship your order or refund you, depending on stock and what you prefer.']
+  - [delivery-problems, You do not need to wait for the carrier's own investigation.]
+  tags: [delivery]
+- id: sit-p053
+  cat: direct
+  region: us
+  q: Delivery guy just handed me my Kite Book box and the corner is crushed and wet. I'm still at the door, haven't taken it. What should I do?
+  a: He can refuse the delivery. When it returns to Kitebox he gets a full refund including shipping. If he accepts it, he must report the damage within 48 hours with photos.
+  facts: [can refuse a visibly damaged delivery, full refund including shipping when it comes back, if accepted report within 48 hours]
+  ev:
+  - [damaged-packaging-vs-damaged-product, 'If the package is visibly damaged when the carrier hands it to you, you can refuse the delivery.']
+  - [damaged-packaging-vs-damaged-product, 'When it returns to us, we refund you in full, including shipping.']
+  - [damaged-packaging-vs-damaged-product, 'If you accept it, report the damage within 48 hours.']
+  tags: [delivery, orders]
+- id: sit-p054
+  cat: date
+  region: us
+  q: Sorry to bother you. My Kite Speaker Max was delivered on 2026-11-12 and the box looked fine, but I only opened it today, 2026-11-20, and the speaker casing is cracked. Can you help?
+  a: More than 48 hours have passed, so it is treated as a defect and not as transit damage. He is still within the return window, so he can return it as defective for a replacement or full refund, with free return shipping. They also review the photos.
+  facts: [damage found after 48 hours is treated as a defect, within the return window return it as defective, replacement or full refund, return shipping is free]
+  ev:
+  - [damaged-packaging-vs-damaged-product, 'If you find a problem with the product more than 48 hours after delivery, it is treated as a defect.']
+  - [damaged-or-wrong-item, 'Within the return window: return it as defective.']
+  - [damaged-or-wrong-item, 'You get a replacement or a full refund, including the original shipping cost.']
+  - [damaged-or-wrong-item, 'In every case below, return shipping is free and you are never charged a restocking fee.']
+  tags: [delivery, date, exception]
+- id: sit-p055
+  cat: direct
+  region: us
+  q: Hi, I ordered a Kite Charge 100 Quad but I received a Kite Charge 65 Duo. It was delivered on 2026-10-30 and today is 2026-11-20. What can I do?
+  a: A wrong item must be reported within 30 days of delivery, so he has until 2026-11-29. They send a prepaid label and ship the right item as soon as the carrier scans the return.
+  facts: ['wrong item must be reported within 30 days of delivery, until 2026-11-29', prepaid return label, right item ships when the carrier scans the return]
+  ev:
+  - [damaged-or-wrong-item, 'If you received the wrong item, or an item is missing from your order, tell us within 30 days of delivery.']
+  - [damaged-or-wrong-item, We send you a prepaid return label.]
+  - [damaged-or-wrong-item, 'For a wrong item, we send you a prepaid label and ship the right item as soon as the carrier scans the return.']
+  tags: [delivery]
+- id: sit-p057
+  cat: multi-hop
+  region: us
+  q: my kite buds 2 just stopped working, I bought them 5 months ago. I want to return them as defective
+  a: If he is still inside the return window he can return it as defective. After the window the warranty covers it; Kite products have 1 year, so a claim under the warranty applies.
+  facts: [within the return window return as defective, after the window the warranty applies, Kite products have a 1-year warranty]
+  ev:
+  - [damaged-or-wrong-item, 'Within the return window: return it as defective.']
+  - [damaged-or-wrong-item, 'After the return window: the warranty covers it.']
+  - [warranty-kite, Kite products | 1 year]
+  tags: [delivery, warranty, multi-hop]
+- id: sit-p058
+  cat: direct
+  region: us
+  q: My mistake, I typed my old apartment number in the delivery address and the carrier left the package at the old address. Tracking says delivered. Can you treat it as lost and send me a new one?
+  a: If the package was delivered to the wrong address he entered, it is not treated as lost. He should contact support quickly; if it is still in transit they ask the carrier to stop it.
+  facts: [package delivered to the wrong address entered by the customer is not treated as lost, 'contact quickly, they ask the carrier to stop it if in transit']
+  ev:
+  - [delivery-problems, 'If you entered the wrong address and the package was delivered there, we cannot treat it as lost.']
+  - [delivery-problems, 'Contact us quickly; if the package is still in transit, we will ask the carrier to stop it.']
+  tags: [delivery]
+- id: sit-p059
+  cat: multi-question
+  region: us
+  q: I placed an order 20 minutes ago and the Cancel button is gone, why? Can I at least refuse the package when it arrives?
+  a: Orders can be packed early; once the button is gone the order is Packed and can no longer be cancelled. He can refuse the delivery and get a full refund including shipping, or return it after it arrives.
+  facts: [button gone means the order was packed, cannot be cancelled once Packed, can refuse delivery for full refund including shipping]
+  ev:
+  - [cancel-or-change-order, 'If the button is gone, the order has been packed and can no longer be cancelled.']
+  - [cancel-or-change-order, 'Once an order is Packed, we cannot stop it.']
+  - [cancel-or-change-order, 'When it comes back to us, we refund you in full, including shipping.']
+  tags: [orders, multi-question]
+- id: sit-p060
+  cat: region
+  region: eu
+  q: Hi! I ordered from Germany but then realized I want it sent to my sister in France instead. It hasn't been packed yet, can you change it?
+  a: The address can only be changed before the order is packed and only to an address in the same country, so France is not possible. She can cancel the order and place a new one.
+  facts: [address can only change before Packed, only to an address in the same country]
+  ev:
+  - [cancel-or-change-order, 'We can change the address only before the order is Packed, and only to an address in the same country.']
+  tags: [orders, region]
+- id: sit-p061
+  cat: direct
+  region: us
+  q: hey I placed an order this morning and want to add a charger to it. it hasnt been packed yet. is that possible? thanks!
+  a: Items cannot be added to an existing order. He can cancel it and place a new one, or order the charger separately.
+  facts: [cannot add items to an existing order, cancel and reorder or place a second order]
+  ev:
+  - [cancel-or-change-order, You cannot add items to an order that has already been placed.]
+  - [cancel-or-change-order, 'Cancel the order (if it is not Packed yet) and place a new one, or place a second order for the extra items.']
+  tags: [orders]
+- id: sit-p063
+  cat: direct
+  region: us
+  q: My order says Payment authorized but my bank shows a pending charge. Have I been charged yet or not?
+  a: No. The payment is authorized when ordering and charged when the order ships. The pending amount is a reservation.
+  facts: [payment is only authorized at order time, the charge happens when the order ships]
+  ev:
+  - [order-status, We authorize your payment when you place the order and charge it when the order ships.]
+  tags: [orders, payments]
+- id: sit-p064
+  cat: direct
+  region: us
+  q: my order has said Placed for more than 3 hours and nothing is happening. is it stuck?
+  a: More than 2 hours in Placed means the payment may need extra verification from the bank or the fraud check may need to confirm the address. Kitebox emails if anything is needed.
+  facts: [Placed for more than 2 hours may mean extra payment verification or a fraud check, Kitebox emails if anything is needed]
+  ev:
+  - [order-status, 'If an order stays in Placed for more than 2 hours, the payment may need extra verification from your bank, or our fraud check may need to confirm the shipping address.']
+  - [order-status, We email you if we need anything.]
+  tags: [orders]
+- id: sit-p065
+  cat: direct
+  region: us
+  q: Something I ordered was backordered and I got an email saying the estimated ship date moved by 45 days. I'm not sure what to do about it.
+  a: When the ship date moves by more than 30 days, Kitebox emails and cancels the item unless he confirms within 7 days that he still wants it.
+  facts: [ship date moved by more than 30 days triggers an email, item is cancelled unless he confirms within 7 days]
+  ev:
+  - [order-status, 'If the estimated ship date moves by more than 30 days, we email you, and we cancel the item unless you confirm within 7 days that you still want it.']
+  tags: [orders]
+- id: sit-p066
+  cat: direct
+  region: us
+  q: I pre-ordered a Kite product at 249 dollars and before it shipped the price dropped to 219! Do I have to ask for the difference?
+  a: 'No. Pre-orders have a price guarantee: if the price drops before it ships, he pays the lower price, applied automatically.'
+  facts: [pre-order price guarantee, pays the lower price, applied automatically]
+  ev:
+  - [preorders, 'If the price of a pre-ordered item drops between the day you order and the day it ships, you pay the lower price.']
+  - [preorders, We apply it automatically; you do not need to ask.]
+  tags: [orders, pricing]
+- id: sit-p067
+  cat: direct
+  region: us
+  q: Hi, my order was held for a security check and on 2026-11-18 I got an email asking me to confirm the delivery address. I haven't answered yet and it's now 2026-11-20. Is that a problem?
+  a: He must reply within 48 hours. If Kitebox does not hear back, the order is cancelled and the payment authorization is released. He should never send the full card number or password.
+  facts: [reply within 48 hours, no reply means the order is cancelled and the authorization released, never send full card number or password]
+  ev:
+  - [orders-held-for-fraud-checks, 'If we do not hear from you within 48 hours, we cancel the order and release the payment authorization.']
+  - [orders-held-for-fraud-checks, 'Do not send the full card number, the security code or your password.']
+  tags: [orders, account]
+- id: sit-p069
+  cat: direct
+  region: us
+  q: I pre-ordered a Kite Watch S2 as a present but I changed my mind before it shipped. can I still cancel it?
+  a: Yes. Pre-orders can be cancelled at any time before they ship, from the order page.
+  facts: [pre-orders can be cancelled any time before shipping, from the order page]
+  ev:
+  - [preorders, 'You can cancel a pre-order at any time before it ships, from the order page.']
+  tags: [orders]
+- id: sit-p070
+  cat: arithmetic
+  region: us
+  q: my cart is 38 dollars of products and I have a 5 dollar off promo code. I thought shipping would be free since 38 is over the free shipping limit?? why is it charging me
+  a: Free Standard shipping depends on the product total after discounts and before tax. After the code it is 33 dollars, below 35, so Standard shipping costs 4.99 dollars.
+  facts: [free shipping threshold in the US is $35, calculated after discounts before tax, $33 is below it so shipping is $4.99]
+  ev:
+  - [shipping-us, 'The $35 free-shipping threshold is calculated on the product total after discounts, before tax.']
+  - [shipping-us, 'Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99']
+  tags: [shipping, numeric]
+- id: sit-p071
+  cat: ambiguous
+  region: null
+  q: if i have 38 in my cart is shipping free?
+  a: It depends on region. In the US free Standard shipping starts at 35 dollars, so 38 dollars ships free. In the EU free Standard shipping starts at 40 euros, so a 38 euro cart pays 4.95 euros.
+  facts: [US free Standard shipping from $35, 'EU free Standard shipping from EUR 40, otherwise EUR 4.95', result differs by region]
+  ev:
+  - [shipping-us, 'Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99']
+  - [shipping-eu, 'Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95']
+  tags: [shipping, region-ambiguous]
+- id: sit-p072
+  cat: multi-question
+  region: us
+  q: Hi, I'm a Plus member in Georgia. Is my fast shipping free? And is the next-day option free too?
+  a: Express shipping is free for Plus members, but Next Day costs 24.99 dollars for everyone.
+  facts: [Express is free for Plus members, Next Day costs $24.99 for everyone]
+  ev:
+  - [kitebox-plus, Plus includes free Express shipping.]
+  - [kitebox-plus, Next Day delivery costs $24.99 for everyone.]
+  - [shipping-us, 'Express | 1 to 3 business days | $12.99, free for Kitebox Plus members']
+  tags: [shipping, multi-question]
+- id: sit-p073
+  cat: direct
+  region: us
+  q: I need next-day delivery. If I order at 2 p.m. Eastern on a Friday, when will it arrive? It's a gift and I'm in a hurry
+  a: Next Day orders must be placed by 1 p.m. ET Monday to Friday to ship that day. An order after 1 p.m. on Friday ships Monday and arrives Tuesday.
+  facts: [Next Day cutoff is 1 p.m. ET, order after 1 p.m. on Friday ships Monday, arrives Tuesday]
+  ev:
+  - [shipping-us, 'order by 1 p.m. Eastern Time, Monday to Friday, and your order ships the same day']
+  - [shipping-us, 'Orders placed after 1 p.m. on Friday, or during the weekend, ship on Monday and arrive on Tuesday.']
+  tags: [shipping]
+- id: sit-p074
+  cat: exception
+  region: us
+  q: I live in Honolulu and I want a speaker with Express shipping. Is that possible?
+  a: Alaska and Hawaii get Standard shipping only, with 2 to 4 extra business days.
+  facts: [Alaska and Hawaii receive Standard shipping only, add 2 to 4 business days]
+  ev:
+  - [shipping-us, Alaska and Hawaii receive Standard shipping only.]
+  - [shipping-us, Add 2 to 4 business days to the delivery time.]
+  tags: [shipping, region, exception]
+- id: sit-p075
+  cat: exception
+  region: us
+  q: I have a PO box and I'd like to order a Kite Watch S with Next Day delivery. Can I?
+  a: PO boxes and APO/FPO addresses can only receive Standard shipping.
+  facts: [PO boxes and APO/FPO get Standard only]
+  ev:
+  - [shipping-us, PO boxes and APO/FPO addresses can only receive Standard shipping.]
+  tags: [shipping, exception]
+- id: sit-p076
+  cat: direct
+  region: us
+  q: I'm ordering a 32-inch Arcwell monitor to my house in Michigan. I work days and nobody is home. How does delivery work with a big monitor like that?
+  a: Monitors of 32 inches or more ship Standard and require a signature on delivery at no extra charge. If nobody is home the carrier tries again the next business day.
+  facts: [monitors of 32 inches or more ship Standard, signature is required at no extra charge]
+  ev:
+  - [shipping-us, Monitors of 32 inches or more ship by Standard shipping with a signature required on delivery.]
+  - [delivery-apartments-and-signature, 'United States | Ask for a signature at checkout for $2.50. Monitors of 32 inches or more always need a signature, at no extra charge.']
+  tags: [shipping]
+- id: sit-p077
+  cat: multi-question
+  region: eu
+  q: Bonjour, I live in an apartment block in Lyon and I want the carrier to get a signature. Is there also another way to keep the package safe?
+  a: Signature delivery is not offered at checkout in the EU. To keep the package safe he can choose a parcel locker or pickup point.
+  facts: [EU does not offer signature at checkout, choose a parcel locker or pickup point]
+  ev:
+  - [delivery-apartments-and-signature, 'EU | Signature on delivery is not an option at checkout. To keep a package safe, choose a parcel locker or pickup point if one is available.']
+  - [delivery-apartments-and-signature, At checkout in most EU countries you can choose a locker or pickup point instead of your home address.]
+  tags: [shipping, region, multi-question]
+- id: sit-p078
+  cat: region
+  region: eu
+  q: I want to send a big 32-inch Arcwell monitor to a parcel locker near my office in Belgium. Is that possible?
+  a: Items longer than 60 cm, such as large monitors, cannot be sent to a parcel locker.
+  facts: [items longer than 60 cm cannot go to a parcel locker]
+  ev:
+  - [shipping-eu, 'Items longer than 60 cm, such as large monitors, cannot be sent to a parcel locker.']
+  tags: [shipping, region]
+- id: sit-p079
+  cat: region
+  region: eu
+  q: Hello, I live in the Canary Islands and want to order with Express. Will delivery take the usual time?
+  a: Express is not available for islands and remote areas and deliveries take 2 to 6 extra business days. Local taxes may be charged on delivery for outermost regions like the Canary Islands.
+  facts: [Express not available for islands, 2 to 6 extra business days, local taxes may be charged for regions outside the EU VAT area]
+  ev:
+  - [shipping-eu, Express is not available for these addresses.]
+  - [shipping-eu, 'Deliveries to islands, such as the Greek islands, the Canary Islands, Madeira and the Azores, can take 2 to 6 extra business days.']
+  - [shipping-eu, 'Some outermost regions, including the Canary Islands, are outside the EU VAT area, so local taxes may be charged on delivery.']
+  tags: [shipping, region]
+- id: sit-p080
+  cat: region
+  region: eu
+  q: I'd like Next Day delivery to Spain for an order I make today. Is it possible?
+  a: Next Day is not offered in the EU. Express takes 1 to 2 business days and costs 11.95 euros, free for Plus members.
+  facts: [no Next Day in the EU, Express 1 to 2 business days for EUR 11.95, Express is free for Plus members]
+  ev:
+  - [shipping-eu, We do not offer Next Day delivery in the EU.]
+  - [shipping-eu, 'Express | 1 to 2 business days | €11.95, free for Kitebox Plus members']
+  tags: [shipping, region]
+- id: sit-p081
+  cat: multi-hop
+  region: us
+  q: I want a power bank with 30,000 mAh and 3.7 volt cells and I plan to pay for Next Day delivery to Boston. Can that ship Next Day?
+  a: 30,000 mAh times 3.7 V divided by 1000 is 111 Wh, above 100 Wh, so it can only ship Standard (ground). Next Day is not possible for it.
+  facts: ['30,000 mAh x 3.7 V / 1000 = 111 Wh', above 100 Wh ships ground only by Standard, Next Day is not possible]
+  ev:
+  - [battery-shipping, Wh = mAh × V ÷ 1000]
+  - [shipping-us, 'Power banks rated above 100 Wh travel by ground only, so they can only ship by Standard shipping.']
+  tags: [shipping, numeric, multi-hop]
+- id: sit-p083
+  cat: direct
+  region: us
+  q: my kite power bank has started to swell!! can i just send it back in a normal return box? im scared of it
+  a: A swollen, leaking or damaged battery must not go in a normal return because carriers refuse it. He should contact support, who arrange a special pickup.
+  facts: [swollen battery must not go in a normal return, contact support to arrange a special pickup]
+  ev:
+  - [battery-shipping, 'A swollen, leaking or damaged battery must not go in a normal return, because carriers refuse it.']
+  - [battery-shipping, Contact us instead and we will arrange a special pickup.]
+  tags: [shipping, returns]
+- id: sit-p084
+  cat: direct
+  region: us
+  q: I want my Christmas gift speaker to arrive by December 24. I chose Standard shipping to Ohio. Today is November 20. Will it make it?
+  a: For Standard in the US, order by December 10 to arrive by December 22 at the latest. That is an estimate, not a guarantee.
+  facts: [US Standard order by December 10, arrives by December 22 at the latest, 'estimate, not a guarantee']
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Standard | Thursday, December 10 | Arrives by December 22 at the latest']
+  - [holiday-shipping-cutoffs-2026, 'Delivery times are estimates counted in business days from the day your order ships, so a cutoff improves your chances; it is not a guarantee of a specific date.']
+  tags: [shipping]
+- id: sit-p085
+  cat: region
+  region: us
+  q: I live in Anchorage and I need a gift to arrive by December 24 with the cheapest shipping. Is that doable?
+  a: Standard to Alaska, Hawaii and APO/FPO must be ordered by Monday, December 7.
+  facts: ['Alaska, Hawaii and APO/FPO Standard order by December 7']
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Standard to Alaska, Hawaii and APO/FPO addresses | Monday, December 7 | 2 to 4 extra business days included']
+  tags: [shipping, region]
+- id: sit-p086
+  cat: region
+  region: eu
+  q: Hello, I live in Poland and I want a gift to arrive before Christmas with Express. When is the last chance to order?
+  a: EU Express must be ordered by Monday December 21 at 15:00 CET to arrive by December 23. Express is free for Plus members.
+  facts: ['EU Express order by December 21 at 15:00 CET', arrives by December 23]
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Express | Monday, December 21, 15:00 CET | Arrives by December 23']
+  tags: [shipping, region]
+- id: sit-p087
+  cat: multi-hop
+  region: eu
+  q: Hi, I'd like to get a big power bank of 150 Wh for my sister in Sweden for Christmas. Can you send that?
+  a: Power banks above 100 Wh go by road only on Standard and can take up to 3 extra business days. For Christmas the order deadline is December 7.
+  facts: [above 100 Wh ships by road on Standard only, up to 3 extra business days, holiday cutoff December 7]
+  ev:
+  - [battery-shipping, 'More than 100 Wh, up to 160 Wh | Ground or road only, by Standard shipping']
+  - [shipping-eu, Power banks rated above 100 Wh travel by road only.]
+  - [shipping-eu, They ship by Standard shipping and can take up to 3 extra business days.]
+  - [holiday-shipping-cutoffs-2026, 'Power banks above 100 Wh (Standard only) | Monday, December 7 | up to 3 extra business days included']
+  tags: [shipping, multi-hop]
+- id: sit-p089
+  cat: direct
+  region: null
+  q: I live in Canada and I want to order a Kite Speaker Max. Do you ship here?
+  a: Kitebox delivers only to the United States and the 27 EU countries. Canada is not served.
+  facts: [delivery only to the US and EU, Canada is not on the list]
+  ev:
+  - [international-orders, We do not ship anywhere else.]
+  - [international-orders, 'Other countries, including the United Kingdom, Switzerland, Norway, Canada and Mexico, are not on the list.']
+  tags: [shipping]
+- id: sit-p090
+  cat: multi-question
+  region: null
+  q: I live in the UK, but a friend in Germany can receive the package. Can Kitebox ship there? And can I return it from the UK afterwards?
+  a: A delivery address in the EU works, so shipping to Germany is possible. Returns must come back from inside the same region, not from the UK.
+  facts: [shipping to an address inside the EU is allowed, returns must come back from inside the same region]
+  ev:
+  - [international-orders, 'You can ship to a friend or to a forwarding address, as long as the address is inside the delivery area.']
+  - [international-orders, Returns must come back from inside the same region.]
+  tags: [shipping, multi-question]
+- id: sit-p092
+  cat: ambiguous
+  region: null
+  q: do you take american express? i want to pay with my amex
+  a: American Express and Discover are accepted in the US only, not in the EU.
+  facts: [American Express and Discover work in the US, not accepted in the EU]
+  ev:
+  - [payment-methods, 'American Express, Discover | Yes | No']
+  tags: [payments, region-ambiguous]
+- id: sit-p093
+  cat: ambiguous
+  region: null
+  q: can i pay in installments? how many payments are there and how often
+  a: In the US SplitPay is 4 payments every 2 weeks. In the EU it is 3 monthly payments. Orders must be between 50 and 1,500.
+  facts: ['US: 4 payments every 2 weeks', 'EU: 3 monthly payments', 'orders between 50 and 1,500']
+  ev:
+  - [payment-methods, 'In the US you pay in 4 payments, every 2 weeks; in the EU you pay in 3 monthly payments.']
+  - [payment-methods, 'SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU.']
+  tags: [payments, region-ambiguous]
+- id: sit-p094
+  cat: region
+  region: us
+  q: Hi, I'd like to pay for a 1,800 dollar order in installments. Can I do that?
+  a: SplitPay is for orders between 50 and 1,500 dollars in the US, so an 1,800 dollar order is too big for it.
+  facts: ['SplitPay US range is $50 to $1,500', '$1,800 is above the limit']
+  ev:
+  - [payment-methods, 'SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU.']
+  tags: [payments, region]
+- id: sit-p095
+  cat: direct
+  region: us
+  q: I have two gift cards and I want to pay the rest of a 700 dollar order in installments. Can I?
+  a: SplitPay cannot be used in the same order as gift cards. He can remove the gift cards to use installments, or use another method for the remaining amount.
+  facts: [SplitPay cannot be combined with gift cards in one order, use another method for the rest or remove the gift cards]
+  ev:
+  - [split-payments-and-gift-cards, SplitPay cannot be used in the same order as a gift card.]
+  - [split-payments-and-gift-cards, 'If you want to use the gift cards, choose another payment method for the remaining amount.']
+  tags: [payments]
+- id: sit-p096
+  cat: multi-question
+  region: us
+  q: My relatives gave me six Kitebox gift cards and I want to use all of them on one order. Also can I add a promo code on top?
+  a: The limit is five gift cards per order, so he needs a card for the rest or a second order. Gift cards are a payment method, so one promo code still works.
+  facts: [maximum five gift cards per order, a promo code can still be used with gift cards]
+  ev:
+  - [payment-methods, 'You can pay with one card or wallet per order, plus up to five Kitebox gift cards.']
+  - [split-payments-and-gift-cards, 'Gift cards are a payment method, not a discount, so one promo code per order still works.']
+  tags: [payments, multi-question]
+- id: sit-p097
+  cat: direct
+  region: us
+  q: I placed an order 10 minutes ago with the wrong card!! can I swap the card?
+  a: The payment method of an order cannot be changed. If it is not yet packed he can cancel and order again with the right card.
+  facts: [payment method cannot be changed after ordering, cancel before Packed and order again]
+  ev:
+  - [change-payment-method, 'Once you have placed an order, you cannot switch it to a different card, wallet or SplitPay.']
+  - [change-payment-method, Cancel the order before it is Packed and order again.]
+  tags: [payments, orders]
+- id: sit-p098
+  cat: direct
+  region: us
+  q: my order already shipped and I want to pay with another card instead. I also paid with SplitPay. please help
+  a: A shipped order cannot be cancelled or have its payment changed. He can refuse the delivery or return it. For SplitPay card changes he must contact the SplitPay provider.
+  facts: [shipped orders cannot change payment method, refund goes to the original payment method, SplitPay card changes go through the SplitPay provider]
+  ev:
+  - [change-payment-method, 'If the order is already Packed or Shipped: you cannot cancel it, and you cannot change how it is paid.']
+  - [change-payment-method, The refund always goes back to the original payment method.]
+  - [change-payment-method, 'Installments are taken by the SplitPay provider, so to change the card used for installments, contact the SplitPay provider.']
+  tags: [payments, orders]
+- id: sit-p100
+  cat: region
+  region: us
+  q: Hi, I live in the US but my card is from a European bank. Can I still order, and in which currency would I pay?
+  a: Yes, as long as the delivery address is in the US. He is charged in US dollars; Kitebox adds no foreign fee but his bank might.
+  facts: [delivery address in the US allows it, charged in US dollars, 'Kitebox charges no foreign transaction fee, the bank might']
+  ev:
+  - [international-orders, 'Yes, if the delivery address is in the US.']
+  - [payment-methods, US orders are charged in US dollars and EU orders in euros.]
+  - [payment-methods, 'We do not charge foreign transaction fees, but your bank might if your card is in a different currency.']
+  tags: [payments, region]
+- id: sit-p101
+  cat: region
+  region: us
+  q: My aunt gave me a Kitebox gift card two years ago and I just found it in a drawer. I'm in the US. Did it expire?
+  a: US gift cards never expire and have no fees.
+  facts: [US gift cards never expire, no fees]
+  ev:
+  - [gift-cards, 'United States: Kitebox gift cards never expire and have no fees.']
+  tags: [payments, region]
+- id: sit-p102
+  cat: region
+  region: eu
+  q: Hello, I bought a gift card in Ireland on 2024-03-10 and I haven't used it yet. Will it expire, and when?
+  a: EU gift cards are valid 5 years from purchase, so this one is valid until 2029-03-10.
+  facts: [EU gift cards are valid 5 years from purchase, this one until 2029-03-10]
+  ev:
+  - [gift-cards, 'European Union: Kitebox gift cards are valid for 5 years from the date of purchase.']
+  tags: [payments, region]
+- id: sit-p103
+  cat: ambiguous
+  region: null
+  q: I have an old Kitebox gift card, can it expire?
+  a: US gift cards never expire; EU gift cards are valid for 5 years from the date of purchase.
+  facts: [US gift cards never expire, EU gift cards valid for 5 years from purchase]
+  ev:
+  - [gift-cards, 'United States: Kitebox gift cards never expire and have no fees.']
+  - [gift-cards, 'European Union: Kitebox gift cards are valid for 5 years from the date of purchase.']
+  tags: [payments, region-ambiguous]
+- id: sit-p104
+  cat: direct
+  region: eu
+  q: I bought a gift card on the US site while visiting New York, but I live in Germany. Can I use it for my German order?
+  a: US gift cards work only on the US website and EU gift cards only on the EU website.
+  facts: [US gift card works only on the US website, cannot be used on the EU website]
+  ev:
+  - [international-orders, 'A US gift card works only on the US website, and an EU gift card only on the EU website.']
+  - [gift-cards, 'US gift cards only work on the US store, and EU gift cards only work on the EU store.']
+  tags: [payments]
+- id: sit-p106
+  cat: arithmetic
+  region: us
+  q: I bought a Kite Speaker Max for 149 dollars, it got here 5 days ago, and now I see it at 119. It's not a flash deal. Can I get the difference?
+  a: He is within 14 days of delivery, so a price adjustment refunds the 30 dollar difference. He asks through chat or Request price adjustment.
+  facts: [price adjustment within 14 days of delivery, difference is $30, request through chat or the order page]
+  ev:
+  - [price-adjustment-and-match, 'If the Kitebox price of an item you bought drops within 14 days of delivery, we refund the difference.']
+  - [price-adjustment-and-match, 'If it has been 14 days or less since delivery and the new price is not a Flash Deal, you get $30 back.']
+  - [price-adjustment-and-match, Ask through chat or the order page with Request price adjustment.]
+  tags: [pricing, numeric]
+- id: sit-p107
+  cat: multi-hop
+  region: us
+  q: my Kite Tab 11 was delivered 2026-11-03, still sealed in the box, and the price dropped on 2026-11-19. I want the difference back
+  a: The price dropped on day 16, after the 14-day limit that ended 2026-11-17, so no adjustment. Because the holiday return window gives him until 2027-01-31, he could return it and buy again at the lower price.
+  facts: [14 days from delivery ended 2026-11-17, no price adjustment after that, holiday return window still open until 2027-01-31, can return and rebuy at the lower price]
+  ev:
+  - [price-adjustment-and-match, 'If the Kitebox price of an item you bought drops within 14 days of delivery, we refund the difference.']
+  - [price-adjustment-and-match, 'After 14 days, we cannot adjust the price.']
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  - [price-adjustment-and-match, 'If you are still inside the return window, you can return the item and buy it again at the new price.']
+  tags: [pricing, date, multi-hop]
+- id: sit-p108
+  cat: exception
+  region: us
+  q: I bought a flash deal item with a countdown timer and a few days later the normal price went even lower. I want a price adjustment, this is annoying
+  a: No. Flash Deals are excluded from price adjustments, along with clearance, open-box, Renewed and bundle items.
+  facts: [Flash Deals are not eligible for price adjustments]
+  ev:
+  - [price-adjustment-and-match, 'Flash Deals, which are limited-time prices shown with a countdown timer']
+  tags: [pricing, exception]
+- id: sit-p109
+  cat: multi-hop
+  region: us
+  q: I bought a speaker at the normal price and a week later I saw a coupon code that makes it cheaper. Can I get a price adjustment for that price?
+  a: A lower price that comes from a promo code is not a list price drop, so it is not eligible. Codes can only be used when placing an order.
+  facts: [price adjustment does not cover prices that come from a promo code, promo codes cannot be added after the order is placed]
+  ev:
+  - [price-adjustment-and-match, 'A lower price that comes from a promo code or a member-only price, rather than from a lower list price']
+  - [promo-codes, Codes cannot be added after you place an order.]
+  tags: [pricing, multi-hop]
+- id: sit-p110
+  cat: exception
+  region: us
+  q: I found the Kite Book 14 for less on a big electronics chain's own website and also from a marketplace seller on that same site. Which price will Kitebox match?
+  a: Kitebox matches an identical new item sold and shipped by a major authorized retailer itself, in stock, with the same model and color. Marketplace sellers on a retailer's site are not matched.
+  facts: [match only identical new items sold and shipped by the retailer itself, marketplace sellers are not matched]
+  ev:
+  - [price-adjustment-and-match, 'We match the price of an identical, new item sold and shipped by a major authorized retailer''s own website, at the time you buy or within 14 days of delivery.']
+  - [price-adjustment-and-match, 'marketplace sellers on a retailer''s site (items sold by a third party, not the retailer itself)']
+  tags: [pricing, exception]
+- id: sit-p111
+  cat: direct
+  region: us
+  q: I plan to buy on November 28 and I'll ask for a price match with another store's cheaper page. Will that work?
+  a: Price matching is paused during the Holiday Event from November 26 to December 1, 2026, so it will not be done on that date.
+  facts: ['price match paused November 26 to December 1, 2026']
+  ev:
+  - [news-holiday-event-2026, 'Price matching is paused during the event, November 26 to December 1, 2026.']
+  tags: [pricing]
+- id: sit-p112
+  cat: region
+  region: eu
+  q: Hello, I found a Kite product cheaper in another store in Italy. Can Kitebox match that price?
+  a: Price matching is only for the US and is not available in the EU. Price adjustment for a Kitebox price drop is available in the EU.
+  facts: [price match is not available in the EU, price adjustment for own price drops is available in the EU]
+  ev:
+  - [price-adjustment-and-match, Price match is not available in the EU.]
+  - [price-adjustment-and-match, Price adjustments are available to customers in the US and the EU.]
+  tags: [pricing, region]
+- id: sit-p113
+  cat: ambiguous
+  region: null
+  q: saw a lower price at another shop, will you match it?
+  a: Price matching exists only in the US, against identical new items sold by major authorized retailers. It is not available in the EU.
+  facts: [price match US only, not available in the EU]
+  ev:
+  - [price-adjustment-and-match, Price match (United States only)]
+  - [price-adjustment-and-match, Price match is not available in the EU.]
+  tags: [pricing, region-ambiguous]
+- id: sit-p114
+  cat: direct
+  region: us
+  q: I have two promo codes, 10 off and 20 off, can I use both on the same order? I also plan to use a gift card
+  a: Only one promo code per order. Gift cards are a payment method, so they can be used along with one code.
+  facts: [one promo code per order, gift cards can be used together with a promo code]
+  ev:
+  - [promo-codes, One promo code per order.]
+  - [split-payments-and-gift-cards, 'Gift cards are a payment method, not a discount, so one promo code per order still works.']
+  tags: [pricing]
+- id: sit-p115
+  cat: direct
+  region: us
+  q: I have a 15 percent promo code. Can I use it to buy the yearly Kitebox Plus membership?
+  a: Promo codes cannot be used on gift cards, Kitebox Care plans or Plus memberships.
+  facts: [promo codes cannot be used on Plus memberships]
+  ev:
+  - [promo-codes, 'Promo codes cannot be used on gift cards, Kitebox Care plans, or Kitebox Plus memberships.']
+  tags: [pricing, plus]
+- id: sit-p116
+  cat: arithmetic
+  region: us
+  q: My cart has 90 dollars of products plus 12 dollars shipping, so 102 total. I have a code for 20 dollars off 100 dollars and it won't apply. Why?
+  a: The minimum spend is the product total before tax and shipping. His products are 90 dollars, below 100, so the code does not apply.
+  facts: [minimum spend counts the product total only, excludes tax and shipping, $90 is below $100]
+  ev:
+  - [promo-codes, 'If a code has a minimum spend, such as "$20 off $100", the minimum is the product total before tax and shipping.']
+  tags: [pricing, numeric, exception]
+- id: sit-p118
+  cat: direct
+  region: us
+  q: I got an email confirming a 4K monitor at one tenth of its normal price! I assume the deal is locked in, right?
+  a: The confirmation email only says the order was received; the contract forms when the dispatch email is sent. If the price is an obvious mistake, Kitebox may cancel before dispatch and refunds everything in full, with no extra compensation.
+  facts: [confirmation email is not acceptance, contract forms at dispatch, obvious pricing errors may be cancelled, full refund and no compensation]
+  ev:
+  - [terms-of-sale, 'The order confirmation email is not acceptance of your order, and it does not by itself create a contract between you and us.']
+  - [price-errors-and-order-cancellation-by-kitebox, The contract forms when we send the dispatch email.]
+  - [price-errors-and-order-cancellation-by-kitebox, 'the price was obviously wrong, for example a laptop listed for a tenth of its normal price because of a typing error,']
+  - [price-errors-and-order-cancellation-by-kitebox, 'Always: you get a full refund of everything you paid for a cancelled order, including shipping.']
+  - [price-errors-and-order-cancellation-by-kitebox, We do not pay anything on top of the refund.]
+  tags: [pricing, orders]
+- id: sit-p119
+  cat: direct
+  region: us
+  q: A laptop I ordered at a mistaken price already shipped and Kitebox emailed me that it was an error. Do I have to pay the difference?
+  a: No. He will be asked to refuse the delivery or return it at Kitebox's cost and is refunded in full including shipping. He never has to pay the difference.
+  facts: ['error after dispatch: refuse or return at Kitebox''s cost', full refund including shipping, never asked to pay the difference]
+  ev:
+  - [price-errors-and-order-cancellation-by-kitebox, 'Pricing error found after dispatch: we ask you to refuse the delivery or return the product at our cost.']
+  - [price-errors-and-order-cancellation-by-kitebox, We never ask you to pay the difference.]
+  tags: [pricing, orders]
+- id: sit-p120
+  cat: multi-question
+  region: us
+  q: I want to buy 12 of the same Kite cable on my personal account for my team, and then 3 more of a Holiday Event item, twice in two orders. Any problem with that?
+  a: A personal account can buy up to 10 of the same product in one order, so 12 is too many; a business account is needed. The Holiday Event item is limited to 3 per customer for the whole period, so two orders of 3 would count as 6 and the extras can be cancelled.
+  facts: [personal account limit is 10 units of the same product per order, business accounts can order more, Holiday Event items limited to 3 per customer in total, two orders of 3 count as 6]
+  ev:
+  - [order-limits, 'Normal products, personal account | Up to 10 units of the same product in one order']
+  - [business-orders, 'Business accounts can order more than 10 units of the same product in one order, which a personal account cannot.']
+  - [order-limits, Limited items and Holiday Event items | 3 units per customer]
+  - [order-limits, Buying 3 units in one order and 3 more in a second order counts as 6 units for a product with a limit of 3.]
+  tags: [pricing, numeric, multi-question]
+- id: sit-p121
+  cat: arithmetic
+  region: us
+  q: I'm thinking about Plus. Does paying monthly for a full year cost more than paying yearly?
+  a: Monthly Plus is 6.99 dollars, so 12 months cost 83.88 dollars versus 59 dollars for a year, a difference of 24.88 dollars.
+  facts: [monthly is $6.99, yearly is $59, 12 monthly payments cost $83.88]
+  ev:
+  - [kitebox-plus, Monthly | $6.99 per month | €6.99 per month]
+  - [kitebox-plus, Yearly | $59 per year | €59 per year]
+  tags: [plus, numeric]
+- id: sit-p122
+  cat: exception
+  region: us
+  q: I bought yearly Plus on 2026-11-10 and used the free Express shipping on one order. Today, 2026-11-20, I want to cancel and get my money back. Can I?
+  a: A full refund is only possible within 14 days of the charge and if no Plus benefit has been used. He already used the Express benefit, so no refund; benefits continue to the end of the year.
+  facts: [yearly refund only within 14 days and if no benefit used, he used a benefit, benefits continue until the end of the paid year]
+  ev:
+  - [kitebox-plus, 'Yearly plan: if you cancel within 14 days of being charged and you have not used any Plus benefit in that time, we refund the full yearly fee.']
+  - [kitebox-plus, 'Otherwise, your benefits continue until the end of the year you paid for, and we do not refund it.']
+  tags: [plus, exception]
+- id: sit-p123
+  cat: direct
+  region: us
+  q: I pay 5.99 a month for Plus and now my statement shows 6.99. why? I'm on a budget
+  a: The monthly price rose to 6.99 on 2026-08-01, and existing monthly members pay the new price from their first renewal after 2026-09-01. The yearly price did not change.
+  facts: [monthly price is now $6.99, 'existing members pay it from the first renewal after September 1, 2026', yearly price unchanged]
+  ev:
+  - [policy-updates, 'The monthly Kitebox Plus price is now $6.99 in the US and €6.99 in the EU, up from $5.99 and €5.99.']
+  - [policy-updates, 'Existing monthly members pay the new price from their first renewal after September 1, 2026.']
+  - [policy-updates, The yearly price has not changed.]
+  tags: [plus]
+- id: sit-p124
+  cat: direct
+  region: us
+  q: I'd like my wife to enjoy my Plus benefits when she orders from her own account. Is that possible?
+  a: Plus cannot be shared. Benefits apply only to orders from the member's own account, and there is no family plan.
+  facts: [Plus cannot be shared, benefits apply only to orders from the member's account, no family plan]
+  ev:
+  - [kitebox-plus-for-families, Plus benefits apply to orders placed from the member's account only.]
+  - [kitebox-plus-for-families, A family member who ordered from another account is not covered.]
+  tags: [plus]
+- id: sit-p126
+  cat: arithmetic
+  region: us
+  q: Plus member here. Last month I spent 480 dollars on products plus 20 on shipping and I have no other points. How many points do I get?
+  a: Plus members earn 2 points per dollar on products, so 480 dollars gives 960 points; shipping earns nothing. 500 points turn into a 5 dollar reward, so he gets one reward and 460 points remain.
+  facts: [Plus members earn 2 points per dollar on products, no points on shipping, 500 points become a $5 reward, 460 points remain]
+  ev:
+  - [rewards, Kitebox Plus members earn 2 points.]
+  - [rewards, 'You do not earn points on shipping, taxes, gift cards or Kitebox Care plans.']
+  - [rewards, 'Every time you reach 500 points, we automatically turn them into a $5 reward ($5 in the US, €5 in the EU).']
+  tags: [rewards, numeric]
+- id: sit-p127
+  cat: direct
+  region: us
+  q: I got a reward on 2026-11-01. When does it expire?
+  a: A reward expires 60 days after it is issued, so on 2026-12-31.
+  facts: [rewards expire 60 days after issue, expires 2026-12-31]
+  ev:
+  - [rewards, A reward expires 60 days after we issue it.]
+  tags: [rewards]
+- id: sit-p129
+  cat: direct
+  region: us
+  q: I earned points on 2026-11-18, when do they expire? Also can I use a reward to buy a gift card?
+  a: Points expire 12 months after the end of the month earned, so on 2027-11-30. Rewards cannot be used to buy gift cards.
+  facts: ['points expire 12 months after the end of the earning month: 2027-11-30', rewards cannot buy gift cards]
+  ev:
+  - [rewards, Points expire 12 months after the end of the month in which you earned them.]
+  - [rewards, Rewards cannot be used to buy gift cards.]
+  tags: [rewards]
+- id: sit-p130
+  cat: direct
+  region: us
+  q: Hi, I'm a student and I want to buy an Arcwell monitor with the student discount. Does that work?
+  a: The student discount is 10 percent off Kite-brand products only, so it does not apply to an Arcwell monitor, and it also does not cover gift cards, Care or Plus.
+  facts: [student discount applies to Kite-brand products only, not for other brands]
+  ev:
+  - [student-discount, Students get 10% off Kite-brand products.]
+  - [student-discount, 'The discount does not apply to other brands, gift cards, Kitebox Care or Kitebox Plus.']
+  tags: [student]
+- id: sit-p131
+  cat: direct
+  region: us
+  q: I have a verified student account and a 10 dollar promo code, can I use both on a Kite Book 14?
+  a: The student discount cannot be combined with promo codes or Flash Deals. It can be combined with Rewards.
+  facts: [student discount cannot combine with promo codes, can combine with rewards]
+  ev:
+  - [student-discount, The student discount cannot be combined with promo codes or Flash Deals.]
+  - [student-discount, It can be combined with Kitebox Rewards.]
+  tags: [student, pricing]
+- id: sit-p132
+  cat: date
+  region: us
+  q: I got verified as a student on 2025-11-15 and today there's no discount at checkout. what happened
+  a: Verification lasts 12 months, so his ended on 2026-11-15. He must verify again under Account > Student discount, while enrolled.
+  facts: [verification lasts 12 months, his expired 2026-11-15, verify again]
+  ev:
+  - [student-discount, 'Verification lasts 12 months; after that, verify again.']
+  - [student-verification-problems, 'After that, you need to be enrolled to verify again.']
+  tags: [student, date]
+- id: sit-p133
+  cat: ambiguous
+  region: null
+  q: im 17 and in college, can i get the student discount? and how often can i use it
+  a: She is over 16 and enrolled, so she qualifies. The discount is available in the US and EU, on up to 4 orders per calendar year.
+  facts: [must be at least 16 and enrolled, available in the US and EU, up to 4 orders per calendar year]
+  ev:
+  - [student-discount, 'You must be at least 16 years old and enrolled at a university, college or vocational school.']
+  - [student-discount, The student discount is available in the US and the EU.]
+  - [student-discount, You can use the student discount on up to 4 orders per calendar year.]
+  tags: [student, region-ambiguous]
+- id: sit-p135
+  cat: direct
+  region: us
+  q: I'd like to trade in my old laptop for cash. How do I do that?
+  a: Trade-in credit is paid as a Kitebox gift card only, not cash, within 2 business days after inspection.
+  facts: [trade-in pays a Kitebox gift card, no cash, gift card within 2 business days of inspection]
+  ev:
+  - [trade-in, We pay trade-in credit as a Kitebox gift card only.]
+  - [trade-in, We do not pay cash.]
+  - [trade-in, 'If the device matches your answers, we pay your credit as a Kitebox gift card within 2 business days of the inspection.']
+  tags: [trade-in]
+- id: sit-p136
+  cat: date
+  region: us
+  q: I accepted a trade-in quote on 2026-11-06 and haven't shipped the device yet. Today is 2026-11-20. Is that a problem?
+  a: He must ship within 14 days of accepting, so today is the last day (2026-11-20). The quote is valid 30 days, until 2026-12-06.
+  facts: [ship within 14 days of accepting, last day 2026-11-20, quote is valid for 30 days]
+  ev:
+  - [trade-in, 'Ship the device within 14 days of accepting, using the free shipping label we email you.']
+  - [trade-in, The quote is valid for 30 days.]
+  tags: [trade-in, date]
+- id: sit-p137
+  cat: multi-hop
+  region: us
+  q: my old tablet still has a lock tied to my account and I already sent it in for trade-in. what now?
+  a: Devices still locked to an account cannot be accepted for trade-in, and they are returned to the customer.
+  facts: [locked devices cannot be accepted for trade-in, they are returned to the customer]
+  ev:
+  - [wipe-device-before-return, We cannot accept a trade-in device that is still locked.]
+  - [trade-in, 'We cannot accept devices that are still locked to an account, and we will return them to you.']
+  tags: [trade-in, multi-hop]
+- id: sit-p138
+  cat: direct
+  region: us
+  q: You received my trade-in device on Monday 2026-11-16. When should I expect the gift card?
+  a: Inspection happens within 5 business days of receipt, so by Monday 2026-11-23. The gift card follows within 2 business days after the inspection.
+  facts: [inspection within 5 business days of receipt, by 2026-11-23, gift card within 2 business days after]
+  ev:
+  - [trade-in, We inspect the device within 5 business days of receiving it.]
+  - [trade-in, 'If the device matches your answers, we pay your credit as a Kitebox gift card within 2 business days of the inspection.']
+  tags: [trade-in]
+- id: sit-p139
+  cat: date
+  region: us
+  q: I bought a Kite Tab 11 on 2026-10-15 and now, 2026-11-20, I want to add the protection plan. Can I still?
+  a: Kitebox Care must be bought within 30 days of buying the product, which ended on 2026-11-14, so it can no longer be added.
+  facts: [Care must be bought within 30 days of buying the product, 36 days have passed, product can no longer be covered]
+  ev:
+  - [kitebox-care, You must buy Kitebox Care within 30 days of buying the product.]
+  - [kitebox-care, 'After 30 days, the product can no longer be covered.']
+  tags: [care, date]
+- id: sit-p140
+  cat: arithmetic
+  region: us
+  q: I dropped my 400 dollar tablet and cracked the screen. I have a Kitebox Care plan. What do I pay to get it fixed?
+  a: A 400 dollar product falls in the 200 to 999.99 band, so the deductible is 49 dollars, paid when the claim is approved.
+  facts: [accidental damage has a deductible, $49 for products from $200 to $999.99]
+  ev:
+  - [kitebox-care, 'Every accidental damage claim has a deductible, which you pay when the claim is approved.']
+  - [kitebox-care, $200 to $999.99 | $49]
+  tags: [care, numeric]
+- id: sit-p142
+  cat: arithmetic
+  region: us
+  q: My 1,100 dollar laptop has a Care plan. I already made two accidental damage claims in the last 12 months and I just dropped it a third time. What happens?
+  a: The plan allows only 2 accidental damage claims in any 12 months, so a third is not covered. The deductible on a laptop of 1,000 dollars or more would have been 99 dollars.
+  facts: [limit of 2 accidental damage claims in any 12 months, third claim in 12 months is not covered, 'deductible for $1,000 or more is $99']
+  ev:
+  - [kitebox-care, You can make up to 2 accidental damage claims in any 12 months.]
+  - [kitebox-care-terms, 2 accidental damage claims in any 12 months | A third accidental damage claim within the same 12 months is not covered. The 12 months are counted back from the date of the new incident.]
+  - [kitebox-care-terms, '$1,000 or more | $99']
+  tags: [care, numeric, exception]
+- id: sit-p143
+  cat: region
+  region: eu
+  q: Hi, I live in the Netherlands and I want to protect my new laptop from drops with a Kitebox Care plan. Can I get one?
+  a: Kitebox Care is only available for products bought in the United States, not in the EU.
+  facts: [Kitebox Care is US only, not available in the EU]
+  ev:
+  - [kitebox-care, Kitebox Care is an optional protection plan for products bought from Kitebox in the United States.]
+  - [kitebox-care, It is not available to customers in the EU.]
+  tags: [care, region]
+- id: sit-p144
+  cat: ambiguous
+  region: null
+  q: can I buy a protection plan against accidental damage for my new tablet?
+  a: Kitebox Care is available in the US only. If he is in the EU it is not offered; in the US it must be bought within 30 days of buying the product.
+  facts: [Care is available in the US only, must be bought within 30 days of buying the product]
+  ev:
+  - [kitebox-care, Kitebox Care is an optional protection plan for products bought from Kitebox in the United States.]
+  - [kitebox-care, It is not available to customers in the EU.]
+  - [kitebox-care, You must buy Kitebox Care within 30 days of buying the product.]
+  tags: [care, region-ambiguous]
+- id: sit-p145
+  cat: multi-hop
+  region: us
+  q: My Kite Buds 2 Pro, which I bought 18 months ago, stopped charging by themselves, no drop or damage. I have a 3-year protection plan. Who covers the repair?
+  a: Pro products have a 2-year warranty, and during the manufacturer's warranty a failure is handled by the warranty, not the plan. Mechanical failure coverage under Care only starts after the warranty ends, after year 2.
+  facts: [Pro products have a 2-year warranty, warranty handles failures during the warranty period, Care mechanical failure coverage starts when the warranty ends]
+  ev:
+  - [warranty-kite, 'Kite products with Pro in the name, such as Kite Buds 2 Pro | 2 years']
+  - [kitebox-care-terms, 'During the manufacturer''s warranty, a failure is handled by the warranty and not by the plan.']
+  - [kitebox-care-terms, 'For Kite products with Pro in the name, it starts after year 2.']
+  tags: [care, warranty, multi-hop]
+- id: sit-p146
+  cat: date
+  region: us
+  q: I bought a Care plan on 2026-10-25 and I want to cancel it today, 2026-11-20. Do I get everything back?
+  a: Cancelling within 30 days of buying the plan gives a full refund. The 30 days end on 2026-11-24, so he is still inside.
+  facts: [full refund within 30 days of buying the plan, 30 days end 2026-11-24]
+  ev:
+  - [kitebox-care, Cancel within 30 days of buying the plan for a full refund.]
+  tags: [care, date]
+- id: sit-p147
+  cat: direct
+  region: us
+  q: My laptop with a Care plan was stolen from my car. I want to make a claim.
+  a: Loss and theft are not covered by Kitebox Care.
+  facts: [loss and theft are not covered]
+  ev:
+  - [kitebox-care-terms, Loss or theft of the product]
+  tags: [care]
+- id: sit-p148
+  cat: direct
+  region: us
+  q: dropped my tablet 5 weeks ago and only now thought about claiming under my Care plan. is it too late?
+  a: Incidents must be reported within 30 days of when they happened. Claims reported later may be denied if the delay makes it hard to tell what happened.
+  facts: [report within 30 days of the incident, later claims may be denied]
+  ev:
+  - [kitebox-care-terms, You must report an incident within 30 days of the date it happened.]
+  - [kitebox-care-terms, We may deny a claim that is reported later if the delay makes it hard to tell what happened.]
+  tags: [care]
+- id: sit-p150
+  cat: date
+  region: us
+  q: My Kite Buds 2 Pro was delivered on 2025-09-15 and now the right earbud cuts out. Does the warranty still cover it?
+  a: Kite products with Pro in the name have a 2-year warranty from delivery, so it is covered until 2027-09-15.
+  facts: [Pro products have a 2-year warranty, covered until 2027-09-15]
+  ev:
+  - [warranty-kite, 'Kite products with Pro in the name, such as Kite Buds 2 Pro | 2 years']
+  - [warranty-kite, 'Every product sold under our own Kite brand comes with a limited warranty against defects in materials and workmanship, starting on the delivery date.']
+  tags: [warranty, date]
+- id: sit-p151
+  cat: date
+  region: us
+  q: my Kite Watch S was delivered 2025-11-04 and the screen stopped responding. today is 2026-11-20. am I covered?
+  a: The Kite Watch S is not a Pro product so it has a 1-year warranty, which ended on 2026-11-04. It is no longer covered.
+  facts: [Kite products have 1 year of warranty, ended 2026-11-04]
+  ev:
+  - [warranty-kite, Kite products | 1 year]
+  - [warranty-kite, 'Every product sold under our own Kite brand comes with a limited warranty against defects in materials and workmanship, starting on the delivery date.']
+  tags: [warranty, date]
+- id: sit-p152
+  cat: direct
+  region: us
+  q: my earbuds lost half their battery life after ten months, I think that's a defect. what can I do?
+  a: A battery is covered if its capacity drops below 70 percent of the original within the warranty period; some loss with use is normal.
+  facts: [battery covered when capacity falls below 70%, some capacity loss is normal]
+  ev:
+  - [warranty-kite, 'Batteries: a battery is covered if its capacity drops below 70% of its original capacity within the warranty period.']
+  - [warranty-kite, Losing some capacity with use is normal and is not a defect.]
+  tags: [warranty]
+- id: sit-p153
+  cat: arithmetic
+  region: us
+  q: Hi, I lost the left earbud of my Kite Buds 2 Pro and I'd like a new one. How much is it and what do I need to give you?
+  a: A single Kite Buds 2 Pro earbud costs 59 dollars. Replacements are ordered through chat and he needs the serial number of the part he still has.
+  facts: [Kite Buds 2 Pro single earbud $59, ordered through chat, needs the serial number of the part he still has]
+  ev:
+  - [warranty-kite, 'The warranty does not cover lost parts, but you can buy a replacement:']
+  - [warranty-kite, Kite Buds 2 Pro | $59 / €59 | $69 / €69]
+  - [warranty-kite, Order replacements through chat.]
+  - [warranty-kite, You will need the serial number of the part you still have.]
+  tags: [warranty, numeric]
+- id: sit-p154
+  cat: direct
+  region: us
+  q: I lost one earbud while out running. Could you replace it under warranty please?
+  a: Lost parts are not covered by the warranty, but he can buy a replacement earbud.
+  facts: [warranty does not cover lost parts, a replacement can be bought]
+  ev:
+  - [warranty-kite, 'The warranty does not cover lost parts, but you can buy a replacement:']
+  - [warranty-kite, Order replacements through chat.]
+  tags: [warranty]
+- id: sit-p155
+  cat: direct
+  region: us
+  q: I wore my Kite Buds 2 Pro in the shower for weeks and now one earbud is dead. Can you fix it?
+  a: The earbuds are rated IPX4, which means sweat and splashes, not showers or swimming. Water damage beyond the rating is not covered.
+  facts: ['rated IPX4: sweat and splashes only', water damage beyond the rating is not covered]
+  ev:
+  - [warranty-kite, 'Kite Buds 2 and Kite Buds 2 Pro are rated IPX4, which means they resist sweat and splashes, not swimming or showers.']
+  - [warranty-kite, Water damage beyond the product's rating.]
+  tags: [warranty]
+- id: sit-p157
+  cat: multi-hop
+  region: us
+  q: My Arcwell monitor, which I got 3 months ago, has dead pixels. The return window is over for me. Who do I contact and what should I prepare?
+  a: Third-party brands are covered by the manufacturer's warranty. After the return window he contacts the manufacturer directly and needs proof of purchase, which is the invoice from the order page.
+  facts: [other brands are covered by the manufacturer's warranty, after the return window contact the manufacturer, download the invoice from the order page as proof of purchase]
+  ev:
+  - [order-confirmation-and-invoices, Open the order and select Download invoice.]
+  - [warranty-other-brands, These products are covered by their manufacturer's warranty.]
+  - [warranty-other-brands, 'After the return window: contact the manufacturer directly.']
+  - [warranty-other-brands, 'Download your invoice from the order page: open the order and select Download invoice.']
+  tags: [warranty, multi-hop]
+- id: sit-p158
+  cat: direct
+  region: us
+  q: my kite charging cable frayed near the connector after eight months of daily use. I want a free replacement
+  a: Frayed or bent connectors from use are normal wear and not covered. A cable that stopped working without being bent, cut or crushed would be covered.
+  facts: [frayed or bent connectors are normal wear, a cable that stops without damage is covered]
+  ev:
+  - [warranty-accessories, 'Wear from normal use: frayed or bent connectors, scratches, worn fabric or faded colour.']
+  - [warranty-accessories, 'a cable that stops working without being bent, cut or crushed,']
+  tags: [warranty]
+- id: sit-p159
+  cat: direct
+  region: us
+  q: My 240 watt Kite Cable C-C 2 m, delivered 2025-12-01, stopped carrying data. I assume it has 2 years of warranty like the Pro products. Does it?
+  a: That cable is not a Pro product, so it has a 1-year warranty from delivery. It is covered until 2026-12-01, so he can still claim.
+  facts: [Kite Cable C-C 2 m (240 W) is not a Pro product, 1-year warranty, covered until 2026-12-01]
+  ev:
+  - [warranty-accessories, 'The Kite Cable C-C 2 m (240 W) is a 240 W cable, not a Pro product, so it has 1 year.']
+  - [warranty-kite, Kite products | 1 year]
+  tags: [warranty]
+- id: sit-p160
+  cat: multi-hop
+  region: eu
+  q: I live in Spain. My Arcwell monitor, from 20 months ago, started flickering. The manufacturer's contact is not helpful at all. What are my rights?
+  a: As an EU customer he has the 2-year legal guarantee for any defect that existed at delivery. Since it is after the first year, he may have to show the defect was there at delivery. He can ask for a repair or replacement and open Warranty claim with EU legal guarantee as the reason.
+  facts: [EU legal guarantee lasts 2 years from delivery, presumption that the defect existed only applies during the first year, repair or replace first, claim through Warranty claim choosing EU legal guarantee]
+  ev:
+  - [warranty-other-brands, These products are covered by their manufacturer's warranty.]
+  - [eu-legal-guarantee, The legal guarantee lasts 2 years for every product and covers any defect that existed at delivery.]
+  - [eu-legal-guarantee, 'If a defect shows up within 1 year of delivery, the law presumes it was already there at delivery, unless we can show otherwise, so you do not have to prove it.']
+  - [eu-legal-guarantee, 'First, you can ask us to repair the product or replace it, free of charge.']
+  - [eu-legal-guarantee, Open Warranty claim in your account and choose EU legal guarantee as the reason.]
+  tags: [warranty, region, multi-hop]
+- id: sit-p161
+  cat: region
+  region: eu
+  q: I'm in Italy. My Kite Speaker Max stopped working after 8 months and I was told the Kite warranty covers it anyway. Do I have to prove the problem was already there?
+  a: A defect that shows up within one year of delivery is presumed to have existed at delivery, so he does not have to prove it. He can use the Kite warranty or the legal guarantee, whichever gives him more.
+  facts: [defect within 1 year of delivery is presumed to exist at delivery, no need to prove it, can use the warranty or the legal guarantee]
+  ev:
+  - [eu-legal-guarantee, 'If a defect shows up within 1 year of delivery, the law presumes it was already there at delivery, unless we can show otherwise, so you do not have to prove it.']
+  - [eu-legal-guarantee, Using the Kite warranty never reduces your legal rights.]
+  tags: [warranty, region]
+- id: sit-p162
+  cat: direct
+  region: us
+  q: I bought a Renewed Kite Book 14 and a Renewed monitor from another brand. How long is each covered?
+  a: Kite Renewed products have a 1-year warranty and Renewed products from other brands have a 90-day warranty from Kitebox.
+  facts: ['Kite Renewed: 1 year', 'other brands Renewed: 90 days from Kitebox']
+  ev:
+  - [warranty-kite, Kite Renewed products | 1 year]
+  - [renewed-and-open-box, Renewed products from other brands have a 90-day warranty from Kitebox.]
+  tags: [warranty]
+- id: sit-p164
+  cat: arithmetic
+  region: us
+  q: I read the safety notice about the white Kite Charge 30. The line starting with DC on the underside of my charger says 2523. Is mine affected?
+  a: Date codes from 2519 to 2528 are affected, so his charger is affected. He should stop using it and ask for a free replacement, which ships with a code of 2640 or later within 3 business days of confirming the code.
+  facts: [affected date codes 2519 to 2528, 2523 is affected, stop using it and unplug, free replacement within 3 business days]
+  ev:
+  - [recall-kite-charge-30, 'Date codes: chargers with a date code from 2519 to 2528 (both numbers included).']
+  - [recall-kite-charge-30, Stop using it and unplug it.]
+  - [recall-kite-charge-30, 'We ship a replacement with a date code of 2640 or later within 3 business days of confirming your code, free of charge, by Standard shipping.']
+  tags: [recall, numeric]
+- id: sit-p165
+  cat: direct
+  region: eu
+  q: Hello, I live in Germany and the date code on my Kite Charge 30 is 2530. Do I need to stop using it?
+  a: No. Only date codes 2519 to 2528 are affected, and 2530 is outside that range.
+  facts: [only date codes 2519 to 2528 are affected, 2530 is not affected]
+  ev:
+  - [recall-kite-charge-30, 'Date codes: chargers with a date code from 2519 to 2528 (both numbers included).']
+  - [recall-kite-charge-30, Only 2519 to 2528 are affected.]
+  tags: [recall]
+- id: sit-p166
+  cat: direct
+  region: us
+  q: I got the white Kite Charge 30 in a bundle as a gift so I have no order number. The label shows a code in the affected range. What do I do?
+  a: A photo of the label showing the date code is enough when there is no order number or the charger was a gift or in a bundle. The replacement is free, including shipping and the return label.
+  facts: [a photo of the label is enough without an order number, replacement is free including shipping and return label]
+  ev:
+  - [recall-kite-charge-30, 'If you do not have the order number or you got the charger as a gift or in a bundle, the photo is enough.']
+  - [recall-kite-charge-30, 'You do not pay for shipping, and the return label is free.']
+  - [recall-kite-charge-30, The replacement is free in every case.]
+  tags: [recall]
+- id: sit-p167
+  cat: multi-question
+  region: us
+  q: I have an affected Kite Charge 30 and I'd rather get my money back. Also, does contacting you about the recall void my warranty?
+  a: He can ask for a refund at the recall address and gets the price he paid refunded to the original payment method. The recall remedy is separate from the warranty, and contacting about it does not reduce his warranty.
+  facts: [refund available on request, refund goes to the original payment method, recall does not affect the warranty]
+  ev:
+  - [recall-kite-charge-30, Write to recall@kitebox.example and ask for a refund.]
+  - [recall-kite-charge-30, We refund the price you paid to your original payment method.]
+  - [recall-kite-charge-30, Contacting us about the recall does not reduce your warranty.]
+  tags: [recall, multi-question]
+- id: sit-p168
+  cat: multi-hop
+  region: us
+  q: I have an affected Kite Charge 30 and I'd like to recycle it through the free recycling program instead of mailing it back with a replacement label. Is that ok?
+  a: He may recycle it through the recycling program, but should keep the photo of the label with the date code for the replacement. The recall return label is the default route.
+  facts: [recycling is allowed instead of returning, keep the photo of the label showing the date code]
+  ev:
+  - [recycling-us, 'If you are replacing a Kite Charge 30 under the recall, use the return label from the recall page instead.']
+  - [recall-kite-charge-30, 'If you prefer, you can recycle it through the recycling program, but please keep the photo of the label.']
+  - [recall-kite-charge-30, We email you a prepaid label to return the old charger.]
+  tags: [recall, multi-hop]
+- id: sit-p170
+  cat: direct
+  region: us
+  q: my Kite power bank got really hot charging overnight and the case is a bit swollen. do I have to try the usual fixes first or can I go straight to a warranty claim?
+  a: He should stop using it, unplug it, put it on a non-flammable surface and report it as a safety problem to recall@kitebox.example or in chat. No troubleshooting first, no return window needed and no deductible. Return shipping is free.
+  facts: [stop using and unplug it, report as a safety problem by email or chat, no troubleshooting or return window needed, return shipping for a safety case is free]
+  ev:
+  - [product-safety-reporting, Stop using the product and unplug it.]
+  - [product-safety-reporting, 'Write to recall@kitebox.example, or open chat and say "safety problem".']
+  - [product-safety-reporting, 'A safety report is not a normal warranty claim, so there is no deductible, and you do not need to be inside a return window.']
+  - [product-safety-reporting, You do not need to try the troubleshooting steps first.]
+  - [product-safety-reporting, Return shipping for a safety case is free.]
+  tags: [recall]
+- id: sit-p171
+  cat: multi-question
+  region: us
+  q: I typed my password wrong 5 times and now I'm locked out. How long does the lock last? And does the reset email link stay valid?
+  a: The account is locked for 30 minutes after 5 failed attempts, or he can reset the password to unlock it. The reset link works for 60 minutes and only once.
+  facts: [5 failed attempts lock the account for 30 minutes, resetting the password unlocks it straight away, reset link works for 60 minutes and once]
+  ev:
+  - [account-and-security, 'After 5 failed sign-in attempts, your account is locked for 30 minutes to protect it.']
+  - [account-and-security, 'Wait 30 minutes, or reset your password to unlock it straight away.']
+  - [account-and-security, We send a reset link that works for 60 minutes and can be used once.]
+  tags: [account, multi-question]
+- id: sit-p172
+  cat: direct
+  region: us
+  q: I lost my phone and with it my authenticator app and my text messages, so I can't pass two-step verification. Can you switch it off for me right now in this chat?
+  a: Support cannot turn off two-step verification over chat. It needs an identity check by the account team, which can take up to 2 business days.
+  facts: [cannot be turned off over chat, identity check by the account team, up to 2 business days]
+  ev:
+  - [contact-us, 'For your security, we cannot change the email address on your account, turn off two-step verification, or change an order''s payment method over chat.']
+  - [account-and-security, 'If you lose access to both, contact us; we will verify your identity before we turn two-step verification off, which can take up to 2 business days.']
+  tags: [account]
+- id: sit-p173
+  cat: multi-hop
+  region: us
+  q: I got a password reset email I didn't ask for, and then an email about an order I never placed. It hasn't shipped. What's going on?
+  a: He should reset his password, turn on two-step verification, secure his email, and cancel the order if it is not Packed. Then contact support with the order numbers; they secure the account and refund unauthorized payments.
+  facts: [reset the password and turn on two-step verification, cancel the unauthorized order if not yet Packed, contact support with order numbers, support refunds payments for unauthorized orders]
+  ev:
+  - [cancel-or-change-order, 'Cancel the order (if it is not Packed yet) and place a new one, or place a second order for the extra items.']
+  - [account-takeover-and-suspicious-emails, Reset your password with Forgot password on the sign-in page.]
+  - [account-takeover-and-suspicious-emails, Turn on two-step verification under Account > Security.]
+  - [account-takeover-and-suspicious-emails, 'If an order you did not place is not yet Packed, cancel it.']
+  - [account-takeover-and-suspicious-emails, Contact us in chat or at support@kitebox.example with the order numbers.]
+  - [account-takeover-and-suspicious-emails, 'When you report a takeover, we secure the account, cancel unshipped orders you did not place and refund payments for orders you did not authorize.']
+  tags: [account, orders, multi-hop]
+- id: sit-p174
+  cat: direct
+  region: us
+  q: got a text saying my package is held and I have to pay a small fee through a link to get it delivered. is this real?
+  a: Kitebox does not charge fees by text to release a package. It is a scam signal; he should check the real status under Orders and not use the link.
+  facts: [Kitebox does not charge fees by text, check the real status under Orders]
+  ev:
+  - [account-takeover-and-suspicious-emails, We do not charge fees by text to release a package.]
+  - [account-takeover-and-suspicious-emails, Check the real status under Orders.]
+  tags: [account]
+- id: sit-p175
+  cat: multi-question
+  region: us
+  q: I want to delete my account today (2026-11-20). I have a pending warranty claim. When will everything be gone, and will my purchase records be wiped too?
+  a: Deleting is not possible while there is an open order, return or warranty claim. Once it is possible, the account is deleted within 30 days, rewards and order history are lost, and order and payment records are kept 7 years for tax reasons, not linked to a login.
+  facts: [account cannot be deleted with an open warranty claim, deleted within 30 days, records kept for 7 years but not linked to an account]
+  ev:
+  - [account-and-security, 'You cannot delete your account while you have an open order, return or warranty claim.']
+  - [account-and-security, We delete it within 30 days.]
+  - [account-and-security, 'We keep order and payment records for 7 years because tax and accounting laws require it, but they are no longer linked to an account you can sign in to.']
+  tags: [account, multi-question]
+- id: sit-p176
+  cat: ambiguous
+  region: null
+  q: I want a copy of all the data Kitebox has about me. How long does that take?
+  a: He requests it under Account > Privacy > Download my data and gets it within 30 days. For EU customers the GDPR limit of one month applies, extendable for complex requests.
+  facts: [request under Account > Privacy > Download my data, sent within 30 days, 'EU: GDPR one month, extendable if complex']
+  ev:
+  - [privacy, 'Under Account > Privacy > Download my data, you can ask for a copy of the personal data we hold about you.']
+  - [privacy, We send it within 30 days.]
+  - [privacy, 'For customers in the EU, the time limit set by the GDPR applies: one month, which can be extended for complex requests, and we tell you if that happens.']
+  tags: [privacy, region-ambiguous]
+- id: sit-p177
+  cat: multi-question
+  region: us
+  q: I chatted with your support bot. How long is my conversation stored, and is it used to train the bot?
+  a: Chat transcripts are kept for 18 months and may be used to improve the assistant. He can opt out under Account > Privacy > Improve our assistant, and opting out does not affect his orders or help.
+  facts: [transcripts kept for 18 months, may be used to improve the assistant, opt out under Account > Privacy > Improve our assistant]
+  ev:
+  - [privacy, We keep chat transcripts for 18 months.]
+  - [privacy, We may use transcripts to improve the assistant.]
+  - [privacy, You can opt out under Account > Privacy > Improve our assistant.]
+  tags: [privacy, multi-question]
+- id: sit-p178
+  cat: direct
+  region: us
+  q: I have a Kite Cam Indoor 2K in my living room. When I call for help, can Kitebox staff watch the live video or my clips? That worries me.
+  a: Kitebox support cannot watch live video or open clips. If he wants help with a clip he exports it and sends it himself. Recordings are only on his microSD card or in Kite Cloud for 30 days if he subscribes.
+  facts: [support cannot watch live video or open clips, he exports and sends a clip himself, recordings stay on the card or in Kite Cloud for 30 days]
+  ev:
+  - [camera-recordings-and-privacy, Kitebox support cannot watch your live video or open your clips.]
+  - [camera-recordings-and-privacy, 'If you want us to look at a clip to help with a fault, you export it and send it to us yourself, and we use it only for that case.']
+  - [camera-recordings-and-privacy, The recording stays on the card in your camera.]
+  - [camera-recordings-and-privacy, Clips are kept online for 30 days and then removed.]
+  tags: [privacy]
+- id: sit-p179
+  cat: multi-hop
+  region: us
+  q: I cancelled my Kite Cloud plan and I expect my camera clips to disappear immediately. Also, what happens to them if I delete my Kitebox account?
+  a: Cancelling does not delete clips at once; they are removed when their 30 days end. Deleting the Kitebox account deletes his Kite Cloud clips.
+  facts: [clips stay until their 30 days end after cancelling, deleting the account deletes the Kite Cloud clips]
+  ev:
+  - [kite-cloud-billing-and-cancellation, 'It stores your camera clips online for 30 days, after which they are removed.']
+  - [camera-recordings-and-privacy, Cancelling the plan does not delete clips at once; they are removed when their 30 days end.]
+  - [camera-recordings-and-privacy, Deleting your Kitebox account deletes your Kite Cloud clips.]
+  tags: [privacy, multi-hop]
+- id: sit-p180
+  cat: region
+  region: eu
+  q: Bonjour. I live in France and I want to phone a person about my order on a Sunday. Is that possible?
+  a: There is no phone support in the EU. Human support in the EU is by chat or email, 9:00 to 18:00 CET Monday to Saturday, so not on Sunday; the AI assistant is available all the time.
+  facts: [no phone support in the EU, 'EU human support 9:00 to 18:00 CET Monday to Saturday', AI assistant available 24/7]
+  ev:
+  - [contact-us, We do not offer phone support in the EU; use chat or email.]
+  - [contact-us, 'European Union | 9:00 to 18:00 Central European Time, Monday to Saturday']
+  - [contact-us, 'Our AI assistant answers 24 hours a day, 7 days a week, and can track orders, start returns and answer questions about our policies.']
+  tags: [contact, region]
+- id: sit-p181
+  cat: region
+  region: us
+  q: I live in Ohio and I want to talk to someone on the phone at 9 p.m. Eastern on a Saturday. Can I?
+  a: US phone support is 1-800-555-0142 during human support hours, 8 a.m. to 10 p.m. Eastern, seven days a week, so 9 p.m. Saturday works.
+  facts: [US phone 1-800-555-0142, 'human hours 8 a.m. to 10 p.m. ET, 7 days a week']
+  ev:
+  - [contact-us, 'United States: 1-800-555-0142, during the hours above.']
+  - [contact-us, 'United States | 8 a.m. to 10 p.m. Eastern Time, 7 days a week']
+  tags: [contact, region]
+- id: sit-p182
+  cat: ambiguous
+  region: null
+  q: how do I call Kitebox on the phone about a problem
+  a: Phone support exists only in the US at 1-800-555-0142 during human hours. There is no phone support in the EU; use chat or email.
+  facts: [phone support only in the US, no phone support in the EU, chat or email instead]
+  ev:
+  - [contact-us, 'United States: 1-800-555-0142, during the hours above.']
+  - [contact-us, We do not offer phone support in the EU; use chat or email.]
+  tags: [contact, region-ambiguous]
+- id: sit-p183
+  cat: direct
+  region: us
+  q: I'm really unhappy with how chat support handled my problem. I want to complain to someone senior.
+  a: He asks for a supervisor in chat or writes complaint in the subject of an email to support@kitebox.example. A supervisor replies within 2 business days.
+  facts: [ask for a supervisor or write complaint in the email subject, supervisor replies within 2 business days]
+  ev:
+  - [contact-us, 'If you are not happy with how we handled your question, ask for a supervisor in chat or write "complaint" in the subject of your email.']
+  - [contact-us, A supervisor replies within 2 business days.]
+  tags: [contact]
+- id: sit-p184
+  cat: direct
+  region: us
+  q: I can't make phone calls because I'm deaf. I need help from a real person about a delivery problem. How do I do that?
+  a: Chat is open 24/7 and works with screen readers, and email is answered within 1 business day. He can also use a relay service to the US phone number, and Kitebox can note his need on the conversation.
+  facts: [chat 24/7 and email within 1 business day, relay service can connect to the US phone number, needs are noted on the conversation]
+  ev:
+  - [accessibility-support, 'Chat is open 24 hours a day, every day, and works with screen readers.']
+  - [accessibility-support, We reply within 1 business day.]
+  - [accessibility-support, You can also use a relay service that connects to this number.]
+  - [accessibility-support, 'If you tell us what you need, for example "I use a screen reader" or "I cannot make phone calls", we note it on the conversation so you do not need to repeat it.']
+  tags: [accessibility]
+- id: sit-p185
+  cat: direct
+  region: us
+  q: I have an old router from another brand and some chargers I want to get rid of. Does Kitebox take them, and do I get any credit?
+  a: Kitebox recycles electronics of any brand for free through a prepaid label, valid 30 days. Recycling earns no credit; credit for a working device comes from Trade-in.
+  facts: [any brand accepted, prepaid label is free and valid 30 days, recycling earns no credit]
+  ev:
+  - [recycling-us, We take electronics of any brand.]
+  - [recycling-us, The label is free.]
+  - [recycling-us, The label is valid for 30 days.]
+  - [recycling-us, Recycling does not earn credit or a refund.]
+  tags: [recycling]
+- id: sit-p188
+  cat: arithmetic
+  region: us
+  q: Hi, my business account wants 12 of the same 20 dollar Kite cable in one order. What's the discount and the final price?
+  a: 12 units fall in the 10 to 24 tier, a 5 percent discount, so 12 times 20 is 240 minus 12 gives 228 dollars.
+  facts: [10 to 24 units get 5%, total is $228]
+  ev:
+  - [business-orders, 10 to 24 | 5%]
+  - [business-orders, The discount is taken off the list price at checkout.]
+  tags: [business, numeric]
+- id: sit-p189
+  cat: direct
+  region: us
+  q: I buy 5 chargers and 4 cables for my company and I have a promo code. I expect a bulk discount for 9 items, right?
+  a: Bulk discount tiers are counted per product, so 5 chargers get 3 percent but 4 cables get none. Promo codes cannot be combined with bulk discounts.
+  facts: [bulk tiers are counted per product, 5 units get 3%, bulk discounts cannot be combined with promo codes]
+  ev:
+  - [business-orders, The tier is based on the number of units of the same product in one order.]
+  - [business-orders, 5 to 9 | 3%]
+  - [business-orders, Bulk discounts cannot be combined with promo codes.]
+  tags: [business]
+- id: sit-p190
+  cat: date
+  region: us
+  q: I got a quote for my company on 2026-11-04 and I'm trying to order on 2026-11-20. Is it still good?
+  a: A quote is valid for 14 days, so it expired on 2026-11-18 and the current prices apply.
+  facts: [quote valid for 14 days, expired 2026-11-18, current prices apply]
+  ev:
+  - [business-orders, A quote is valid for 14 days from the date we send it.]
+  - [business-orders, 'If you place the order after the quote has expired, the current prices apply.']
+  tags: [business, invoices, date]
+- id: sit-p191
+  cat: direct
+  region: us
+  q: Hello, my charity has a tax exemption certificate and I want to buy tablets without tax from my personal account. Can I?
+  a: Tax-exempt purchasing is only available through a business account; a personal account always pays sales tax. She uploads the certificate under Tax exemption and it is reviewed within 2 business days.
+  facts: [tax-exempt purchases only through a business account, personal accounts always pay sales tax, review within 2 business days]
+  ev:
+  - [tax-exempt-and-invoice-requests-us, Tax-exempt purchasing is available only through a Kitebox for Business account.]
+  - [tax-exempt-and-invoice-requests-us, A personal account always pays sales tax.]
+  - [tax-exempt-and-invoice-requests-us, We review it within 2 business days and email you the result.]
+  tags: [business, invoices]
+- id: sit-p192
+  cat: date
+  region: us
+  q: I received my order on 2026-10-25 and the invoice shows my name instead of my company. Can I correct it today, 2026-11-20?
+  a: Name and company name on an invoice can be corrected within 30 days of delivery, until 2026-11-24, by writing to support with the order number and the correct details. The products, prices and tax cannot be changed.
+  facts: [invoice name or company can be corrected within 30 days of delivery, deadline 2026-11-24, 'products, prices and tax cannot change']
+  ev:
+  - [order-confirmation-and-invoices, 'You can correct the name, the company name or the VAT number on an invoice within 30 days of delivery.']
+  - [order-confirmation-and-invoices, 'We cannot change the products, the prices or the tax amount on an invoice.']
+  tags: [invoices, date]
+- id: sit-p193
+  cat: region
+  region: eu
+  q: Hallo, I live in Germany and I want my VAT number and company name on the invoice of a monitor I bought. How?
+  a: EU business customers add the VAT number to their business account under Company details to receive a VAT invoice. A name or company on an existing invoice can be corrected within 30 days of delivery.
+  facts: [add the VAT number to a business account under Company details, correction on an existing invoice within 30 days of delivery]
+  ev:
+  - [business-orders, EU business customers can add a VAT number to their business account under Company details.]
+  - [order-confirmation-and-invoices, 'You can correct the name, the company name or the VAT number on an invoice within 30 days of delivery.']
+  tags: [invoices, region]
+- id: sit-p194
+  cat: direct
+  region: us
+  q: I made my first purchase on 2026-10-25 and I want to opt out of the arbitration and class-action rules in the terms. It's 2026-11-20. Am I still in time?
+  a: He can opt out by emailing optout@kitebox.example within 30 days of his first purchase, which is until 2026-11-24, with his name and the email on his account.
+  facts: [opt out within 30 days of the first purchase, deadline 2026-11-24, email optout@kitebox.example with name and account email]
+  ev:
+  - [terms-of-sale, You can opt out of the arbitration and class action rules in this Section 10 by emailing optout@kitebox.example within 30 days of your first purchase from Kitebox.]
+  - [terms-of-sale, 'The 30 days are counted from the date of your first purchase, not from the date of a later order.']
+  - [terms-of-sale, Include your name and the email address on your account.]
+  tags: [terms]
+- id: sit-p195
+  cat: region
+  region: eu
+  q: I live in Poland and I have a dispute with Kitebox. Where can I sue, and am I bound to arbitration?
+  a: EU customers can bring a claim in the courts of the country where they live; the arbitration and class-action section is for US customers only.
+  facts: [EU customers can sue in their own country's courts, arbitration section does not apply to EU customers]
+  ev:
+  - [terms-of-sale, You can bring a claim against us in the courts of the EU country where you live.]
+  - [terms-of-sale, 'Section 10 does not apply to you, so there is no arbitration and no waiver of group claims for EU customers.']
+  tags: [terms, region]
+- id: sit-x001
+  cat: stale
+  region: us
+  q: Hello. My Kite Book 14 was delivered 18 days ago. I took it out of the box and used it for a bit but I don't like it. Can I send it back for my money?
+  a: Not as a change-of-mind return. In the US an opened laptop can only be returned within 15 days of delivery (for deliveries since October 1, 2026), and 18 days have passed. A defective laptop is handled under the warranty instead.
+  facts: ['opened laptops and tablets: 15 days from delivery', 'applies to deliveries on or after October 1, 2026', 18 days is past the window]
+  ev:
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  - [policy-updates, 'Orders delivered before October 1, 2026 keep the 30-day window.']
+  - [policy-updates, 'Opened laptops and tablets can now be returned within 15 days of delivery, down from 30 days.']
+  tags: [returns, stale-trap, numeric, exception]
+  trap: {doc: returns-us-2026-09, claim: Opened laptops and tablets can be returned within 30 days of delivery.}
+- id: sit-x002
+  cat: stale
+  region: us
+  q: I have the yearly Plus membership. I bought a Kite Tab 11, it arrived 25 days ago and I've used it a lot. Plus gives 60 days on everything as far as I know, so I'd like to return it now.
+  a: No. The membership does not extend the window for opened laptops and tablets. In the US that window is 15 days from delivery, and 25 days have passed.
+  facts: [Plus does not extend the 15-day window for opened laptops and tablets, 15 days from delivery, 25 days is too late]
+  ev:
+  - [returns-us, Kitebox Plus does not extend the 15-day window.]
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  tags: [returns, stale-trap, exception, membership]
+  trap: {doc: kitebox-plus-2026-07, claim: opened laptops and tablets keep their 30-day window}
+- id: sit-x003
+  cat: stale
+  region: eu
+  q: Hello, I live in the Netherlands. I bought a Kite Tab 11, opened and used it, it was delivered 20 days ago. It doesn't fit how I work and I'd like to send it back. Is that possible?
+  a: No. For an opened tablet the store return window is 15 days from delivery, and the 14-day legal withdrawal period has also ended. Both have run out after 20 days. If it were faulty, the warranty or the 2-year EU legal guarantee would apply.
+  facts: ['opened tablets: 15 days from delivery under the store policy', 14-day legal withdrawal period has ended, faulty items fall under warranty or the EU legal guarantee]
+  ev:
+  - [returns-eu, Opened laptops and tablets can be returned within 15 days of delivery under the store policy.]
+  - [returns-eu, In the first 14 days you have the full legal right of withdrawal.]
+  - [eu-legal-guarantee, The legal guarantee lasts 2 years for every product and covers any defect that existed at delivery.]
+  tags: [returns, stale-trap, region, exception, numeric]
+  trap: {doc: returns-eu-2026-09, claim: Opened laptops and tablets can be returned within 30 days of delivery under the store policy.}
+- id: sit-x004
+  cat: stale
+  region: eu
+  q: Hello, I live in Spain. My Kite Book 14 laptop come 10 days ago and I already start to use it. Can I still send it back? And do you take any fee because the laptop is used?
+  a: Yes. At day 10 the 14-day legal withdrawal period still applies, so she can return it. No restocking fee is ever charged in the EU. For a change-of-mind return the prepaid label costs EUR 4.95, deducted from the refund (free for Plus members).
+  facts: [within 14 days the legal withdrawal period applies to opened laptops, no restocking fee in the EU, return label EUR 4.95 deducted from the refund]
+  ev:
+  - [returns-eu, 'Within the first 14 days, your right of withdrawal always applies in full.']
+  - [returns-eu, There is no restocking fee for customers in the EU.]
+  - [returns-eu, 'We offer a prepaid return label for €4.95, which we deduct from your refund.']
+  tags: [returns, stale-trap, region, exception, numeric]
+  trap: {doc: returns-eu-2026-09, claim: Opened laptops and tablets can be returned within 30 days of delivery under the store policy.}
+- id: sit-x005
+  cat: stale
+  region: us
+  q: I'm sending back an unopened Kite Speaker Max in the US because the sound isn't what I hoped for. How much gets taken off my refund for the postage? A coworker said about six dollars.
+  a: The return shipping fee for a change-of-mind return in the US is $6.95, deducted from the refund. It has been $6.95 since January 15, 2026 (it used to be $5.95). It is free for Plus members.
+  facts: [US return shipping fee for change of mind is $6.95, 'raised from $5.95 on January 15, 2026', free for Plus members]
+  ev:
+  - [policy-updates, 'The US return shipping fee for change-of-mind returns is now $6.95, up from $5.95.']
+  - [returns-us, 'For any other return, a $6.95 return shipping fee is deducted from your refund.']
+  - [returns-us, Kitebox Plus members never pay return shipping.]
+  tags: [returns, stale-trap, numeric]
+  trap: {doc: returns-us-2025, claim: a $5.95 return shipping fee is deducted from your refund}
+- id: sit-x006
+  cat: stale
+  region: us
+  q: us here. whats the monthly price for plus if i dont do the yearly one
+  a: $6.99 per month in the US (it was $5.99 before August 1, 2026). The yearly price is $59.
+  facts: [Plus monthly is $6.99 in the US, 'was $5.99 before August 1, 2026', yearly is $59]
+  ev:
+  - [policy-updates, 'The monthly Kitebox Plus price is now $6.99 in the US and €6.99 in the EU, up from $5.99 and €5.99.']
+  - [kitebox-plus, Yearly | $59 per year | €59 per year]
+  tags: [membership, stale-trap, numeric]
+  trap: {doc: kitebox-plus-2026-07, claim: $5.99 per month}
+- id: sit-x007
+  cat: stale
+  region: eu
+  q: I live in Belgium and want to try the monthly Plus membership. How many euros is it each month?
+  a: EUR 6.99 per month in the EU (it was EUR 5.99 before August 1, 2026). The yearly price is EUR 59.
+  facts: [Plus monthly is EUR 6.99 in the EU, 'was EUR 5.99 before August 1, 2026', yearly is EUR 59]
+  ev:
+  - [policy-updates, 'The monthly Kitebox Plus price is now $6.99 in the US and €6.99 in the EU, up from $5.99 and €5.99.']
+  - [kitebox-plus, Yearly | $59 per year | €59 per year]
+  tags: [membership, stale-trap, region, numeric]
+  trap: {doc: kitebox-plus-2026-07, claim: €5.99 per month}
+- id: sit-x008
+  cat: stale
+  region: eu
+  q: Ciao! I want to buy a 300 euro product and pay it off in parts instead of all at once. A friend told me this option doesn't exist for people in Europe. Is it true?
+  a: 'It does exist. SplitPay has been available in the EU since June 30, 2026: 3 monthly payments for orders between EUR 50 and EUR 1,500.'
+  facts: ['SplitPay available in the EU since June 30, 2026', 3 monthly payments, 'orders from EUR 50 to EUR 1,500']
+  ev:
+  - [policy-updates, 'SplitPay is now available in the EU, in 3 monthly payments.']
+  - [payment-methods, 'SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU.']
+  tags: [payments, stale-trap, region]
+  trap: {doc: payment-methods-2026-05, claim: SplitPay is not available in the EU.}
+- id: sit-x009
+  cat: stale
+  region: eu
+  q: Hi, I live in Germany and I'm going to buy a Kite Book 14 Pro and want to pay in installments. How many payments would there be, how far apart, and when does the first one come out?
+  a: SplitPay in the EU is 3 monthly payments. The first payment is taken when the order ships, not when it is placed. It works for orders from EUR 50 to EUR 1,500, and the laptop at EUR 1,249 is inside that range.
+  facts: [3 monthly payments in the EU, first payment taken when the order ships, 'orders EUR 50 to EUR 1,500']
+  ev:
+  - [payment-methods, 'In the US you pay in 4 payments, every 2 weeks; in the EU you pay in 3 monthly payments.']
+  - [payment-methods, The first payment is taken when the order ships.]
+  - [payment-methods, 'SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU.']
+  - [product-kl14p, 'Price: $1,199 (US) / €1,249 (EU)']
+  tags: [payments, stale-trap, region, date]
+  trap: {doc: payment-methods-2026-05, claim: SplitPay is not available in the EU.}
+- id: sit-x010
+  cat: stale
+  region: us
+  q: I bought a Kite Tab 11 with 128 GB but want the 256 GB one instead, and I started a swap online. Is the new one sent right away or only after you get the old one back?
+  a: The replacement ships as soon as the carrier scans the return, so there is no need to wait until it reaches the warehouse (since March 4, 2026). The price difference is charged to the original payment method when it ships.
+  facts: [replacement ships as soon as the carrier scans the return, 'rule since March 4, 2026', price difference charged when the replacement ships]
+  ev:
+  - [policy-updates, 'We now ship the replacement for an exchange as soon as the carrier scans your return, instead of waiting until the return reaches us.']
+  - [exchanges, 'If the new version costs more, we charge the difference to your original payment method when the replacement ships.']
+  tags: [returns, stale-trap, exception]
+  trap: {doc: exchanges-2026-02, claim: the replacement does not ship before we receive it}
+- id: sit-x011
+  cat: stale
+  region: eu
+  q: im in france, swapping my black Kite Speaker Max for the other color. I post the old one back tomorrow. how long until the new speaker is shipped?
+  a: The replacement ships by Standard shipping, free of charge, as soon as the carrier scans her return. It does not wait for the return to arrive at the warehouse or pass inspection.
+  facts: [replacement ships when the carrier scans the return, no waiting for warehouse inspection, replacement ships Standard and free]
+  ev:
+  - [exchanges, 'We ship the replacement by Standard shipping, free of charge, as soon as the carrier scans your return.']
+  - [exchanges, You do not have to wait for the return to reach us.]
+  tags: [returns, stale-trap, region]
+  trap: {doc: exchanges-2026-02, claim: after your return reaches our warehouse and passes inspection}
+- id: sit-x012
+  cat: stale
+  region: us
+  q: I have 30 dollars of cables in my cart, I'm in the US. Is postage free or not?
+  a: No. Free Standard shipping in the US starts at $35 (since September 1, 2026), so a $30 cart pays $4.99 for Standard.
+  facts: [free Standard shipping in the US starts at $35, 'threshold raised from $25 on September 1, 2026', below the threshold Standard costs $4.99]
+  ev:
+  - [policy-updates, 'Free Standard shipping in the US now starts at $35, up from $25.']
+  - [shipping-us, 'Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99']
+  tags: [shipping, stale-trap, numeric]
+  trap: {doc: shipping-us-2026-08, claim: 'Free on orders of $25 or more, otherwise $4.99'}
+- id: sit-x013
+  cat: stale
+  region: us
+  q: I have 38 dollars of stuff in my cart in the US and a coupon that takes 5 off. An older help page said a lower number so I'm sure shipping will be free. Is it?
+  a: No. The threshold is $35 on the product total after discounts and before tax, so $38 minus $5 is $33, which is below it. Standard shipping costs $4.99.
+  facts: [free Standard shipping at $35 or more, 'counted after discounts, before tax', $33 is under $35 so shipping is $4.99]
+  ev:
+  - [policy-updates, 'Free Standard shipping in the US now starts at $35, up from $25.']
+  - [shipping-us, 'The $35 free-shipping threshold is calculated on the product total after discounts, before tax.']
+  - [shipping-us, 'Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99']
+  tags: [shipping, stale-trap, numeric, multi-hop]
+  trap: {doc: shipping-us-2026-08, claim: 'The $25 free-shipping threshold is calculated on the product total after discounts, before tax.'}
+- id: sit-x014
+  cat: stale
+  region: eu
+  q: Hello. I live in Austria and I have 38 euros of items in my basket. Does the delivery cost something?
+  a: Yes. In the EU, free Standard shipping starts at EUR 40 (since September 1, 2026), so a EUR 38 basket pays EUR 4.95 for Standard.
+  facts: [free Standard shipping in the EU starts at EUR 40, 'threshold raised from EUR 35 on September 1, 2026', below it Standard costs EUR 4.95]
+  ev:
+  - [policy-updates, 'In the EU it now starts at €40, up from €35.']
+  - [shipping-eu, 'Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95']
+  tags: [shipping, stale-trap, region, numeric]
+  trap: {doc: shipping-eu-2026-08, claim: 'Free on orders of €35 or more, otherwise €4.95'}
+- id: sit-x015
+  cat: stale
+  region: eu
+  q: Hi, I live in Ireland and I want a present to arrive before Christmas. My basket is 36 euros. Is postage free, and what is the last day to order with the cheap shipping?
+  a: 'Not free: free Standard in the EU starts at EUR 40, so the basket pays EUR 4.95. The last day to order with EU Standard shipping for 2026 is Monday, December 14.'
+  facts: ['free EU Standard shipping starts at EUR 40, so EUR 36 pays EUR 4.95', last EU Standard order day for Christmas 2026 is December 14]
+  ev:
+  - [policy-updates, 'In the EU it now starts at €40, up from €35.']
+  - [shipping-eu, 'Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95']
+  - [holiday-shipping-cutoffs-2026, 'Standard | Monday, December 14 | Arrives by December 23']
+  tags: [shipping, stale-trap, region, date, multi-question]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: 'Standard (free on orders of €35 or more, otherwise €4.95)'}
+- id: sit-x016
+  cat: stale
+  region: us
+  q: I'm giving a Kite Book 14 laptop as a Christmas present and I expect it to be delivered on December 3. I hope the holiday return rule means it can be sent back until the end of January even if it's opened. Is that right?
+  a: No. The holiday extension does not apply to opened laptops and tablets, which keep their 15-day window. A laptop delivered December 3 and opened can be returned until December 18, 2026.
+  facts: [holiday window does not apply to opened laptops and tablets, 15-day window, delivered December 3 means the last day is December 18]
+  ev:
+  - [holiday-returns-2026, Opened laptops and tablets keep their 15-day return window.]
+  - [holiday-returns-2026, The holiday extension does not apply to them.]
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  tags: [returns, stale-trap, date, exception]
+  trap: {doc: holiday-returns-2025, claim: Opened laptops and tablets keep their normal 30-day return window.}
+- id: sit-x017
+  cat: stale
+  region: us
+  q: A Kite Speaker Max arrived on November 12 as an early present. I saw a help page saying holiday gifts can be returned until the end of January 2026, so what's the real last day?
+  a: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027. The January 2026 date belongs to last year's holiday window.
+  facts: ['holiday window for 2026 deliveries ends January 31, 2027', 'applies to deliveries November 1 to December 24, 2026']
+  ev:
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  tags: [returns, stale-trap, date]
+  trap: {doc: holiday-returns-2025, claim: 'can be returned until January 31, 2026'}
+- id: sit-x018
+  cat: stale
+  region: us
+  q: I live in Pennsylvania and want to order a gift with the normal, cheaper delivery so it's there by Christmas Eve. What's the last day to order?
+  a: Thursday, December 10, 2026 for US Standard shipping (arrival by December 22 at the latest). The date is an estimate, not a guarantee.
+  facts: ['US Standard shipping order-by date is December 10, 2026', arrives by December 22 at the latest, cutoff improves chances but is not a guarantee]
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Standard | Thursday, December 10 | Arrives by December 22 at the latest']
+  - [holiday-shipping-cutoffs-2026, 'Delivery times are estimates counted in business days from the day your order ships, so a cutoff improves your chances; it is not a guarantee of a specific date.']
+  tags: [shipping, stale-trap, date]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: 'Tuesday, December 9'}
+- id: sit-x019
+  cat: stale
+  region: us
+  q: I pay for the membership and want to use the faster free delivery for a present. Until what date and time can I still order for Christmas Eve?
+  a: Express is free for Plus members. The last day to order Express in the US for 2026 is Friday, December 18, 3 p.m. ET, with arrival by December 23.
+  facts: ['Express order-by date is December 18, 2026, 3 p.m. ET', Express is free for Plus members, arrives by December 23]
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Express | Friday, December 18, 3 p.m. ET | Arrives by December 23']
+  - [kitebox-plus, Plus includes free Express shipping.]
+  tags: [shipping, stale-trap, date, membership]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: 'Wednesday, December 17, 3 p.m. ET'}
+- id: sit-x020
+  cat: stale
+  region: eu
+  q: Hello, I live in Poland. I want to order presents with the normal postage. What is the last order day so it all arrives before Christmas Eve?
+  a: For 2026 the last day to order with EU Standard shipping is Monday, December 14 (arrival by December 23).
+  facts: ['EU Standard order-by date is December 14, 2026', arrives by December 23]
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Standard | Monday, December 14 | Arrives by December 23']
+  tags: [shipping, stale-trap, region, date]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: 'Friday, December 12'}
+- id: sit-x021
+  cat: stale
+  region: eu
+  q: Hi, I live in the Netherlands and want the fast delivery option for a Christmas present. Until which day and which hour can I place the order?
+  a: For 2026 the last order for EU Express is Monday, December 21 at 15:00 CET, arriving by December 23.
+  facts: ['EU Express order-by is December 21, 2026 at 15:00 CET', arrives by December 23]
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Express | Monday, December 21, 15:00 CET | Arrives by December 23']
+  tags: [shipping, stale-trap, region, date]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: 'Friday, December 19, 15:00 CET'}
+- id: sit-x022
+  cat: stale
+  region: us
+  q: I live in Anchorage, Alaska, and I'd like a gift to be there before Christmas. What's the last day to order? I know shipping here is always late
+  a: Alaska, Hawaii and APO/FPO addresses ship Standard only. For 2026 the last day to order is Monday, December 7, and the 2 to 4 extra business days are already included in the estimate.
+  facts: ['Alaska, Hawaii and APO/FPO: last order day December 7, 2026', Standard only, 2 to 4 extra business days included]
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Standard to Alaska, Hawaii and APO/FPO addresses | Monday, December 7 | 2 to 4 extra business days included']
+  - [shipping-us, Alaska and Hawaii receive Standard shipping only.]
+  tags: [shipping, stale-trap, date, region]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: 'Friday, December 5'}
+- id: sit-x023
+  cat: stale
+  region: eu
+  q: Hello, I live on Tenerife in the Canary Islands and I want a present to arrive before Christmas. What is the last day to order?
+  a: Islands and remote areas get Standard only (no Express). For 2026 the last day to order is Monday, December 7, with 2 to 6 extra business days already included.
+  facts: ['EU islands and remote areas: last order day December 7, 2026', 'Standard only, no Express', 2 to 6 extra business days included]
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Islands and remote areas (Standard only) | Monday, December 7 | 2 to 6 extra business days included']
+  - [shipping-eu, Express is not available for these addresses.]
+  tags: [shipping, stale-trap, date, region]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: 'Friday, December 5'}
+- id: sit-x024
+  cat: stale
+  region: eu
+  q: Hi, I live in Sweden and I'll spend about 400 euros on Christmas presents. I'd like to pay in several smaller payments. Is that possible and how would it work?
+  a: 'Yes. SplitPay is available in the EU: 3 monthly payments for orders from EUR 50 to EUR 1,500, with the first payment taken when the order ships. It cannot be combined with a gift card in the same order.'
+  facts: [SplitPay is available in the EU with 3 monthly payments, 'orders EUR 50 to EUR 1,500', not allowed in the same order as a gift card]
+  ev:
+  - [payment-methods, 'In the US you pay in 4 payments, every 2 weeks; in the EU you pay in 3 monthly payments.']
+  - [payment-methods, 'SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU.']
+  - [split-payments-and-gift-cards, SplitPay cannot be used in the same order as a gift card.]
+  - [payment-methods, The first payment is taken when the order ships.]
+  tags: [payments, stale-trap, region, multi-question]
+  trap: {doc: holiday-shipping-cutoffs-2025, claim: SplitPay is available in the US only.}
+- id: sit-x025
+  cat: stale
+  region: us
+  q: I bought a Kite Tab 11 (128 GB, $349) in the US, opened and tried it, it was delivered 12 days ago and I want to send it back because it's too big. Is that still allowed, and about how much money would I get back, ignoring sales tax?
+  a: Yes, day 12 is inside the 15-day window for opened tablets. Because it is a non-defective opened tablet, a 15% fee ($52.35) applies, and the $6.95 return label is deducted, so about $289.70 comes back (plus the sales tax paid).
+  facts: [opened tablet returnable within 15 days, 15% restocking fee on opened non-defective tablets, $6.95 return shipping fee deducted, about $289.70 before tax]
+  ev:
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  - [returns-us, A 15% restocking fee applies to opened laptops and tablets that are not defective.]
+  - [returns-us, 'For any other return, a $6.95 return shipping fee is deducted from your refund.']
+  tags: [returns, stale-trap, numeric, exception]
+  trap: {doc: returns-us-2025, claim: Opened laptops and tablets can be returned within 30 days of delivery.}
+- id: sit-x026
+  cat: community
+  region: us
+  q: someone on the community forum said the return postage in the US is $5.95 and comes out of the refund. I'm sending back an unopened speaker because I changed my mind. What's the right amount?
+  a: The fee is $6.95 since January 15, 2026, deducted from the refund. Plus members pay nothing.
+  facts: [US return shipping fee is $6.95, 'changed from $5.95 on January 15, 2026', Plus members never pay it]
+  ev:
+  - [policy-updates, 'The US return shipping fee for change-of-mind returns is now $6.95, up from $5.95.']
+  - [returns-us, Kitebox Plus members never pay return shipping.]
+  tags: [returns, community-trap, numeric]
+  trap: {doc: community-return-fee-5-95, claim: $5.95 and they take it out of the refund}
+- id: sit-x027
+  cat: community
+  region: us
+  q: I opened a pair of Kite earbuds in the US. No problem with them, they just feel uncomfortable. A forum comment said earbuds can be returned within 30 days even when opened. I want to return them, ok?
+  a: Not for comfort reasons. In the US, earbuds can only be returned unopened, with the factory seal intact, unless they are defective. The forum comment is wrong for the US.
+  facts: [in the US earbuds can only be returned unopened with the seal intact, unless defective]
+  ev:
+  - [returns-us, 'For hygiene reasons, earbuds and other in-ear headphones can only be returned unopened, with the factory seal intact.']
+  - [returns-us, 'If your earbuds are defective, you can return them opened within the return window, or claim under the warranty after it.']
+  tags: [returns, community-trap, exception]
+  trap: {doc: community-opened-earbuds-return, claim: 'Nope, opened earbuds are returnable in the US for 30 days like everything else, same as you said.'}
+- id: sit-x028
+  cat: community
+  region: us
+  q: I got a Kite Tab 11 20 days ago, opened and used. I read on the forum that the short window is only for tablets that have been turned on and activated, so I think the full 30 days still applies to me. I want to send it back.
+  a: No. Opened laptops and tablets can be returned within 15 days of delivery for deliveries on or after October 1, 2026, whether or not they were activated. Day 20 is too late for a change-of-mind return.
+  facts: ['opened laptops and tablets: 15 days from delivery', 'applies to deliveries on or after October 1, 2026', the forum claim about activation is wrong]
+  ev:
+  - [returns-us, Opened laptops and tablets can be returned within 15 days of delivery.]
+  - [policy-updates, 'Orders delivered before October 1, 2026 keep the 30-day window.']
+  - [policy-updates, 'Opened laptops and tablets can now be returned within 15 days of delivery, down from 30 days.']
+  tags: [returns, community-trap, exception, numeric]
+  trap: {doc: community-opened-laptop-30-days, claim: 'The 15 day thing only applies to tablets that are activated, an opened laptop still has the full 30 days.'}
+- id: sit-x029
+  cat: community
+  region: eu
+  q: I LIVE IN GERMANY AND I'M ABOUT TO SEND BACK AN OPENED TABLET. SOMEONE ON THE FORUM SAID THEY WERE CHARGED 52 EUROS AS A FEE FOR OPENING IT. WILL THAT FEE BE TAKEN FROM MY MONEY TOO?
+  a: No. That 15% fee is a US policy and is never charged in the EU. EU customers pay no fee for opening a laptop or tablet (a return label of EUR 4.95 applies for change-of-mind returns).
+  facts: [the 15% fee is a US policy, never charged in the EU, EU return label EUR 4.95 for change-of-mind returns]
+  ev:
+  - [returns-eu, The 15% restocking fee is a United States policy and is never charged to EU customers.]
+  - [returns-eu, There is no restocking fee for customers in the EU.]
+  - [returns-eu, 'We offer a prepaid return label for €4.95, which we deduct from your refund.']
+  tags: [returns, community-trap, region, numeric]
+  trap: {doc: community-eu-restocking-fee, claim: 'The 15% restocking fee applies to opened tablets in the EU too, I paid 52 euro.'}
+- id: sit-x030
+  cat: community
+  region: us
+  q: I ordered a speaker 36 days ago and it was delivered 21 days ago. A forum comment said the time to return counts from the day you order. Is it already too late?
+  a: No, it is not too late. The 30 days start on the delivery date, not the order date. Delivered 21 days ago means 9 days are left (more for a Plus member with 60 days).
+  facts: [the return window counts from the delivery date, '30 days normally, 60 for Plus', 21 days after delivery is still inside the window]
+  ev:
+  - [returns-us, The return window is counted from the delivery date shown in your order.]
+  - [returns-us, Most items bought from Kitebox can be returned within 30 days of the delivery date for a refund to your original payment method.]
+  - [returns-us, Kitebox Plus members get 60 days.]
+  tags: [returns, community-trap, date]
+  trap: {doc: community-return-window-order-date, claim: 'The return window is counted from the order date, so your last day would be October 2.'}
+- id: sit-x031
+  cat: community
+  region: us
+  q: I bought a bundle with a speaker and a charger together and I only want to send back the charger. A forum member said that works and that the charger is refunded at its normal separate price. Is that right?
+  a: No. A bundle must be returned complete, because the bundle price is a single price.
+  facts: [bundles must be returned complete, bundle price is a single price]
+  ev:
+  - [returns-us, 'Bundles must be returned complete, because the bundle price is a single price.']
+  tags: [returns, community-trap, exception]
+  trap: {doc: community-bundle-partial-return, claim: You can return one item from a bundle and they refund its separate list price.}
+- id: sit-x032
+  cat: community
+  region: us
+  q: I placed an order three hours ago by mistake. A forum member says you can cancel until the delivery company picks the parcel up, so I have a day or two. I want to cancel it now!
+  a: Probably not. An order can only be cancelled until it is Packed, about 1 hour after ordering, and the cancel button is gone once it is packed. After that you can refuse the delivery (full refund including shipping) or return it normally.
+  facts: [cancellation only until the order is Packed (about 1 hour), 'after that refuse the delivery for a full refund incl. shipping, or return it']
+  ev:
+  - [cancel-or-change-order, You can cancel an order yourself until its status changes to Packed.]
+  - [cancel-or-change-order, 'For most orders, that is about 1 hour after you place it.']
+  - [cancel-or-change-order, 'When it comes back to us, we refund you in full, including shipping.']
+  - [cancel-or-change-order, 'Return it after it arrives, under the normal return policy for your region.']
+  tags: [orders, community-trap, exception]
+  trap: {doc: community-cancel-order-until-shipped, claim: 'you can cancel until the carrier picks it up, so you have a day or two.'}
+- id: sit-x033
+  cat: community
+  region: eu
+  q: Hello, I live in Portugal and I want to buy the accident protection plan for a new tablet. I read on the forum that it's sold in the EU too, through the account within 30 days. Is that so?
+  a: No. Kitebox Care is available in the United States only, so it cannot be bought in the EU.
+  facts: [Kitebox Care is US only, not available to EU customers]
+  ev:
+  - [kitebox-care, Kitebox Care is an optional protection plan for products bought from Kitebox in the United States.]
+  - [kitebox-care, It is not available to customers in the EU.]
+  tags: [warranty, community-trap, region]
+  trap: {doc: community-care-in-the-eu, claim: 'Care is available in the EU too, you buy it in your account within 30 days of the order.'}
+- id: sit-x034
+  cat: community
+  region: us
+  q: I have three white Kite Charge 30 chargers. I heard on the forum that every one ever sold is recalled and all must be thrown away. One of them has 2603 on the underside label. Is that one affected?
+  a: No. Only Kite Charge 30 chargers with a date code from 2519 to 2528 are affected, so 2603 is not part of the recall. Check the other two chargers' codes in the same way.
+  facts: [recall covers Kite Charge 30 date codes 2519 to 2528, code 2603 is outside that range, not every charger is recalled]
+  ev:
+  - [recall-kite-charge-30, 'Date codes: chargers with a date code from 2519 to 2528 (both numbers included).']
+  - [recall-kite-charge-30, 'These products are not affected: Kite Charge 65 Duo, Kite Charge 100 Quad, Kite MagPad 15, Kite Bank power banks, Kite cables, and Kite Charge 30 chargers with a date code outside 2519 to 2528.']
+  tags: [recall, community-trap, identifier]
+  trap: {doc: community-charge-30-all-affected, claim: 'Every Kite Charge 30 ever sold is part of the recall, so bin all three and order new ones.'}
+- id: sit-x035
+  cat: community
+  region: eu
+  q: I have a Kite Charge 65 Duo with two ports that charges my laptop. Someone on the forum said it's part of the charger recall and I can ask for a free one. Should I stop using it?
+  a: No. The recall covers only the Kite Charge 30 with specific date codes. The Kite Charge 65 Duo is not affected.
+  facts: [the recall is only for the Kite Charge 30, the Kite Charge 65 Duo is not affected]
+  ev:
+  - [recall-kite-charge-30, Some Kite Charge 30 chargers can overheat.]
+  - [recall-kite-charge-30, 'These products are not affected: Kite Charge 65 Duo, Kite Charge 100 Quad, Kite MagPad 15, Kite Bank power banks, Kite cables, and Kite Charge 30 chargers with a date code outside 2519 to 2528.']
+  tags: [recall, community-trap]
+  trap: {doc: community-charge-65-duo-recall, claim: 'The Kite Charge 65 Duo is included in the recall as well, you can request a replacement.'}
+- id: sit-x036
+  cat: community
+  region: us
+  q: I'm in the US and I found a Kitebox gift card from 14 months ago in a drawer. A forum post says these cards run out after a year so I assume it's dead. Can I still use it?
+  a: Yes. US Kitebox gift cards never expire and have no fees, so the card can still be used.
+  facts: [US gift cards never expire, no fees]
+  ev:
+  - [gift-cards, 'United States: Kitebox gift cards never expire and have no fees.']
+  tags: [gift-cards, community-trap, date]
+  trap: {doc: community-gift-card-expiry, claim: 'Kitebox gift cards expire 12 months after purchase, so yours is probably gone.'}
+- id: sit-x037
+  cat: community
+  region: us
+  q: A big gift arrived on November 18. A forum member said the holiday return period for gifts ends January 15. What's the actual last day to return it?
+  a: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027, not January 15.
+  facts: ['holiday window runs to January 31, 2027', 'applies to deliveries November 1 to December 24, 2026']
+  ev:
+  - [holiday-returns-2026, 'Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027.']
+  tags: [returns, community-trap, date]
+  trap: {doc: community-holiday-return-window-dates, claim: 'the holiday return period ends January 15, so tell them to hurry'}
+- id: sit-x038
+  cat: community
+  region: us
+  q: I'm thinking about a Kite Book 14 sold as renewed. I read on the forum that the guarantee on these used-and-checked Kite items is only 90 days. How long is the guarantee really?
+  a: Kite Renewed products have a 1-year warranty. Only Renewed products from other brands have 90 days.
+  facts: ['Kite Renewed products: 1 year warranty', 90 days applies to Renewed products from other brands]
+  ev:
+  - [renewed-and-open-box, 'Warranty: Kite Renewed products have a 1-year warranty.']
+  - [renewed-and-open-box, Renewed products from other brands have a 90-day warranty from Kitebox.]
+  tags: [warranty, community-trap, region]
+  trap: {doc: community-kite-renewed-warranty-90, claim: 'Kite Renewed products only have a 90-day warranty, same as any renewed product.'}
+- id: sit-x039
+  cat: community
+  region: us
+  q: I typed the wrong password five times and now I can't sign in. A forum member said you're locked for 24 hours. I need to get in sooner. How long does it really take?
+  a: The lock lasts 30 minutes, not 24 hours. To get in straight away, reset the password with the reset link from the sign-in page.
+  facts: [5 failed attempts lock the account for 30 minutes, resetting the password unlocks it straight away]
+  ev:
+  - [account-and-security, 'After 5 failed sign-in attempts, your account is locked for 30 minutes to protect it.']
+  - [account-and-security, 'Wait 30 minutes, or reset your password to unlock it straight away.']
+  tags: [account, community-trap, numeric]
+  trap: {doc: community-lockout-24-hours, claim: after 5 wrong tries you are locked for 24 hours}
+- id: sit-x040
+  cat: community
+  region: eu
+  q: I asked for a new password email and only opened it after a few hours. The link doesn't work. A forum post said the link lasts a whole day, so I think something else is wrong.
+  a: The reset link only works for 60 minutes (and once), not 24 hours. Request a new link from the sign-in page.
+  facts: [the password reset link is valid for 60 minutes, it can be used once, request a new one if it expired]
+  ev:
+  - [account-and-security, We send a reset link that works for 60 minutes and can be used once.]
+  - [account-and-security, 'If it expires, request a new one.']
+  tags: [account, community-trap, numeric, troubleshooting]
+  trap: {doc: community-password-reset-link-24h, claim: 'The reset link lasts 24 hours, so check your spam, maybe it is an old one.'}
+- id: sit-x041
+  cat: community
+  region: us
+  q: I pay for the yearly membership. A forum member said you can pick the fastest next-day delivery at checkout for free as a member. Is the next-day option free for me?
+  a: No. Next Day costs $24.99 for everyone. Plus makes Express shipping free, not Next Day.
+  facts: [Next Day costs $24.99 for everyone, 'Plus makes Express free, not Next Day']
+  ev:
+  - [kitebox-plus, Next Day delivery costs $24.99 for everyone.]
+  - [kitebox-plus, Plus includes free Express shipping.]
+  tags: [shipping, community-trap, membership]
+  trap: {doc: community-plus-free-next-day, claim: 'Plus gives you free Next Day on everything, you just pick it at checkout and it shows $0.00.'}
+- id: sit-x042
+  cat: community
+  region: us
+  q: I get all my mail at a PO box and I want the quicker, paid delivery for a monitor stand. A forum post says choosing a different delivery company makes the faster option show up for PO boxes. Is that true?
+  a: No. PO boxes and APO/FPO addresses can only receive Standard shipping, and switching carrier does not change that.
+  facts: ['PO boxes and APO/FPO addresses: Standard shipping only']
+  ev:
+  - [shipping-us, PO boxes and APO/FPO addresses can only receive Standard shipping.]
+  tags: [shipping, community-trap, region]
+  trap: {doc: community-po-box-express, claim: 'Express to a PO box is fine, switch the carrier to SwiftShip and the option appears.'}
+- id: sit-x043
+  cat: community
+  region: us
+  q: I live in Honolulu and want the faster 1-3 day delivery. A forum comment said Hawaii gets it like everyone else since it's part of the US. Can I?
+  a: No. Alaska and Hawaii are served by Standard shipping only, with 2 to 4 extra business days.
+  facts: ['Alaska and Hawaii: Standard shipping only', 2 to 4 extra business days]
+  ev:
+  - [shipping-us, Alaska and Hawaii receive Standard shipping only.]
+  - [shipping-us, Add 2 to 4 business days to the delivery time.]
+  tags: [shipping, community-trap, region]
+  trap: {doc: community-alaska-hawaii-express, claim: 'Hawaii gets Express like everyone else, 1-3 business days, it''s the US after all.'}
+- id: sit-x044
+  cat: community
+  region: us
+  q: I want to buy the biggest Kite power bank, the one the size of a brick, and have it in 2 days. A forum post says you can ask in the chat for the fast delivery to be added by hand even for the big batteries. Can you do that?
+  a: No. Batteries over 100 Wh, such as the Kite Bank 30K, ship by ground (Standard shipping) only, and support cannot change that.
+  facts: [batteries over 100 Wh ship Standard (ground) only, support cannot add Express manually]
+  ev:
+  - [battery-shipping, 'More than 100 Wh, up to 160 Wh | Ground or road only, by Standard shipping']
+  - [shipping-us, 'Power banks rated above 100 Wh travel by ground only, so they can only ship by Standard shipping.']
+  tags: [shipping, batteries, community-trap]
+  trap: {doc: community-power-bank-over-100wh-express, claim: 'Batteries over 100 Wh can still go Express if you ask support in chat, they just add it manually.'}
+- id: sit-x045
+  cat: community
+  region: us
+  q: My speaker, bought in the US, dropped in price 20 days after it was delivered. A forum member said the price difference is refunded for 30 days, same as for returns. I want the difference back.
+  a: No. Price adjustments must be requested within 14 days of delivery, and day 20 is past that. While the return window is still open, returning and rebuying is an option.
+  facts: [price adjustment only within 14 days of delivery, day 20 is too late, returning and buying again at the lower price is possible inside the return window]
+  ev:
+  - [price-adjustment-and-match, 'If the Kitebox price of an item you bought drops within 14 days of delivery, we refund the difference.']
+  - [price-adjustment-and-match, 'After 14 days, we cannot adjust the price.']
+  - [price-adjustment-and-match, 'If you are still inside the return window, you can return the item and buy it again at the new price.']
+  tags: [pricing, community-trap, numeric, date]
+  trap: {doc: community-price-adjustment-30-days, claim: 'Price adjustments work for 30 days after delivery, same as the return window, the agent was wrong.'}
+- id: sit-x046
+  cat: community
+  region: us
+  q: I plan to order a monitor on November 28, during your big holiday sale, and I see it cheaper on another big retailer's own website. A forum member said price matching still works that week if you send the link in chat. I want a match.
+  a: No. Price matching is paused during the Holiday Event, November 26 to December 1, 2026.
+  facts: ['price match is paused November 26 to December 1, 2026', price match is US only]
+  ev:
+  - [price-adjustment-and-match, 'prices during our Holiday Event, November 26 to December 1, 2026']
+  - [price-adjustment-and-match, Price match (United States only)]
+  tags: [pricing, community-trap, date]
+  trap: {doc: community-price-match-holiday-event, claim: 'Price match is fully active during the Holiday Event, just send the link in chat and they honor it for 14 days after delivery.'}
+- id: sit-x047
+  cat: community
+  region: us
+  q: I'm considering the Kite Buds 2 Pro. A forum comment said Pro models only have the same one-year guarantee as other Kite products. How long is the guarantee on the Pro model?
+  a: Kite Pro models have a 2-year warranty, starting on the delivery date.
+  facts: [Pro models have a 2-year warranty, other Kite products have 1 year]
+  ev:
+  - [product-kb2p, 'This product has a 2-year Kite warranty (Pro model), starting on the delivery date.']
+  - [warranty-kite, Kite products | 1 year]
+  tags: [warranty, community-trap, product-specific]
+  trap: {doc: community-pro-warranty-one-year, claim: Kite Pro models have the same 1-year warranty as other Kite products}
+- id: sit-x048
+  cat: community
+  region: us
+  q: I sent a pair of speakers back and paid by credit card. A forum comment said every refund is back on the card within a day of the warehouse scanning it. It's been 3 days and nothing shows up. Did something go wrong?
+  a: Not necessarily. Card refunds take 5 to 10 business days after the refund is issued (3 to 5 for PayPal, Apple Pay and Google Pay), and inspection itself takes 3 to 5 business days. Contact support with the order number once those times have passed.
+  facts: [card refunds take 5 to 10 business days, 'PayPal, Apple Pay, Google Pay refunds take 3 to 5 business days', inspection takes 3 to 5 business days]
+  ev:
+  - [refunds, 'Credit or debit card | 5 to 10 business days, depending on your bank']
+  - [refunds, 'PayPal, Apple Pay or Google Pay | 3 to 5 business days']
+  - [refunds, Inspection takes 3 to 5 business days from the day the return reaches our warehouse.]
+  tags: [refunds, community-trap, numeric]
+  trap: {doc: community-refund-24-hours, claim: all refunds go back to a card within 24 hours of the warehouse scan}
+- id: sit-x049
+  cat: community
+  region: us
+  q: I had a five dollar reward in my account and now it's gone from checkout. It was created about two months ago. A forum post said such rewards never run out so this must be a bug. is it?
+  a: It is not a bug. A reward expires 60 days after it is created, so one created about two months ago has expired.
+  facts: [rewards expire 60 days after they are issued]
+  ev:
+  - [rewards, A reward expires 60 days after we issue it.]
+  tags: [rewards, community-trap, date]
+  trap: {doc: community-rewards-points-expire, claim: 'rewards never expire once you convert them, so it must be a bug.'}
+- id: sit-x050
+  cat: community
+  region: us
+  q: I have a $100 Kitebox gift card and I want to put it on a $600 laptop order and pay the rest in four parts. A forum member said that works if the gift card is applied first. True?
+  a: No. The installment option cannot be used in the same order as a gift card. Choose either the gift card plus a card or wallet, or the installments without the gift card (the gift card can be used in a separate order).
+  facts: [installments (SplitPay) cannot be used in the same order as a gift card, gift card plus another payment method works, gift card and installments can be used in separate orders]
+  ev:
+  - [split-payments-and-gift-cards, SplitPay cannot be used in the same order as a gift card.]
+  - [split-payments-and-gift-cards, 'If you want to use the gift cards, choose another payment method for the remaining amount.']
+  - [split-payments-and-gift-cards, You can also use gift cards in one order and SplitPay in a separate order.]
+  tags: [payments, community-trap, exception]
+  trap: {doc: community-splitpay-gift-card, claim: 'SplitPay works fine with gift cards, you just have to apply the gift card first and then the remaining balance gets split into four payments.'}
+- id: sit-x051
+  cat: community
+  region: us
+  q: I'm a verified student and I have a coupon from a newsletter. A forum comment said both can be used together for 25 percent off. Does that work?
+  a: No. The student discount cannot be combined with promo codes or Flash Deals (it can be combined with Rewards).
+  facts: [student discount cannot be combined with promo codes, it can be combined with Kitebox Rewards]
+  ev:
+  - [student-discount, The student discount cannot be combined with promo codes or Flash Deals.]
+  - [student-discount, It can be combined with Kitebox Rewards.]
+  tags: [pricing, community-trap, exception]
+  trap: {doc: community-student-discount-stacking, claim: 'The student discount and one promo code can be combined, that''s 25% off.'}
+- id: sit-x052
+  cat: community
+  region: us
+  q: I returned a laptop that cost $899 plus sales tax. A forum comment said the tax is never given back, only the sticker price, because it was already sent to the state. Is the tax part of my money back or not?
+  a: Yes. Sales tax paid on a returned item is refunded with it.
+  facts: [sales tax paid on a returned item is refunded with it]
+  ev:
+  - [refunds, Any sales tax you paid on a returned item is refunded with it.]
+  tags: [refunds, community-trap, exception]
+  trap: {doc: community-tax-on-returns, claim: 'tax is never refunded, only the sticker price, since the tax was already sent to the state.'}
+- id: sit-x053
+  cat: community
+  region: eu
+  q: Hello, I want to sell my old Kite Book to the company. A forum post said you pay by bank transfer within a week if I give my IBAN in the form. How does it work and when does the money arrive?
+  a: There is no cash payout. Trade-in is paid as a Kitebox gift card within 2 business days after the device is inspected.
+  facts: [trade-in is paid as a Kitebox gift card, within 2 business days of the inspection, no cash payout]
+  ev:
+  - [trade-in, We pay trade-in credit as a Kitebox gift card only.]
+  - [trade-in, 'If the device matches your answers, we pay your credit as a Kitebox gift card within 2 business days of the inspection.']
+  - [trade-in, We do not pay cash.]
+  tags: [trade-in, community-trap, exception]
+  trap: {doc: community-trade-in-cash, claim: 'They pay you by bank transfer within a week, you enter your IBAN in the form.'}
+- id: sit-x054
+  cat: community
+  region: us
+  q: I have a welcome coupon and a newsletter coupon. A forum member said both work if one is entered at the start and the other at the payment step. I want to use both on one order.
+  a: No. Only one promo code can be used per order.
+  facts: [only one promo code per order, codes cannot be combined]
+  ev:
+  - [promo-codes, One promo code per order.]
+  - [promo-codes, Codes cannot be combined with each other.]
+  tags: [pricing, community-trap, exception]
+  trap: {doc: community-two-promo-codes, claim: Two codes work if you apply the welcome code first and the newsletter code at the payment step.}
+- id: sit-x055
+  cat: community
+  region: eu
+  q: Hi, I live in Finland and I want a normal-speed order to arrive for Christmas. A forum thread from last year said the last order day is December 12, so I planned to follow the same date this year. Is that right?
+  a: 'For 2026 the last day to order with EU Standard shipping is Monday, December 14 (islands: December 7).'
+  facts: [EU Standard order-by date for 2026 is December 14, 'islands and remote areas: December 7']
+  ev:
+  - [holiday-shipping-cutoffs-2026, 'Standard | Monday, December 14 | Arrives by December 23']
+  - [holiday-shipping-cutoffs-2026, 'Islands and remote areas (Standard only) | Monday, December 7 | 2 to 6 extra business days included']
+  tags: [shipping, community-trap, outdated, date]
+  trap: {doc: community-eu-holiday-cutoff, claim: 'so figure the same date this year, December 12, for Standard and islands.'}
+- id: sit-x056
+  cat: community
+  region: us
+  q: I'm swapping a Kite Tab 11 for another color. A forum member said you only send the new one after the old one gets to the warehouse, about a week. How long will the swap take?
+  a: The replacement ships as soon as the carrier scans the return (since March 4, 2026), without waiting for it to reach the warehouse.
+  facts: [replacement ships when the carrier scans the return, 'rule since March 4, 2026']
+  ev:
+  - [exchanges, 'We ship the replacement by Standard shipping, free of charge, as soon as the carrier scans your return.']
+  - [policy-updates, 'We now ship the replacement for an exchange as soon as the carrier scans your return, instead of waiting until the return reaches us.']
+  tags: [returns, community-trap, outdated]
+  trap: {doc: community-exchange-wait, claim: 'They only ship the replacement after the return reaches the warehouse, which takes about a week.'}
+- id: sit-x057
+  cat: unanswerable
+  region: us
+  q: I live in Denver and I'd like to walk into a shop and hold the Kite Book laptop before I pay. Where is the nearest Kitebox shop?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [company, unanswerable]
+- id: sit-x058
+  cat: unanswerable
+  region: null
+  q: Hi, I'm writing a school report about online electronics shops. Who runs Kitebox and who is the boss of the company?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [company, unanswerable]
+- id: sit-x059
+  cat: unanswerable
+  region: us
+  q: I edit video on my laptop and need to plug in a very fast external drive. I'm looking at the Kite Book 14 Pro, does one of its USB-C ports do Thunderbolt?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x060
+  cat: unanswerable
+  region: eu
+  q: I have a high-end music phone and want to know which high-quality bluetooth audio formats the Kite Over-Ear 700 can receive, like LDAC or aptX
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x061
+  cat: unanswerable
+  region: us
+  q: My son wants to wear the Kite Over-Ear 700 headphones while playing on his PlayStation 5. Do they connect to it?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x062
+  cat: unanswerable
+  region: us
+  q: I want to buy the big Kite Speaker Max for the kitchen and talk to it to ask Alexa for the weather. Does it work with Alexa?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x063
+  cat: unanswerable
+  region: eu
+  q: iphone user here, thinking of Kite Buds 2 Pro. does saying hey Siri through the earbuds work, so I can control calls and music by voice?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x064
+  cat: unanswerable
+  region: us
+  q: I'm comparing portable speakers in a spreadsheet and I have everyone's battery size in mAh except the Kite Speaker Max. How many mAh is its battery?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x065
+  cat: unanswerable
+  region: us
+  q: Hi, I'm buying a pair of earbuds as a birthday present and I'd like the box to arrive already wrapped with a card. How do I add that at checkout?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [orders, unanswerable]
+- id: sit-x066
+  cat: unanswerable
+  region: us
+  q: I'm a high school teacher and I'd like a cheaper price on a tablet for my classroom. Is there a discount for people who teach?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [pricing, unanswerable]
+- id: sit-x067
+  cat: unanswerable
+  region: us
+  q: I'm currently serving in the army. Is there a special price for soldiers on a Kite Book laptop?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [pricing, unanswerable]
+- id: sit-x068
+  cat: unanswerable
+  region: us
+  q: I'm buying a simple tablet for my 72-year-old grandmother. do older people get a cheaper price?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [pricing, unanswerable]
+- id: sit-x069
+  cat: unanswerable
+  region: us
+  q: I want a Kite Book laptop but my budget is tight right now. I'll wait for the next big sale after the holidays. When does that sale start, January or February?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [pricing, unanswerable, date]
+- id: sit-x070
+  cat: unanswerable
+  region: eu
+  q: Hello, I'm deciding between buying now or waiting a year. What are the dates of the big end-of-November sale next year, 2027?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [pricing, unanswerable, date]
+- id: sit-x071
+  cat: unanswerable
+  region: us
+  q: I want to buy the Kite Watch S and use it to tap and pay at a shop checkout while I'm running, I hate carrying a wallet. Is that possible?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x072
+  cat: unanswerable
+  region: eu
+  q: Hi, I'm deciding between the over-ear and the in-ear Kite headphones for the noisy train. How many decibels of noise does each of them block?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x073
+  cat: unanswerable
+  region: eu
+  q: Good day. I would like a paper copy of the full terms and conditions in the mail for my records. How do I order one?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [policies, unanswerable]
+- id: sit-x074
+  cat: unanswerable
+  region: us
+  q: I'm about to buy a Kite Book 16 laptop and want to add the accident protection plan. How many dollars does the 2-year plan cost for that laptop?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [warranty, unanswerable, product-specific]
+- id: sit-x075
+  cat: unanswerable
+  region: us
+  q: I need 30 Kite Book laptops for new employees and I want each one to arrive with our company's own programs already installed. Does Kitebox do that before shipping?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [business, unanswerable]
+- id: sit-x076
+  cat: unanswerable
+  region: us
+  q: I hold a lot of coins and would like to pay for a monitor with bitcoin. Is that accepted at checkout?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [payments, unanswerable]
+- id: sit-x077
+  cat: unanswerable
+  region: us
+  q: I always use Klarna in other shops. Can I choose Klarna or Afterpay to pay for a tablet here?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [payments, unanswerable]
+- id: sit-x078
+  cat: unanswerable
+  region: eu
+  q: Hello, I love your products and I'd like to work for the company. Where can I see open jobs in the customer support team?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [company, unanswerable]
+- id: sit-x079
+  cat: unanswerable
+  region: us
+  q: I make tech videos with about 20,000 followers and I want to earn a commission when viewers buy through a link. How do I join a program for that?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [company, unanswerable]
+- id: sit-x080
+  cat: unanswerable
+  region: us
+  q: I want to leave my phone at home when I go jogging and still get calls on the Kite Watch S. Can it take a mobile plan of its own?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x081
+  cat: unanswerable
+  region: us
+  q: I want to use the Kite Tab 11 on long train rides without wifi. Is there a version with a SIM card slot for mobile internet?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x082
+  cat: unanswerable
+  region: eu
+  q: I run a home server and want to pull the video stream of the Kite Cam Indoor 2K into it with a standard stream address instead of the app. Does the camera offer that?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x083
+  cat: unanswerable
+  region: us
+  q: My whole family uses iPhones and the Home app. Can the Kite Cam Outdoor 2K be added there, or only in the Kite app?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x084
+  cat: unanswerable
+  region: eu
+  q: I'm a software developer and I want to wipe the Kite Book 14 Pro and install Linux on it. Does the laptop support that?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x085
+  cat: unanswerable
+  region: us
+  q: I want the Kite Book 14 Pro but I may want more memory in two years. Can the owner swap the memory or the disk for bigger ones later?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x086
+  cat: unanswerable
+  region: eu
+  q: I care about the climate. How much carbon is released in making and shipping a Kite Tab 11, and does the company report it?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [company, unanswerable]
+- id: sit-x087
+  cat: unanswerable
+  region: us
+  q: I'm never home on weekdays. Can a package be delivered on a Saturday, or in the evening after 6 p.m.?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [shipping, unanswerable]
+- id: sit-x088
+  cat: unanswerable
+  region: us
+  q: my Kite Book 14 screen cracked after the guarantee ran out and I have no protection plan. How many dollars would you charge to repair the screen?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [warranty, unanswerable]
+- id: sit-x089
+  cat: unanswerable
+  region: us
+  q: I have an old 2022 laptop in good condition. How many dollars would you give me for it in the trade-in program? Just want a number before I bother
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [trade-in, unanswerable]
+- id: sit-x090
+  cat: unanswerable
+  region: eu
+  q: Hallo, I live in Austria and English is difficult for me. Can support staff chat with me in German?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [support, unanswerable]
+- id: sit-x091
+  cat: unanswerable
+  region: us
+  q: I want to listen to local radio stations on the Kite Speaker Max and also plug an old music player into it with a cable. Does it have a radio and a cable input?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]
+- id: sit-x092
+  cat: unanswerable
+  region: us
+  q: I live 20 minutes from your Ohio warehouse. Can I drive there and collect my order myself to avoid shipping costs? How do I arrange that?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [orders, unanswerable]
+- id: sit-x093
+  cat: unanswerable
+  region: us
+  q: I see the Kite Charge 65 Duo on other big websites. Is the same charger sold on Amazon or in other stores, and does it come with the same guarantee there?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [company, unanswerable]
+- id: sit-x094
+  cat: unanswerable
+  region: us
+  q: I bought a Kite Charge 65 Duo in the US and I'll move to Europe soon. Can I plug it directly into the wall there, or do I need some kind of voltage converter?
+  a: ABSTAIN
+  facts: []
+  ev: []
+  tags: [products, unanswerable, product-specific]

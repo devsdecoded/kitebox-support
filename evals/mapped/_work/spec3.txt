@@ -1,0 +1,63 @@
+sit-p070
+  shipping-us: The $35 free-shipping threshold is calculated on the product total after discounts, before tax
+  shipping-us: Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99
+sit-p071
+  shipping-us: Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99
+  shipping-eu: Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95
+sit-p072
+  kitebox-plus: Plus includes free Express shipping
+  kitebox-plus: Next Day delivery costs $24.99 for everyone
+  shipping-us: Express | 1 to 3 business days | $12.99, free for Kitebox Plus members
+sit-p073
+  shipping-us: "order by 1 p.m. Eastern Time, Monday to Friday, and your order ships the same day"
+  shipping-us: Orders placed after 1 p.m. on Friday, or during the weekend, ship on Monday and arrive on Tuesday
+sit-p074
+  shipping-us: Alaska and Hawaii receive Standard shipping only
+  shipping-us: Add 2 to 4 business days to the delivery time
+sit-p075
+  shipping-us: PO boxes and APO/FPO addresses can only receive Standard shipping
+sit-p076
+  shipping-us: Monitors of 32 inches or more ship by Standard shipping with a signature required on delivery
+  delivery-apartments-and-signature: Monitors of 32 inches or more always need a signature, at no extra charge
+sit-p077
+  delivery-apartments-and-signature: Signature on delivery is not an option at checkout
+  delivery-apartments-and-signature: At checkout in most EU countries you can choose a locker or pickup point
+sit-p078
+  shipping-eu: Items longer than 60 cm, such as large monitors, cannot be sent to a parcel locker
+sit-p079
+  shipping-eu: Express is not available for these addresses
+  shipping-eu: Deliveries to islands, such as the Greek islands, the Canary Islands, Madeira and the Azores, can take 2 to 6 extra business days
+  shipping-eu: Some outermost regions, including the Canary Islands, are outside the EU VAT area
+sit-p080
+  shipping-eu: We do not offer Next Day delivery in the EU
+  shipping-eu: Express | 1 to 2 business days | €11.95, free for Kitebox Plus members
+sit-p081
+  battery-shipping: Wh = mAh × V ÷ 1000
+  shipping-us: Power banks rated above 100 Wh travel by ground only, so they can only ship by Standard shipping
+sit-p083
+  battery-shipping: A swollen, leaking or damaged battery must not go in a normal return, because carriers refuse it
+  battery-shipping: Contact us instead and we will arrange a special pickup
+sit-p084
+  holiday-shipping-cutoffs-2026: Standard | Thursday, December 10 | Arrives by December 22 at the latest
+  holiday-shipping-cutoffs-2026: it is not a guarantee of a specific date
+sit-p085
+  holiday-shipping-cutoffs-2026: Standard to Alaska, Hawaii and APO/FPO addresses | Monday, December 7
+sit-p086
+  holiday-shipping-cutoffs-2026: Express | Monday, December 21, 15:00 CET | Arrives by December 23
+sit-p087
+  shipping-eu: Power banks rated above 100 Wh travel by road only
+  shipping-eu: They ship by Standard shipping and can take up to 3 extra business days
+  holiday-shipping-cutoffs-2026: Power banks above 100 Wh (Standard only) | Monday, December 7
+sit-p089
+  international-orders: We do not ship anywhere else
+  international-orders: Other countries, including the United Kingdom, Switzerland, Norway, Canada and Mexico, are not on the list
+sit-p090
+  international-orders: You can ship to a friend or to a forwarding address, as long as the address is inside the delivery area
+  international-orders: Returns must come back from inside the same region
+sit-p092
+  payment-methods: American Express, Discover | Yes | No
+sit-p093
+  payment-methods: In the US you pay in 4 payments, every 2 weeks; in the EU you pay in 3 monthly payments
+  payment-methods: SplitPay is available for orders between $50 and $1,500 in the US
+sit-p094
+  payment-methods: SplitPay is available for orders between $50 and $1,500 in the US

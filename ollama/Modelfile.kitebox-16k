@@ -1,0 +1,6 @@
+# Kitebox's chat model: qwen3.5:4b with a 16k context window baked in.
+# The OpenAI-compatible API cannot set the window per request, so the app uses this named model instead.
+# 16,384 tokens still runs 100% on a 6 GB GPU (measured, results/l01-pilot/probe.json).
+FROM qwen3.5:4b
+PARAMETER num_ctx 16384
+PARAMETER presence_penalty 0

@@ -1,0 +1,140 @@
+{
+  "runtime": {
+    "python": "3.12.11",
+    "starlette": "1.3.1",
+    "uvicorn": "0.46.0",
+    "httpx": "0.28.1",
+    "h11": "0.16.0",
+    "anyio": "4.15.1"
+  },
+  "settings": {
+    "source_cadence_ms": 40.0,
+    "stub_cleanup_hold_ms": 250.0
+  },
+  "streaming": [
+    {
+      "path": "direct",
+      "status": 200,
+      "events": [
+        {
+          "number": 1,
+          "emitted_ms": 120.971,
+          "arrived_ms": 122.446
+        },
+        {
+          "number": 2,
+          "emitted_ms": 163.249,
+          "arrived_ms": 163.641
+        },
+        {
+          "number": 3,
+          "emitted_ms": 212.207,
+          "arrived_ms": 212.9
+        },
+        {
+          "number": 4,
+          "emitted_ms": 256.444,
+          "arrived_ms": 257.205
+        }
+      ]
+    },
+    {
+      "path": "simulated_buffering_proxy",
+      "status": 200,
+      "events": [
+        {
+          "number": 1,
+          "emitted_ms": 60.947,
+          "arrived_ms": 217.328
+        },
+        {
+          "number": 2,
+          "emitted_ms": 107.254,
+          "arrived_ms": 217.331
+        },
+        {
+          "number": 3,
+          "emitted_ms": 155.03,
+          "arrived_ms": 217.333
+        },
+        {
+          "number": 4,
+          "emitted_ms": 201.144,
+          "arrived_ms": 217.335
+        }
+      ]
+    }
+  ],
+  "admission": {
+    "active_limit": 1,
+    "waiting_limit": 1,
+    "statuses": {
+      "first": 200,
+      "second": 200,
+      "third": 503
+    },
+    "remaining_reservations": 0,
+    "timeline": [
+      {
+        "event": "upstream_started",
+        "request": "first",
+        "ms": 1.342
+      },
+      {
+        "event": "queued",
+        "request": "second",
+        "ms": 14.177
+      },
+      {
+        "event": "rejected",
+        "request": "third",
+        "ms": 16.69
+      },
+      {
+        "event": "client_close_requested",
+        "request": "first",
+        "ms": 17.373
+      },
+      {
+        "event": "disconnect_observed",
+        "request": "first",
+        "ms": 17.988
+      },
+      {
+        "event": "stream_cancelled",
+        "request": "first",
+        "ms": 18.072
+      },
+      {
+        "event": "cleanup_observed_pending",
+        "request": "first",
+        "ms": 18.145
+      },
+      {
+        "event": "upstream_stopped",
+        "request": "first",
+        "ms": 277.98
+      },
+      {
+        "event": "slot_released",
+        "request": "first",
+        "ms": 278.003
+      },
+      {
+        "event": "upstream_started",
+        "request": "second",
+        "ms": 278.036
+      },
+      {
+        "event": "upstream_stopped",
+        "request": "second",
+        "ms": 278.184
+      },
+      {
+        "event": "slot_released",
+        "request": "second",
+        "ms": 278.188
+      }
+    ]
+  }
+}

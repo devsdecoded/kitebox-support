@@ -1,0 +1,49 @@
+sit-x041
+  kitebox-plus: Next Day delivery costs $24.99 for everyone
+  kitebox-plus: Plus includes free Express shipping
+sit-x042
+  shipping-us: PO boxes and APO/FPO addresses can only receive Standard shipping
+sit-x043
+  shipping-us: Alaska and Hawaii receive Standard shipping only
+  shipping-us: Add 2 to 4 business days to the delivery time
+sit-x044
+  battery-shipping: More than 100 Wh, up to 160 Wh | Ground or road only, by Standard shipping
+  shipping-us: Power banks rated above 100 Wh travel by ground only, so they can only ship by Standard shipping
+sit-x045
+  price-adjustment-and-match: If the Kitebox price of an item you bought drops within 14 days of delivery, we refund the difference
+  price-adjustment-and-match: After 14 days, we cannot adjust the price
+  price-adjustment-and-match: If you are still inside the return window, you can return the item and buy it again at the new price
+sit-x046
+  price-adjustment-and-match: "prices during our Holiday Event, November 26 to December 1, 2026"
+  price-adjustment-and-match: "Price match (United States only)"
+sit-x047
+  product-kb2p: This product has a 2-year Kite warranty (Pro model), starting on the delivery date
+  warranty-kite: Kite products | 1 year
+sit-x048
+  refunds: Credit or debit card | 5 to 10 business days
+  refunds: PayPal, Apple Pay or Google Pay | 3 to 5 business days
+  refunds: Inspection takes 3 to 5 business days from the day the return reaches our warehouse
+sit-x049
+  rewards: A reward expires 60 days after we issue it
+sit-x050
+  split-payments-and-gift-cards: SplitPay cannot be used in the same order as a gift card
+  split-payments-and-gift-cards: If you want to use the gift cards, choose another payment method for the remaining amount
+  split-payments-and-gift-cards: You can also use gift cards in one order and SplitPay in a separate order
+sit-x051
+  student-discount: The student discount cannot be combined with promo codes or Flash Deals
+  student-discount: It can be combined with Kitebox Rewards
+sit-x052
+  refunds: Any sales tax you paid on a returned item is refunded with it
+sit-x053
+  trade-in: We pay trade-in credit as a Kitebox gift card only
+  trade-in: we pay your credit as a Kitebox gift card within 2 business days of the inspection
+  trade-in: We do not pay cash
+sit-x054
+  promo-codes: One promo code per order
+  promo-codes: Codes cannot be combined with each other
+sit-x055
+  holiday-shipping-cutoffs-2026: Standard | Monday, December 14 | Arrives by December 23
+  holiday-shipping-cutoffs-2026: Islands and remote areas (Standard only) | Monday, December 7 | 2 to 6 extra business days included
+sit-x056
+  exchanges: We ship the replacement by Standard shipping, free of charge, as soon as the carrier scans your return
+  policy-updates: We now ship the replacement for an exchange as soon as the carrier scans your return, instead of waiting until the return reaches us

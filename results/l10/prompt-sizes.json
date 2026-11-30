@@ -1,0 +1,96 @@
+{
+  "model": "kitebox-qwen3.5-4b-16k",
+  "arms": {
+    "bare": {
+      "first_request": 1154,
+      "without_tools": 90,
+      "tools": 1064,
+      "tool_count": 11,
+      "schema_characters": 3089
+    },
+    "schema": {
+      "first_request": 1871,
+      "without_tools": 90,
+      "tools": 1781,
+      "tool_count": 11,
+      "schema_characters": 5598
+    },
+    "errors": {
+      "first_request": 1154,
+      "without_tools": 90,
+      "tools": 1064,
+      "tool_count": 11,
+      "schema_characters": 3089
+    },
+    "prompt": {
+      "first_request": 1420,
+      "without_tools": 356,
+      "tools": 1064,
+      "tool_count": 11,
+      "schema_characters": 3089
+    },
+    "guard": {
+      "first_request": 1154,
+      "without_tools": 90,
+      "tools": 1064,
+      "tool_count": 11,
+      "schema_characters": 3089
+    },
+    "describe": {
+      "first_request": 1535,
+      "without_tools": 90,
+      "tools": 1445,
+      "tool_count": 11,
+      "schema_characters": 4898
+    },
+    "fewer": {
+      "first_request": 756,
+      "without_tools": 90,
+      "tools": 666,
+      "tool_count": 6,
+      "schema_characters": 1643
+    },
+    "all": {
+      "first_request": 2518,
+      "without_tools": 356,
+      "tools": 2162,
+      "tool_count": 11,
+      "schema_characters": 7407
+    },
+    "sku-guard": {
+      "first_request": 1154,
+      "without_tools": 90,
+      "tools": 1064,
+      "tool_count": 11,
+      "schema_characters": 3089
+    },
+    "all-sku": {
+      "first_request": 2518,
+      "without_tools": 356,
+      "tools": 2162,
+      "tool_count": 11,
+      "schema_characters": 7407
+    },
+    "prefetch": {
+      "first_request": 1264,
+      "without_tools": 200,
+      "tools": 1064,
+      "tool_count": 11,
+      "schema_characters": 3089
+    },
+    "schema-words": {
+      "first_request": 1603,
+      "without_tools": 90,
+      "tools": 1513,
+      "tool_count": 11,
+      "schema_characters": 4824
+    },
+    "schema-values": {
+      "first_request": 1420,
+      "without_tools": 90,
+      "tools": 1330,
+      "tool_count": 11,
+      "schema_characters": 3863
+    }
+  }
+}

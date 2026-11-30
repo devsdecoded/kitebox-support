@@ -1,0 +1,2228 @@
+# Products and troubleshooting situations (step 1 of the customer-phrased golden set).
+- id: sit-t001
+  tags:
+  - products
+  - lookalike
+  - multi-hop
+  region: null
+  persona: careful buyer comparing tabs on a laptop
+  situation: Two laptops on the shop look almost identical, the Kite Book 14 and the one with Pro on the end. I
+    want the one that fills up faster from the wall and stays under guarantee longer.
+  answer: 'The Kite Book 14 Pro: it charges at up to 100 W (the Kite Book 14 tops out at 65 W) and has a 2-year
+    warranty versus 1 year on the Kite Book 14.'
+  facts:
+  - Pro charges up to 100 W, Kite Book 14 up to 65 W
+  - Pro has a 2-year warranty, Kite Book 14 has 1 year
+  docs:
+  - product-kl14p
+  - product-kl14
+  - warranty-kite
+- id: sit-t002
+  tags:
+  - products
+  - lookalike
+  region: null
+  persona: student on a budget, texting
+  situation: How much memory and storage do I actually get if I pick the Pro laptop instead of the normal Kite Book
+    14?
+  answer: The Kite Book 14 Pro has 32 GB of memory and a 1 TB SSD; the Kite Book 14 has 16 GB and a 512 GB SSD.
+  facts:
+  - 'Pro: 32 GB memory and 1 TB SSD'
+  - 'Kite Book 14: 16 GB memory and 512 GB SSD'
+  docs:
+  - product-kl14p
+  - product-kl14
+- id: sit-t003
+  tags:
+  - products
+  - box
+  region: us
+  persona: first-time laptop buyer
+  situation: If I order the Kite Book 14 will there be a charger in the box, or do I have to buy one on top?
+  answer: Yes, the Kite Book 14 comes with a Kite Charge 65 Duo and a 2 m USB-C cable rated 240 W.
+  facts:
+  - a Kite Charge 65 Duo is in the box
+  - a 2 m 240 W USB-C to USB-C cable is also included
+  docs:
+  - product-kl14
+  - guide-kite-book-14
+- id: sit-t004
+  tags:
+  - products
+  - box
+  region: eu
+  persona: professional ordering for work
+  situation: What do I get in the package with the Kite Book 14 Pro? I want to know if I need to buy a power adapter
+    separately.
+  answer: 'No separate charger needed: the Kite Book 14 Pro ships with a Kite Charge 100 Quad and a 2 m USB-C cable
+    rated 240 W.'
+  facts:
+  - the Kite Charge 100 Quad is in the box
+  - a 2 m 240 W USB-C to USB-C cable is included
+  docs:
+  - product-kl14p
+- id: sit-t005
+  tags:
+  - products
+  - lookalike
+  region: null
+  persona: gym-goer, short messages
+  situation: Which Kite earbuds cancel outside noise and can sit on a wireless charging pad? The cheap ones or the
+    Pro ones?
+  answer: 'Kite Buds 2 Pro: they have noise cancelling with Transparency mode and a case that charges by USB-C or
+    Qi wireless. The regular Kite Buds 2 has neither.'
+  facts:
+  - Kite Buds 2 Pro has noise cancelling
+  - Kite Buds 2 Pro case charges wirelessly (Qi)
+  - Kite Buds 2 has no noise cancelling and no wireless case
+  docs:
+  - product-kb2p
+  - product-kb2
+- id: sit-t006
+  tags:
+  - products
+  - lookalike
+  - half-remembered
+  region: null
+  persona: runner who bought last year, not tech-savvy
+  situation: I have the Kite Buds Sport from last year and I see there's a 'Sport 2' now. I want to listen on my
+    phone and my laptop at once without re-pairing. Does the new one do that and the old one not?
+  answer: 'Correct: Kite Buds Sport 2 can connect to two devices at once; the original Kite Buds Sport connects
+    to one device at a time.'
+  facts:
+  - Kite Buds Sport 2 connects to two devices at once
+  - original Kite Buds Sport connects to one device at a time
+  docs:
+  - product-kbs2
+  - product-kbs
+- id: sit-t007
+  tags:
+  - products
+  - accessories
+  - lookalike
+  region: us
+  persona: annoyed, lost something
+  situation: I lost the charging case of my Kite Buds Sport 2 on a bus. Where do I order just the case?
+  answer: Replacement cases are sold only for the Kite Buds 2, Kite Buds 2 Pro and the original Kite Buds Sport.
+    There is no replacement case for the Kite Buds Sport 2, and the Sport case does not fit it.
+  facts:
+  - no replacement case is sold for Kite Buds Sport 2
+  - the original Kite Buds Sport case fits the original Sport only
+  docs:
+  - product-kbs-c
+  - product-kbl
+- id: sit-t008
+  tags:
+  - products
+  - accessories
+  region: us
+  persona: apologetic, lost an earbud
+  situation: One of my Kite Buds 2 Pro earbuds (the right one) fell down a drain. Can I buy a single replacement
+    and what would it cost?
+  answer: Yes, a single replacement Kite Buds 2 Pro earbud costs $59. You order it through chat and need the serial
+    number of the part you still have.
+  facts:
+  - single earbud for Kite Buds 2 Pro costs $59
+  - order through chat with the serial number of the remaining part
+  docs:
+  - warranty-kite
+  - replacement-parts-ear-tips-pucks-straps
+- id: sit-t009
+  tags:
+  - products
+  - accessories
+  region: eu
+  persona: practical, short sentences
+  situation: Dropped my Kite Buds 2 on the train and the case is gone but I still have both earbuds. How much is
+    a new case?
+  answer: A replacement Kite Buds 2 charging case is 49 EUR (listed as model KB2-C); it fits the Kite Buds 2 only.
+  facts:
+  - case costs EUR 49
+  - it fits only the Kite Buds 2
+  docs:
+  - product-kb2-c
+  - warranty-kite
+- id: sit-t010
+  tags:
+  - products
+  - accessories
+  - half-remembered
+  region: us
+  persona: mixing up names
+  situation: I want a new case for my pro 2 buds, thought I'd grab the cheap case since they look the same. Will
+    the 49 dollar one work?
+  answer: No. The $49 case is made for the Kite Buds 2 only. For the Kite Buds 2 Pro you need the Kite Buds 2 Pro
+    charging case (model KB2P-C, $69).
+  facts:
+  - the $49 case fits only Kite Buds 2
+  - Kite Buds 2 Pro needs its own case (KB2P-C, $69)
+  docs:
+  - product-kb2-c
+  - product-kb2p-c
+- id: sit-t011
+  tags:
+  - products
+  - accessories
+  region: null
+  persona: casual
+  situation: Can I put my Kite Buds 2 case on a wireless charging pad like my friend does with hers?
+  answer: No. The Kite Buds 2 case charges only with a USB-C cable. Wireless charging works with the Kite Buds 2
+    Pro case.
+  facts:
+  - Kite Buds 2 case cannot charge wirelessly
+  - the Kite Buds 2 Pro case can
+  docs:
+  - product-kb2
+  - charger-compatibility
+- id: sit-t012
+  tags:
+  - products
+  - accessories
+  - numeric
+  region: null
+  persona: impatient
+  situation: I put my phone on the Kite MagPad 15 but it only seems to charge slowly. I'm using an old 10 watt wall
+    plug. Why and what do I need?
+  answer: On a charger below 20 W the MagPad 15 falls back to 7.5 W. For its full 15 W you need a USB-C charger
+    of 20 W or more, such as a Kite Charge 30.
+  facts:
+  - a charger under 20 W limits it to 7.5 W
+  - full speed is 15 W with a 20 W or larger USB-C charger
+  docs:
+  - charger-compatibility
+  - product-kmp15
+- id: sit-t013
+  tags:
+  - products
+  - accessories
+  - half-remembered
+  region: us
+  persona: tech enthusiast
+  situation: There's a wireless charger that stands up at an angle on the shop, the stand one. What size wall charger
+    do I need for the fastest speed and how fast is that?
+  answer: That is the Kite MagPad 25 Stand. It gives up to 25 W with a 45 W or larger USB-C charger (for example
+    the Kite Charge 45); on a smaller charger it drops to 7.5 W.
+  facts:
+  - Kite MagPad 25 Stand reaches 25 W
+  - needs a USB-C charger of 45 W or more
+  - smaller charger gives 7.5 W
+  docs:
+  - product-kmp25s
+- id: sit-t014
+  tags:
+  - products
+  - accessories
+  region: null
+  persona: smartwatch owner
+  situation: Will the Kite MagPad Duo charge my Kite Watch S as well as my phone and earbuds?
+  answer: No. The Kite Watch S charges only on its own magnetic puck.
+  facts:
+  - MagPad Duo does not charge the Kite Watch S
+  - the watch charges only with its own magnetic puck
+  docs:
+  - product-kmp2
+- id: sit-t015
+  tags:
+  - products
+  - accessories
+  - numeric
+  - half-remembered
+  region: us
+  persona: working parent
+  situation: I'm buying the Kite Charge 65 for my laptop and my phone together, I thought '65' meant 65 watts on
+    both plugs. I think mine is the one with two sockets. How much does the laptop really get when the phone is
+    plugged in too?
+  answer: The two-port model is the Kite Charge 65 Duo (the Kite Charge 65 has one port). With both ports in use
+    the power splits 45 W + 20 W, so the laptop on the bigger port gets 45 W.
+  facts:
+  - the two-port model is the Kite Charge 65 Duo
+  - both ports in use split the power 45 W + 20 W
+  - single Kite Charge 65 has one port
+  docs:
+  - product-kc65d
+  - product-kc65
+  - charger-compatibility
+- id: sit-t016
+  tags:
+  - products
+  - accessories
+  - numeric
+  region: null
+  persona: remote worker with a big charger
+  situation: On my Kite Charge 100 Quad I plug the Kite Book 14 Pro into the first USB-C port and my phone into
+    the third one. How many watts does the laptop get?
+  answer: '65 W: with ports C1 and C3 in use the power is split 65 W + 30 W, so the laptop on C1 gets 65 W (100
+    W only when the other ports are empty).'
+  facts:
+  - C1 + C3 gives 65 W + 30 W
+  - laptop on C1 gets 65 W
+  - full 100 W only with the other ports empty
+  docs:
+  - charger-compatibility
+  - troubleshoot-charging-and-cables
+- id: sit-t017
+  tags:
+  - products
+  - accessories
+  - numeric
+  region: null
+  persona: frustrated, thought a bigger charger was always faster
+  situation: I use a thin 60 W cable on my Kite Charge 100 Quad for the Pro laptop and it never gets to the speed
+    on the box. Faulty charger?
+  answer: 'No fault: a 60 W cable limits charging to 60 W at most. Use a cable rated 100 W or 240 W, such as the
+    Kite Cable C-C 2 m (240 W).'
+  facts:
+  - a 60 W cable caps charging at 60 W
+  - use a 100 W or 240 W rated cable for full speed
+  docs:
+  - charger-compatibility
+  - troubleshoot-charging-and-cables
+- id: sit-t018
+  tags:
+  - products
+  - accessories
+  - multi-hop
+  region: us
+  persona: gamer
+  situation: Which cable do I need for the Kite Charge 140 Trio? Is the cheap 1 m 60 W cable ok?
+  answer: No. For the full 140 W on port C1 you need a cable rated for 140 W or more, such as the Kite Cable C-C
+    1 m (240 W) or the 2 m (240 W) one. A 60 W cable would limit it to 60 W.
+  facts:
+  - cable must be rated for 140 W or more
+  - 240 W cables (1 m or 2 m) are suitable
+  - a 60 W cable limits the charging
+  docs:
+  - product-kc140t
+  - product-kcc1x
+  - troubleshoot-charging-and-cables
+- id: sit-t019
+  tags:
+  - products
+  - accessories
+  - troubleshooting
+  region: null
+  persona: video editor
+  situation: My 2 TB Torvik drive is really slow with the 1 metre Kite cable that says 240 W. I thought the strongest
+    cable would be the fastest.
+  answer: The 240 W cables carry data at USB 2.0 speed (480 Mbps) only. For full speed use the 20 Gbps USB-C cable
+    from the SSD box, or the Kite Cable C-C 1 m (100 W, 20 Gbps), on a 20 Gbps port.
+  facts:
+  - Kite 240 W cable carries data at 480 Mbps only
+  - use the 20 Gbps cable from the box or the Kite 20 Gbps cable
+  docs:
+  - troubleshoot-storage-ssd-microsd
+  - product-kcc1x
+  - product-tv-s2t
+- id: sit-t020
+  tags:
+  - products
+  - accessories
+  region: null
+  persona: traveler
+  situation: I plugged the USB-C to HDMI cable from Kitebox into my laptop to drive a TV but my laptop isn't charging
+    through it. Is it broken?
+  answer: No, it is not broken. The Kite Cable USB-C to HDMI 2 m carries video only (4K at 60 Hz) and no power,
+    so charge the laptop through another USB-C port or a dock.
+  facts:
+  - the USB-C to HDMI cable carries video only
+  - it does not charge the laptop; use another port or a dock
+  docs:
+  - product-kcv2
+- id: sit-t021
+  tags:
+  - products
+  - power-bank
+  - multi-hop
+  region: us
+  persona: wants the fast delivery
+  situation: I want a big power bank and I need it by next-day shipping. The 30K and the 27K Pro both look big.
+    Which can I get with the fastest shipping?
+  answer: The Kite Bank 27K Pro. It holds 100 Wh, which is within the limit for any shipping method; the Kite Bank
+    30K holds 111 Wh and ships by ground (Standard) only.
+  facts:
+  - Kite Bank 27K Pro is 100 Wh and can ship by any method
+  - Kite Bank 30K is 111 Wh and ships Standard only
+  docs:
+  - product-kbk27p
+  - product-kbk30
+  - battery-shipping
+- id: sit-t022
+  tags:
+  - products
+  - power-bank
+  - numeric
+  - half-remembered
+  region: null
+  persona: flying soon, nervous
+  situation: I'm going to buy the biggest power bank Kite makes, the 40,000 one. How many watt-hours is it and can
+    I just take it on the plane?
+  answer: The Kite Bank 40K Pro is 148 Wh. That is above the 100 Wh level where many airlines ask for approval,
+    so check with your airline before you fly.
+  facts:
+  - Kite Bank 40K Pro is 148 Wh
+  - above 100 Wh many airlines require approval; ask the airline
+  docs:
+  - product-kbk40p
+  - troubleshoot-kite-power-banks
+- id: sit-t023
+  tags:
+  - products
+  - power-bank
+  region: null
+  persona: has a small bank
+  situation: My Kite Bank 10K is plugged in to the wall charging up and I also plugged my phone in to charge from
+    it at the same time. The phone doesn't charge. Is it broken?
+  answer: No. The Kite Bank 10K cannot charge a device while it is recharging itself. Plug the phone into the wall
+    charger instead.
+  facts:
+  - Kite Bank 10K cannot charge a device while it is itself recharging
+  - charge the phone from the wall charger instead
+  docs:
+  - power-banks-guide
+  - product-kbk10
+- id: sit-t024
+  tags:
+  - products
+  - power-bank
+  - lookalike
+  - half-remembered
+  region: null
+  persona: undecided shopper
+  situation: Is the Kite Bank 5K Mini the same as the Mag 5K? I want one that sticks to the back of my phone.
+  answer: They hold the same energy (5,400 mAh, 20 Wh), but only the Kite Bank Mag 5K has magnetic wireless charging.
+    The 5K Mini does not.
+  facts:
+  - same capacity, 5,400 mAh (20 Wh)
+  - only the Kite Bank Mag 5K has magnetic wireless charging
+  docs:
+  - product-kbkm5
+  - product-kbk5m
+- id: sit-t025
+  tags:
+  - products
+  - power-bank
+  - lookalike
+  region: null
+  persona: laptop user
+  situation: What's the real difference between the Kite Bank 20K and the 20K Pro? Same 20,000 so why pay 20 dollars
+    more?
+  answer: Both hold 20,000 mAh (74 Wh). The 20K Pro outputs 65 W instead of 45 W, recharges at 65 W instead of 30
+    W and has a 2-year warranty.
+  facts:
+  - 20K Pro outputs 65 W vs 45 W
+  - 20K Pro recharges at 65 W vs 30 W
+  - 20K Pro has a 2-year warranty
+  docs:
+  - product-kbk20p
+  - product-kbk20
+- id: sit-t026
+  tags:
+  - products
+  - power-bank
+  - numeric
+  region: null
+  persona: planning ahead
+  situation: How long will my empty Kite Bank 20K take to fill up with a 30 W charger?
+  answer: About 3 hours with a charger that delivers its full 30 W input. (The 20K Pro takes about 2 hours with
+    a 65 W charger.)
+  facts:
+  - Kite Bank 20K recharges in about 3 hours at 30 W
+  docs:
+  - power-banks-guide
+  - troubleshoot-kite-power-banks
+- id: sit-t027
+  tags:
+  - products
+  - troubleshooting
+  - power-bank
+  region: null
+  persona: annoyed, cannot charge earbuds
+  situation: My power bank keeps cutting out when I charge my earbuds case. Works fine with the phone. Why?
+  answer: Small devices draw so little power that the bank switches its output off after 2 minutes. Double-press
+    the bank's button to turn on low-current mode (first light glows green); it turns itself off after 2 hours.
+  facts:
+  - output turns off after 2 minutes when the draw is very low
+  - double-press the button to turn on low-current mode
+  - the mode switches off by itself after 2 hours
+  docs:
+  - power-banks-guide
+  - troubleshoot-kite-power-banks
+- id: sit-t028
+  tags:
+  - products
+  - troubleshooting
+  - power-bank
+  region: null
+  persona: worried
+  situation: All four lights on my Kite power bank blink twice and then everything goes dark when I plug my laptop
+    in. What does that mean?
+  answer: It is a protection shut-off (short circuit, too much output for too long, or too hot). Unplug everything,
+    wait 10 minutes, check the cable and ports for damage and try again; contact us if it repeats with a good cable
+    and device.
+  facts:
+  - flashing twice then off means the bank shut itself down to protect itself
+  - unplug everything and wait 10 minutes
+  - contact us if it repeats with a good cable and device
+  docs:
+  - troubleshoot-kite-power-banks
+- id: sit-t029
+  tags:
+  - products
+  - troubleshooting
+  - power-bank
+  region: null
+  persona: outdoors in summer
+  situation: The four lights on my power bank are all flashing together and it won't charge anything. I left it
+    in the car in the sun.
+  answer: All lights flashing together means it is too hot (or too cold) to charge. Let it come back to room temperature
+    first.
+  facts:
+  - all lights flashing together means too hot or too cold to charge
+  - let it reach room temperature
+  docs:
+  - power-banks-guide
+  - troubleshoot-kite-power-banks
+- id: sit-t030
+  tags:
+  - products
+  - troubleshooting
+  - power-bank
+  region: null
+  persona: no response from device
+  situation: My Kite power bank is totally unresponsive, I press the button and nothing happens. How do I reset
+    it?
+  answer: Hold the button for 10 seconds and let go. The lights chase quickly for 3 seconds, then turn off, which
+    means the reset is done.
+  facts:
+  - hold the button for 10 seconds
+  - lights chase for 3 seconds means reset complete
+  docs:
+  - troubleshoot-kite-power-banks
+  - guide-kite-bank-20k-pro
+- id: sit-t031
+  tags:
+  - products
+  - troubleshooting
+  - power-bank
+  - multi-hop
+  region: null
+  persona: owns a heavy laptop
+  situation: I use my Kite Bank 20K Pro for my Kite Book 14 Pro and it charges way slower than at home with the
+    wall charger and sometimes barely gains while I work. Defective?
+  answer: Not defective. The 20K Pro gives up to 65 W on C1, while the Kite Book 14 Pro can take 100 W from a wall
+    charger, and under heavy use it may barely gain charge.
+  facts:
+  - Bank 20K Pro outputs up to 65 W on C1
+  - Kite Book 14 Pro can take 100 W from a wall charger
+  - slow gain under heavy use is normal
+  docs:
+  - troubleshoot-kite-power-banks
+  - product-kbk20p
+  - product-kl14p
+- id: sit-t032
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - smart-home
+  region: null
+  persona: setting up a gift, says error number
+  situation: The Kite Home app shows E03 when I try to add my new smart plug. My router has one wifi name. What
+    do I do?
+  answer: E03 means a 5 GHz network was detected and the plug works only on 2.4 GHz. Give the 2.4 GHz band its own
+    name or turn off 5 GHz during setup, then turn it back on afterwards.
+  facts:
+  - E03 means 5 GHz detected
+  - the Kite Plug works only on 2.4 GHz
+  - give 2.4 GHz its own name or turn 5 GHz off during setup; it keeps working after 5 GHz is back
+  docs:
+  - troubleshoot-kite-home
+  - wifi-basics-smart-home
+- id: sit-t033
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - smart-home
+  region: us
+  persona: bought secondhand
+  situation: I bought a Kite Plug from a neighbour and the app says E06 when I add it. What does that mean?
+  answer: E06 means the device is still registered to another account. The previous owner has to remove it from
+    their app, or you can contact us with proof of purchase.
+  facts:
+  - E06 means the device is registered to another account
+  - the previous owner must remove it, or contact us with proof of purchase
+  docs:
+  - troubleshoot-kite-home
+  - setup-new-device-kite-app
+- id: sit-t034
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - numeric
+  - smart-home
+  region: us
+  persona: cold flat, space heater
+  situation: My Kite Plug switched itself off and the app shows E07. I plugged a 2000 watt space heater in it. I'm
+    in the US.
+  answer: E07 is the plug's overheating stop. The US Kite Plug is limited to 15 A / 1800 W, so a 2000 W heater is
+    above the limit; don't use it with that appliance. Unplug the plug for 10 minutes before reusing it.
+  facts:
+  - E07 is the overheating stop of the Kite Plug
+  - the US plug's limit is 15 A / 1800 W, below 2000 W
+  - unplug for 10 minutes and do not use appliances above the limit
+  docs:
+  - troubleshoot-kite-home
+  - product-kp1
+- id: sit-t035
+  tags:
+  - products
+  - numeric
+  - smart-home
+  region: eu
+  persona: kettle user
+  situation: I live in Germany. Can I use a 2200 watt kettle with the Kite Plug without problems?
+  answer: Yes, the EU Kite Plug handles up to 10 A / 2300 W, so a 2200 W kettle is within the limit (kettles draw
+    close to it).
+  facts:
+  - EU Kite Plug limit is 10 A / 2300 W
+  - 2200 W is under that limit
+  docs:
+  - troubleshoot-kite-home
+  - product-kp1
+- id: sit-t036
+  tags:
+  - products
+  - setup
+  - smart-home
+  region: null
+  persona: tidy person
+  situation: How do I factory reset my Kite Plug?
+  answer: Press and hold the plug's button for 6 seconds, until the light flashes red quickly.
+  facts:
+  - hold the button for 6 seconds
+  - until the light flashes red quickly
+  docs:
+  - troubleshoot-kite-home
+  - guide-kite-plug-outdoor
+- id: sit-t037
+  tags:
+  - products
+  - setup
+  - smart-home
+  region: null
+  persona: bulb owner
+  situation: My colour bulb has no button and no reset hole. How do I wipe it to start setup again?
+  answer: Switch the light off and on 5 times, with about a second between each, until the bulb flashes yellow.
+  facts:
+  - switch off and on 5 times
+  - about 1 second between each
+  - bulb flashes yellow
+  docs:
+  - troubleshoot-kite-home
+- id: sit-t038
+  tags:
+  - products
+  - setup
+  - smart-home
+  region: null
+  persona: pointing at the back of the cam
+  situation: I changed my wifi name and my indoor camera is now offline. How do I reset it?
+  answer: Press the reset hole on the back with a pin for 10 seconds until you hear 'Ready to connect', then set
+    it up again. After a router or Wi-Fi name or password change, Kite Home devices need a reset and new setup.
+  facts:
+  - press the reset hole with a pin for 10 seconds
+  - wait for 'Ready to connect'
+  - devices lose their connection after a Wi-Fi name/password change and must be set up again
+  docs:
+  - troubleshoot-kite-home
+  - wifi-basics-smart-home
+- id: sit-t039
+  tags:
+  - products
+  - setup
+  - smart-home
+  region: null
+  persona: doesn't know about frequencies
+  situation: My home internet is only the fast kind of wifi, 5 GHz, and I want to buy the indoor camera. Will it
+    work?
+  answer: Yes. The Kite Cam Indoor 2K works on both 2.4 GHz and 5 GHz networks.
+  facts:
+  - Kite Cam Indoor 2K works on 2.4 GHz and 5 GHz
+  docs:
+  - product-kci2
+  - wifi-basics-smart-home
+- id: sit-t040
+  tags:
+  - products
+  - setup
+  - smart-home
+  region: null
+  persona: student in a hostel
+  situation: My university wifi makes me tick a login page in the browser. Can I use the Kite smart plug in my room
+    with it?
+  answer: No. Kite Home devices do not work on networks that need a sign-in page, such as campus or hotel Wi-Fi.
+  facts:
+  - networks with a sign-in page do not work
+  - campus Wi-Fi counts as such a network
+  docs:
+  - troubleshoot-kite-home
+  - wifi-basics-smart-home
+- id: sit-t041
+  tags:
+  - products
+  - setup
+  - smart-home
+  region: null
+  persona: curious about tiny devices
+  situation: Does the Kite door sensor need its own special hub box? I only have a Kite plug.
+  answer: 'No hub box is needed: the Kite Sensor Door connects through a Kite Cam or Kite Plug that is in range,
+    which acts as the hub.'
+  facts:
+  - 'no separate hub: a Kite Cam or Kite Plug in range acts as the hub'
+  docs:
+  - product-ksd
+  - guide-kite-sensors
+- id: sit-t042
+  tags:
+  - products
+  - smart-home
+  region: null
+  persona: wants to cover the whole house
+  situation: How many door and motion sensors can I hang off one Kite camera or plug, and how far away can they
+    be?
+  answer: One hub (a Kite Cam or Kite Plug) connects up to 8 sensors, with a range of about 10 m in open space (less
+    through walls, metal doors and floors).
+  facts:
+  - one hub connects up to 8 sensors
+  - range is about 10 m in open space
+  docs:
+  - guide-kite-sensors
+  - release-notes-kite-home-app
+- id: sit-t043
+  tags:
+  - products
+  - smart-home
+  - multi-hop
+  region: null
+  persona: decorating
+  situation: I have a 2 metre strip light and I want a 4 m run. Can I just buy a second 2 m and join them? Or cut
+    the 5 m one to size?
+  answer: Strips cannot be joined, so choose the length you need (the 5 m strip). You can cut the strip only at
+    the marked points, every 10 cm on the 2 m strip, and a cut-off piece does not light.
+  facts:
+  - strips are not joinable
+  - cut only at the marked points
+  - a cut-off piece does not light
+  docs:
+  - product-kslt5
+  - guide-kite-strip-light
+- id: sit-t044
+  tags:
+  - products
+  - smart-home
+  region: null
+  persona: garden camera owner
+  situation: How long does my outdoor camera take to charge from empty, and at what battery level does the app start
+    warning me?
+  answer: About 6 hours from empty with a 15 W or larger charger. The app warns at 20% battery.
+  facts:
+  - about 6 hours from empty with a 15 W or larger charger
+  - low-battery warning at 20%
+  docs:
+  - guide-kite-cam-outdoor-2k
+- id: sit-t045
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - smart-home
+  region: null
+  persona: garden camera far from house
+  situation: My outdoor camera diagnostics list shows OD-301 again and again. The camera is at the end of the garden.
+  answer: OD-301 means the Wi-Fi signal at the camera is weak (one bar or none). Move the router closer, add a mesh
+    unit or extender, or use the 2.4 GHz network, which reaches farther.
+  facts:
+  - OD-301 is a weak Wi-Fi signal at the camera
+  - move the router closer, add mesh, or use 2.4 GHz
+  docs:
+  - troubleshoot-kite-outdoor-cameras-doorbell
+  - wifi-basics-smart-home
+- id: sit-t046
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - smart-home
+  region: null
+  persona: new camera user
+  situation: The camera isn't recording and the app says OD-320. I've got a 128 GB card in it.
+  answer: OD-320 means the microSD card cannot be written. Format the card in the app (this erases it) or use another
+    card of up to 256 GB.
+  facts:
+  - OD-320 means the card cannot be written
+  - format the card in the app or use another card up to 256 GB
+  docs:
+  - troubleshoot-kite-outdoor-cameras-doorbell
+- id: sit-t047
+  tags:
+  - products
+  - smart-home
+  region: null
+  persona: bargain hunter with a spare card
+  situation: I have a 512 GB microSD from my old phone. Can I use it in my Kite indoor camera?
+  answer: No. Kite cameras support microSD cards of up to 256 GB only; larger cards are not supported.
+  facts:
+  - Kite cameras accept microSD cards up to 256 GB
+  - cards above 256 GB are not supported
+  docs:
+  - guide-kite-cam-indoor-2k
+  - troubleshoot-storage-ssd-microsd
+- id: sit-t048
+  tags:
+  - products
+  - smart-home
+  - numeric
+  region: null
+  persona: lives somewhere very cold
+  situation: Winters here drop to minus 25 Celsius. Is the Kite outdoor camera okay with that?
+  answer: 'No: the Kite Cam Outdoor 2K works from -20 to 45 degrees Celsius, so -25 is outside its range (the app
+    can show OD-311 when it is too cold to record).'
+  facts:
+  - operating range is -20 to 45 degrees Celsius
+  - -25 is below the range
+  docs:
+  - guide-kite-cam-outdoor-2k
+  - troubleshoot-kite-outdoor-cameras-doorbell
+- id: sit-t049
+  tags:
+  - products
+  - smart-home
+  - multi-hop
+  region: us
+  persona: pre-ordered a doorbell
+  situation: I pre-ordered the Kite Doorbell 2K but my doorbell transformer says 8 V on the label. Will it work
+    and what can I do?
+  answer: The Kite Doorbell 2K needs 12 to 24 V wiring, so with 8 V it will not work for you. You can cancel a pre-order
+    any time before it ships, from the order page.
+  facts:
+  - the doorbell needs 12 to 24 V doorbell wiring
+  - an 8 V transformer is below that
+  - pre-orders can be cancelled any time before they ship
+  docs:
+  - troubleshoot-kite-outdoor-cameras-doorbell
+  - preorders
+  - product-kdb2
+- id: sit-t050
+  tags:
+  - products
+  - smart-home
+  region: null
+  persona: wants a doorbell with a memory card
+  situation: When does the pre-ordered doorbell arrive and can I use my own SD card in it for recordings?
+  answer: 'It ships for delivery around January 15, 2027. It has no microSD slot: the doorbell stores video in Kite
+    Cloud only.'
+  facts:
+  - delivery around January 15, 2027
+  - stores video in Kite Cloud only; no microSD card
+  docs:
+  - troubleshoot-kite-outdoor-cameras-doorbell
+  - news-kite-doorbell-2k-preorder
+  - product-kdb2
+- id: sit-t051
+  tags:
+  - products
+  - smart-home
+  - multi-hop
+  - numeric
+  region: us
+  persona: has two cameras
+  situation: I have an indoor cam and an outdoor cam and want the cloud history on both. Is it one subscription
+    for everything? What do I pay a month?
+  answer: 'No: one Kite Cloud plan covers one camera, so two cameras need two plans. At $2.99 each that is $5.98
+    a month.'
+  facts:
+  - one plan covers one camera
+  - two cameras need two plans
+  - $2.99 per plan per month, $5.98 total
+  docs:
+  - kite-cloud-billing-and-cancellation
+  - guide-kite-cam-indoor-2k
+- id: sit-t052
+  tags:
+  - products
+  - setup
+  - audio
+  region: null
+  persona: buds acting weird
+  situation: My Kite Buds 2 will not connect to my phone anymore. How do I reset them?
+  answer: Put both earbuds in the case with the lid open, press and hold the button on the back of the case for
+    10 seconds until the light flashes amber three times. Then remove 'Kite Buds' from the phone's Bluetooth list
+    and pair again.
+  facts:
+  - lid stays open, hold the case button 10 seconds
+  - light flashes amber three times
+  - forget the earbuds on the phone and pair again
+  docs:
+  - troubleshoot-kite-buds
+  - guide-kite-buds-2
+- id: sit-t053
+  tags:
+  - products
+  - setup
+  - audio
+  - half-remembered
+  region: null
+  persona: typing quickly
+  situation: how do i reset my kite buds pro 2 i think thats what theyre called, the ones with noise cancelling
+  answer: Those are the Kite Buds 2 Pro. Close the lid for 5 seconds with both earbuds in, open it, then hold the
+    case button for 15 seconds until the light pulses white twice. Then forget them in the phone's Bluetooth list
+    and pair again.
+  facts:
+  - close the lid 5 seconds, then open
+  - hold the case button 15 seconds
+  - light pulses white twice
+  docs:
+  - troubleshoot-kite-buds
+  - guide-kite-buds-2-pro
+- id: sit-t054
+  tags:
+  - products
+  - troubleshooting
+  - audio
+  region: null
+  persona: one ear dead
+  situation: The left earbud won't charge in the case, it just stays dead. I even tried the big ear tips that I
+    like. What should I check?
+  answer: 'Clean the metal contacts on the earbud and in the case with a dry cotton swab, and try the ear tips that
+    came fitted: tips that are too large can stop the earbud from sitting on the charging pins. If it still does
+    not charge, make a warranty claim.'
+  facts:
+  - clean the contacts with a dry cotton swab
+  - oversized ear tips can stop the earbud sitting on the charging pins
+  - warranty claim if it still doesn't charge
+  docs:
+  - troubleshoot-kite-buds
+  - replacement-parts-ear-tips-pucks-straps
+- id: sit-t055
+  tags:
+  - products
+  - troubleshooting
+  - audio
+  region: null
+  persona: worried it's broken
+  situation: The light on my earbud case keeps blinking red when I put the buds in the case.
+  answer: Flashing red means a charging error. Clean the contacts; if it keeps happening, make a warranty claim.
+  facts:
+  - flashing red is a charging error
+  - clean the contacts
+  - make a warranty claim if it continues
+  docs:
+  - troubleshoot-kite-buds
+- id: sit-t056
+  tags:
+  - products
+  - troubleshooting
+  - audio
+  - identifier
+  region: null
+  persona: tech-curious, read diagnostics
+  situation: My Kite Buds 2 Pro diagnostics show AU-110. Music jumps around between my laptop and my phone.
+  answer: AU-110 means two sources played at once (Multipoint). Pause one source, or turn Multipoint off in the
+    Kite app under Connections > Multipoint.
+  facts:
+  - AU-110 means two sources played at the same time
+  - pause one source or turn Multipoint off in the app
+  docs:
+  - troubleshoot-kite-audio-sound
+- id: sit-t057
+  tags:
+  - products
+  - troubleshooting
+  - audio
+  - identifier
+  region: null
+  persona: commuter
+  situation: My earbuds suddenly stopped noise cancelling and the app says AU-160.
+  answer: AU-160 means the battery was too low for noise cancelling, so the device switched it off. Charge the earbuds
+    or headphones.
+  facts:
+  - AU-160 means battery too low for noise cancelling
+  - charge the device
+  docs:
+  - troubleshoot-kite-audio-sound
+- id: sit-t058
+  tags:
+  - products
+  - troubleshooting
+  - audio
+  - identifier
+  region: null
+  persona: uses the cable
+  situation: I plugged my Kite Over-Ear 700 into my laptop with the aux cable and there is no sound, and the diagnostics
+    say AU-140.
+  answer: AU-140 means a wired input was detected but there is no signal. Push the 3.5 mm plug in fully or try the
+    USB-C cable.
+  facts:
+  - AU-140 means wired input with no signal
+  - push the 3.5 mm plug in fully or try the USB-C cable
+  docs:
+  - troubleshoot-kite-audio-sound
+  - guide-kite-over-ear-700
+- id: sit-t059
+  tags:
+  - products
+  - troubleshooting
+  - audio
+  - identifier
+  region: null
+  persona: party host
+  situation: I tried to link my speakers and one of them won't join. The app says AU-150.
+  answer: AU-150 means the speakers run different firmware versions. Update every speaker, then link them again.
+  facts:
+  - AU-150 means the speakers have different firmware versions
+  - update every speaker, then link again
+  docs:
+  - troubleshoot-kite-audio-sound
+  - release-notes-kite-speaker-max-firmware
+- id: sit-t060
+  tags:
+  - products
+  - troubleshooting
+  - audio
+  region: null
+  persona: works from home
+  situation: People on calls can't hear me when I use my Kite Over-Ear 700 with the little jack cable. It works
+    over bluetooth.
+  answer: The 3.5 mm cable carries sound only, with no microphone. For calls use Bluetooth or USB-C audio.
+  facts:
+  - the 3.5 mm cable carries sound only, no microphone
+  - use Bluetooth or USB-C audio for calls
+  docs:
+  - troubleshoot-kite-audio-sound
+  - guide-kite-over-ear-700
+- id: sit-t061
+  tags:
+  - products
+  - setup
+  - audio
+  - half-remembered
+  region: null
+  persona: talks about buttons
+  situation: How do I reset my big Kite headphones? The ones with the two ear cups, the 700.
+  answer: On the Kite Over-Ear 700, hold the power button and the noise cancelling button together for 10 seconds;
+    the light flashes red twice.
+  facts:
+  - hold the power and noise cancelling buttons for 10 seconds
+  - light flashes red twice
+  docs:
+  - guide-kite-over-ear-700
+  - release-notes-kite-over-ear-700-firmware
+- id: sit-t062
+  tags:
+  - products
+  - audio
+  region: null
+  persona: short on time before a trip
+  situation: I only have ten minutes before leaving and my Over-Ear 700 is empty. How long will music last after
+    a ten minute charge?
+  answer: About 5 hours of listening from a 10-minute quick charge.
+  facts:
+  - 10 minutes of charging gives about 5 hours
+  docs:
+  - product-koe7
+  - release-notes-kite-over-ear-700-firmware
+- id: sit-t063
+  tags:
+  - products
+  - lookalike
+  - audio
+  region: null
+  persona: wants noise cancelling on a budget
+  situation: What is the difference between the Kite Over-Ear 300 and the 700? My cousin said one doesn't cancel
+    noise.
+  answer: The Over-Ear 700 adds noise cancelling and connects to two devices at once. The Over-Ear 300 has neither,
+    but its battery lasts longer (40 hours).
+  facts:
+  - Over-Ear 700 has noise cancelling and two-device connection
+  - Over-Ear 300 has neither
+  - Over-Ear 300 battery is 40 hours
+  docs:
+  - product-koe3
+  - product-koe7
+- id: sit-t064
+  tags:
+  - products
+  - lookalike
+  - audio
+  region: null
+  persona: party planner
+  situation: I have a Kite Speaker Max and I want to buy a Kite Speaker Mini so they all play the same song together.
+    Is that possible?
+  answer: No. Party mode links Kite Speaker Max speakers only, so a Speaker Mini cannot join.
+  facts:
+  - Party mode links Kite Speaker Max speakers only
+  - a Kite Speaker Mini cannot join
+  docs:
+  - product-ksx1
+  - bluetooth-pairing-basics
+- id: sit-t065
+  tags:
+  - products
+  - lookalike
+  - half-remembered
+  - audio
+  region: null
+  persona: owns two generations
+  situation: I have the old Mini speaker and I just bought the newer Mini 2. Can I make a stereo pair out of one
+    of each?
+  answer: No. Stereo pairing works only between two speakers of the same model, so two Kite Speaker Mini or two
+    Kite Speaker Mini 2, not one of each.
+  facts:
+  - stereo pairing needs two speakers of the same model
+  - a Kite Speaker Mini and a Mini 2 cannot be paired together
+  docs:
+  - product-ksm2
+  - product-ksm1
+- id: sit-t066
+  tags:
+  - products
+  - numeric
+  - audio
+  region: null
+  persona: pool party
+  situation: My Kite Speaker Max fell into the pool. Is that ok? How deep and for how long can it handle?
+  answer: 'It is IP67: dust tight and it survives being in water up to 1 m deep for 30 minutes.'
+  facts:
+  - IP67 is dust tight
+  - up to 1 m of water for 30 minutes
+  docs:
+  - guide-kite-speaker-max
+  - product-ksx1
+- id: sit-t067
+  tags:
+  - products
+  - setup
+  - wearable
+  region: null
+  persona: new phone owner
+  situation: I'm switching to a new phone. How do I get my Kite Watch S to pair with it?
+  answer: Remove the watch in the Kite app on the old phone first, or reset the watch under Settings > System >
+    Reset. A watch pairs with one phone at a time.
+  facts:
+  - remove the watch in the old phone's Kite app, or reset it under Settings > System > Reset
+  - the watch pairs with one phone at a time
+  docs:
+  - guide-kite-watch-s
+  - troubleshoot-kite-wearables
+  - setup-new-device-kite-app
+- id: sit-t068
+  tags:
+  - products
+  - troubleshooting
+  - wearable
+  - identifier
+  region: null
+  persona: sweaty gym user
+  situation: My Kite Watch S won't charge on its puck. The app log says WR-510.
+  answer: WR-510 means the charging contacts are dirty or not aligned. Wipe the contacts on the watch and the puck
+    with a dry cloth (sweat, sunscreen and dust stop charging) and place it again. After 15 minutes, if no logo
+    appears, hold the side button for 10 seconds.
+  facts:
+  - WR-510 is dirty or misaligned contacts
+  - clean the contacts with a dry cloth
+  - force restart by holding the side button for 10 seconds if nothing appears after 15 minutes
+  docs:
+  - troubleshoot-kite-wearables
+  - guide-kite-watch-s
+- id: sit-t069
+  tags:
+  - products
+  - troubleshooting
+  - wearable
+  - identifier
+  region: null
+  persona: trail runner
+  situation: My Kite Watch S says WR-520 before my run. What's wrong?
+  answer: WR-520 means there is no GPS signal after 60 seconds. Move to a place with a clear view of the sky and
+    wait for the GPS icon to turn solid.
+  facts:
+  - WR-520 is no GPS signal after 60 seconds
+  - go somewhere with a clear view of the sky and wait for the GPS icon
+  docs:
+  - troubleshoot-kite-wearables
+  - release-notes-kite-watch-s-firmware
+- id: sit-t070
+  tags:
+  - products
+  - troubleshooting
+  - wearable
+  - identifier
+  region: null
+  persona: cyclist
+  situation: I'm using the Kite Band 2 and my rides don't record a route. It says WR-521.
+  answer: WR-521 means location permission is off on the phone. The Band 2 uses the phone's GPS, so allow location
+    for the Kite app and keep the phone with you.
+  facts:
+  - WR-521 means location is off on the phone
+  - the Kite Band 2 uses the phone's GPS
+  - allow location for the Kite app and bring the phone
+  docs:
+  - troubleshoot-kite-wearables
+- id: sit-t071
+  tags:
+  - products
+  - lookalike
+  - wearable
+  region: null
+  persona: wants to run without a phone
+  situation: I'd like to go running without my phone and still get the route on a map. Do both the Kite Watch S
+    and Kite Band 2 do that?
+  answer: Only the Kite Watch S, which has built-in GPS. The Kite Band 2 uses your phone's GPS and does not record
+    a route without the phone.
+  facts:
+  - Kite Watch S has built-in GPS
+  - Kite Band 2 uses the phone's GPS and needs the phone for a route
+  docs:
+  - product-kws1
+  - product-kwb2
+  - troubleshoot-kite-wearables
+- id: sit-t072
+  tags:
+  - products
+  - wearable
+  region: null
+  persona: battery worrier
+  situation: The advert says the Kite Watch S lasts 7 days but mine is dead in 3. I keep the always-on display on.
+    And how long if I turn the battery saver on?
+  answer: With the always-on display it lasts about 3 days; 7 days is typical use without it. Battery saver gives
+    about 10 days.
+  facts:
+  - always-on display gives about 3 days
+  - typical use is 7 days
+  - Battery saver gives about 10 days
+  docs:
+  - guide-kite-watch-s
+  - troubleshoot-kite-wearables
+- id: sit-t073
+  tags:
+  - products
+  - troubleshooting
+  - wearable
+  - identifier
+  region: null
+  persona: just swam
+  situation: After swimming my Kite Watch S touch screen won't react and app log says WR-540.
+  answer: WR-540 means water lock is on, which turns off the touch screen. Press and hold the side button until
+    the screen unlocks.
+  facts:
+  - WR-540 means water lock is on
+  - hold the side button to unlock
+  docs:
+  - troubleshoot-kite-wearables
+  - guide-kite-watch-s
+- id: sit-t074
+  tags:
+  - products
+  - accessories
+  - wearable
+  region: us
+  persona: style conscious
+  situation: Can I put a leather strap from another brand on my Kite Watch S? Otherwise how much is an official
+    one?
+  answer: Any 20 mm strap with quick-release pins fits, and third-party straps do not void the warranty. An official
+    quick-release 20 mm strap costs $25.
+  facts:
+  - any 20 mm strap with quick-release pins fits
+  - third-party straps do not void the warranty
+  - official strap is $25
+  docs:
+  - replacement-parts-ear-tips-pucks-straps
+  - guide-kite-watch-s
+- id: sit-t075
+  tags:
+  - products
+  - accessories
+  - wearable
+  region: eu
+  persona: lost the charger
+  situation: I lost the charging disc of my Kite Watch S while travelling. Does Kitebox sell a new one and for how
+    much?
+  answer: Yes, a magnetic charging puck with USB-C cable for the Kite Watch S costs 19 EUR, ordered through chat.
+  facts:
+  - replacement puck costs EUR 19
+  - ordered through chat
+  docs:
+  - replacement-parts-ear-tips-pucks-straps
+- id: sit-t076
+  tags:
+  - products
+  - accessories
+  - half-remembered
+  region: us
+  persona: wants spare tips
+  situation: I lost the large ear tip of my pro buds, can I buy just one tip? And which set would I get?
+  answer: Ear tips are sold as a set for your model, not singly. For the Kite Buds 2 Pro it is the set of 4 sizes
+    (XS, S, M, L) for $6.
+  facts:
+  - ear tips are sold as a set, not singly
+  - Kite Buds 2 Pro set has 4 sizes (XS, S, M, L)
+  - the set costs $6
+  docs:
+  - replacement-parts-ear-tips-pucks-straps
+  - product-kb2p
+- id: sit-t077
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - laptop
+  region: null
+  persona: frozen screen
+  situation: My Kite Book 14 Pro froze completely. Settings > About shows KL14P. How long do I hold the power button
+    to force a restart?
+  answer: 'KL14P is the Kite Book 14 Pro: hold the power button for 10 seconds, then press it once to turn it on.
+    (The Kite Book 14 needs 15 seconds.)'
+  facts:
+  - KL14P is the Kite Book 14 Pro
+  - hold the power button for 10 seconds
+  - then press once to turn on
+  docs:
+  - troubleshoot-kite-laptops-tablets
+  - guide-kite-book-14-pro
+- id: sit-t078
+  tags:
+  - products
+  - troubleshooting
+  - laptop
+  - numeric
+  region: null
+  persona: tablet user
+  situation: My Kite Tab 11 screen is stuck. How long do I hold power to restart it?
+  answer: Hold the power button for 12 seconds, then press it once to turn the tablet on.
+  facts:
+  - hold the power button 12 seconds
+  docs:
+  - troubleshoot-kite-laptops-tablets
+  - guide-kite-tab-11-and-pen
+- id: sit-t079
+  tags:
+  - products
+  - troubleshooting
+  - laptop
+  region: null
+  persona: laptop owner who bought the Pro
+  situation: The light on the side of my Kite Book 14 Pro slowly pulses amber while charging. Is the charger bad?
+  answer: No. A pulsing amber light on the Kite Book 14 Pro means charging has slowed because the laptop is warm.
+  facts:
+  - pulsing amber means charging slowed because the laptop is warm
+  docs:
+  - guide-kite-book-14-pro
+  - release-notes-kite-book-firmware
+- id: sit-t080
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - laptop
+  - multi-hop
+  region: null
+  persona: uses three monitors
+  situation: I connected three monitors to my Kite Book 14 and the third one says nothing and the laptop logs LT-420.
+  answer: LT-420 means an external display was not detected. The Kite Book 14 supports up to two external displays
+    (a dock counts toward the limit); three are possible only on the Kite Book 14 Pro. Also check the cable carries
+    video and the input.
+  facts:
+  - LT-420 means an external display was not detected
+  - the Kite Book 14 supports up to two external displays
+  - the Pro supports up to three
+  docs:
+  - troubleshoot-kite-laptops-tablets
+  - guide-kite-book-14-pro
+- id: sit-t081
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - laptop
+  region: null
+  persona: photographer, drive full
+  situation: My Kite Book keeps showing LT-411. What does it want?
+  answer: LT-411 means storage is nearly full (less than 10% free). Delete files or move them to an external drive
+    such as a Torvik Portable SSD.
+  facts:
+  - LT-411 means less than 10% storage free
+  - delete or move files, for example to a Torvik Portable SSD
+  docs:
+  - troubleshoot-kite-laptops-tablets
+- id: sit-t082
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - laptop
+  region: null
+  persona: tablet owner
+  situation: My Kite Tab 11 charges slowly and Settings > Battery > Charging diagnostics says CH-201. I'm using
+    a 20 watt charger.
+  answer: CH-201 means the charger gives less power than the device needs. For the Kite Tab 11 use a charger of
+    30 W or more; the tablet still charges, only slowly.
+  facts:
+  - CH-201 means the charger gives less power than needed
+  - use a 30 W or larger charger for the Kite Tab 11
+  - it still charges, only more slowly
+  docs:
+  - troubleshoot-charging-and-cables
+  - charger-compatibility
+- id: sit-t083
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - laptop
+  region: null
+  persona: multiple devices on one charger
+  situation: CH-230 appears on my Kite Book when I charge with the Duo along with my phone.
+  answer: CH-230 means the charger shares power with another device. Unplug whatever is in the charger's other port.
+  facts:
+  - CH-230 means the charger shares power with another device
+  - unplug the other port
+  docs:
+  - troubleshoot-charging-and-cables
+  - charger-compatibility
+- id: sit-t084
+  tags:
+  - products
+  - lookalike
+  - half-remembered
+  - accessories
+  region: null
+  persona: bought a smaller tablet
+  situation: I have the small Kite Tab 8 and want the pen like my sister's. Does the Kite Pen work with it?
+  answer: No. The Kite Pen works with the Kite Tab 11 only; the Kite Tab 8 does not support a stylus.
+  facts:
+  - Kite Pen works only with the Kite Tab 11
+  - the Kite Tab 8 does not support a stylus
+  docs:
+  - product-kpen
+  - product-kt8
+- id: sit-t085
+  tags:
+  - products
+  - laptop
+  region: null
+  persona: photo hoarder
+  situation: Can I add a microSD card to the Kite Tab 11 to get more room? Which sizes does it come in?
+  answer: No, the Kite Tab 11 has no memory card slot. It comes with 128 GB or 256 GB of storage only.
+  facts:
+  - no memory card slot
+  - storage is 128 GB or 256 GB only
+  docs:
+  - guide-kite-tab-11-and-pen
+  - product-kt11
+- id: sit-t086
+  tags:
+  - products
+  - numeric
+  - laptop
+  - multi-hop
+  region: null
+  persona: uses a dock
+  situation: I run my Kite Book 14 through the Kite Dock 9-in-1 with just the 65 W Kite Charge 65 Duo. How much
+    power does the laptop get through the dock?
+  answer: 'About 50 W: through the dock a 65 W charger delivers about 50 W (a 100 W charger gives up to 85 W). That
+    is below the 65 W the Kite Book 14 can take.'
+  facts:
+  - a 65 W charger gives about 50 W through the dock
+  - a 100 W charger gives up to 85 W
+  - the Kite Book 14 can take 65 W
+  docs:
+  - guide-kite-dock-9-in-1
+  - guide-kite-book-14
+- id: sit-t087
+  tags:
+  - products
+  - setup
+  - laptop
+  region: null
+  persona: mac user
+  situation: I have a MacBook-style computer and want to use two different screens through the Kite Dock 9-in-1.
+    Does that work?
+  answer: On a Mac only one extended display is available and the second HDMI port mirrors the first. Two separate
+    extended screens work on Windows.
+  facts:
+  - on a Mac the dock gives one extended display
+  - the second HDMI port mirrors it
+  - two extended displays work on Windows
+  docs:
+  - product-kd9
+  - guide-kite-dock-9-in-1
+- id: sit-t088
+  tags:
+  - products
+  - troubleshooting
+  - laptop
+  region: null
+  persona: light on dock
+  situation: The status light on my Kite Dock keeps flashing amber. What is it telling me?
+  answer: Flashing amber means the USB-A ports are drawing too much power. Unplug a device (for example a large
+    external drive).
+  facts:
+  - flashing amber means too much power drawn from the USB-A ports
+  - unplug a device
+  docs:
+  - guide-kite-dock-9-in-1
+- id: sit-t089
+  tags:
+  - products
+  - lookalike
+  - half-remembered
+  - laptop
+  region: null
+  persona: needs a wired internet connection
+  situation: I need a USB-C hub with a network cable socket. I saw the 7-in-1 and the 9-in-1, which has Ethernet?
+  answer: The Kite Dock 9-in-1 has Ethernet (1 Gbps). The Kite Hub 7-in-1 has no Ethernet and just one HDMI port.
+  facts:
+  - Kite Dock 9-in-1 has Ethernet
+  - Kite Hub 7-in-1 has no Ethernet
+  docs:
+  - product-kd9
+  - product-khub7
+- id: sit-t090
+  tags:
+  - products
+  - numeric
+  - monitor
+  region: null
+  persona: gamer on HDMI
+  situation: My Arcwell 27Q is supposed to do 165 Hz but I only get 144 with my HDMI cable. Is the monitor broken?
+  answer: No. Over HDMI 2.0 the 27Q runs at up to 144 Hz at 2560 x 1440; for 165 Hz use DisplayPort 1.4.
+  facts:
+  - HDMI 2.0 gives up to 144 Hz
+  - 165 Hz needs DisplayPort 1.4
+  docs:
+  - troubleshoot-monitors-no-signal-flicker
+  - guide-arcwell-27q-on-screen-menu
+- id: sit-t091
+  tags:
+  - products
+  - lookalike
+  - half-remembered
+  - monitor
+  region: null
+  persona: shopper looking at two screens
+  situation: There are two 27 inch Arcwells at different prices. Is the cheaper 27F also a sharp gaming one like
+    the 27Q?
+  answer: No. The Arcwell 27Q is 2560 x 1440 at 165 Hz; the Arcwell 27F is Full HD (1920 x 1080) at 75 Hz.
+  facts:
+  - 27Q is 2560 x 1440 at 165 Hz
+  - 27F is 1920 x 1080 at 75 Hz
+  docs:
+  - product-arc-27f
+  - product-arc-27q
+- id: sit-t092
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - monitor
+  region: null
+  persona: monitor black
+  situation: My Arcwell monitor shows 'No signal' with code AW-10 though my computer is on.
+  answer: AW-10 means no video on the selected input. Check the power, pick the right input (HDMI 1, HDMI 2 or DisplayPort),
+    reseat the cable at both ends, try another cable or port, and wake the computer.
+  facts:
+  - AW-10 means no video on the selected input
+  - check the input and reseat the cable at both ends
+  - try another cable and port
+  docs:
+  - troubleshoot-monitors-no-signal-flicker
+- id: sit-t093
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - monitor
+  region: null
+  persona: monitor shut a bit
+  situation: My Arcwell went dim and shows AW-20 after a long session with brightness maxed.
+  answer: AW-20 is overheat protection. Clear the vents, don't cover them, and wait 10 minutes.
+  facts:
+  - AW-20 is overheat protection
+  - clear the vents and wait 10 minutes
+  docs:
+  - troubleshoot-monitors-no-signal-flicker
+- id: sit-t094
+  tags:
+  - products
+  - troubleshooting
+  - monitor
+  region: null
+  persona: unsure about the light
+  situation: The light on my Arcwell monitor is orange and nothing shows on screen.
+  answer: 'An amber power light means standby: no signal, or the computer is asleep. Wake the computer and check
+    the cable and input.'
+  facts:
+  - amber power light means standby / no signal or computer asleep
+  docs:
+  - troubleshoot-monitors-no-signal-flicker
+- id: sit-t095
+  tags:
+  - products
+  - monitor
+  - multi-hop
+  - numeric
+  region: null
+  persona: wants one cable to the laptop
+  situation: Will the Arcwell 32U charge my Kite Book 14 Pro through its USB-C port at full speed?
+  answer: Not at full speed. The 32U's USB-C gives up to 90 W, while the Kite Book 14 Pro can take up to 100 W,
+    so it charges slower. (The Kite Book 14 needs only 65 W.)
+  facts:
+  - Arcwell 32U USB-C gives up to 90 W
+  - Kite Book 14 Pro can take up to 100 W
+  - so it charges slower over the monitor
+  docs:
+  - product-arc-32u
+  - product-kl14p
+  - troubleshoot-monitors-no-signal-flicker
+- id: sit-t096
+  tags:
+  - products
+  - firmware
+  - monitor
+  region: null
+  persona: tinkerer
+  situation: How do I update the firmware on my Arcwell 27Q? I don't see a menu entry to install it.
+  answer: Format a USB drive as FAT32 (32 GB or smaller), copy the file from Arcwell to the top folder without renaming,
+    plug it in the service port on the back with the monitor off, then turn it on; the power light flashes white
+    for about 3 minutes. Don't power off until the picture returns.
+  facts:
+  - FAT32 USB drive of 32 GB or less, file in the top folder
+  - plug into the service port at the back and turn the monitor on
+  - flashing white power light, about 3 minutes
+  docs:
+  - release-notes-arcwell-monitor-firmware
+  - troubleshoot-monitors-no-signal-flicker
+- id: sit-t097
+  tags:
+  - products
+  - setup
+  - identifier
+  - network
+  region: null
+  persona: just unboxed a router
+  situation: What address do I type in the browser to get into my Novaro AX3000 settings?
+  answer: Open 192.168.8.1.
+  facts:
+  - the admin page is 192.168.8.1
+  docs:
+  - guide-novaro-ax3000-quick-start
+  - troubleshoot-slow-wifi-and-mesh
+- id: sit-t098
+  tags:
+  - products
+  - troubleshooting
+  - network
+  region: null
+  persona: light reader
+  situation: The status light on my Novaro router is solid red.
+  answer: On the AX3000, a solid red status light means no WAN (no link to the modem). Check the cable between the
+    modem and the blue WAN port and restart the modem. Flashing red would instead mean a hardware error.
+  facts:
+  - solid red means no WAN
+  - check the modem-to-WAN cable and restart the modem
+  docs:
+  - guide-novaro-ax3000-quick-start
+  - troubleshoot-slow-wifi-and-mesh
+- id: sit-t099
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - network
+  region: null
+  persona: home worker
+  situation: Router admin page shows NW-101 under Status.
+  answer: NW-101 means there is no link on the WAN port. Check the cable between the modem and the WAN port and
+    restart the modem.
+  facts:
+  - NW-101 is no link on the WAN port
+  - check the modem cable and restart the modem
+  docs:
+  - troubleshoot-slow-wifi-and-mesh
+- id: sit-t100
+  tags:
+  - products
+  - troubleshooting
+  - network
+  region: null
+  persona: mesh owner
+  situation: One of my mesh units shows a solid amber light in the bedroom.
+  answer: Solid amber means a weak link to the main unit (NW-202). Move the unit about 3 to 5 m closer, halfway
+    between the main unit and the dead zone, and wait a minute.
+  facts:
+  - solid amber means a weak link
+  - move it 3 to 5 m closer / halfway to the main unit
+  docs:
+  - troubleshoot-slow-wifi-and-mesh
+- id: sit-t101
+  tags:
+  - products
+  - numeric
+  - network
+  region: null
+  persona: large house
+  situation: My house is about 400 square metres. Should I get the Novaro mesh 2-pack or 3-pack?
+  answer: 'The 3-pack: it covers up to about 500 m2, while the 2-pack covers about 330 m2.'
+  facts:
+  - 3-pack covers about 500 square meters
+  - 2-pack covers about 330 square meters
+  docs:
+  - product-nv-m3
+  - product-nv-m2
+  - troubleshoot-slow-wifi-and-mesh
+- id: sit-t102
+  tags:
+  - products
+  - lookalike
+  - half-remembered
+  - network
+  region: null
+  persona: unsure which router
+  situation: What's the point of the AX5400 router compared with the AX3000? I thought they were both wifi 6.
+  answer: Both are Wi-Fi 6. The AX5400 is tri-band with up to 5400 Mbps combined, while the AX3000 is dual band
+    with up to 3000 Mbps combined.
+  facts:
+  - AX5400 is tri-band, up to 5400 Mbps
+  - AX3000 is dual band, up to 3000 Mbps
+  docs:
+  - product-nv-ax5400
+  - product-nv-ax3000
+- id: sit-t103
+  tags:
+  - products
+  - setup
+  - multi-hop
+  - network
+  region: null
+  persona: first smart plug, has this router
+  situation: I have a Novaro AX3000 and the Kite Plug setup keeps failing with E03. How do I fix it on this particular
+    router?
+  answer: E03 means your phone is on 5 GHz. On the AX3000 go to Advanced > Wireless and turn off Smart Connect so
+    the 2.4 GHz band gets its own name, connect your phone to it and set the plug up in Kite Home. Turn 5 GHz back
+    on afterwards if you turned it off.
+  facts:
+  - E03 means a 5 GHz network was detected
+  - turn off Smart Connect under Advanced > Wireless for a separate 2.4 GHz name
+  - set up the plug on the 2.4 GHz network
+  docs:
+  - troubleshoot-kite-home
+  - guide-novaro-ax3000-quick-start
+  - wifi-basics-smart-home
+- id: sit-t104
+  tags:
+  - products
+  - firmware
+  - identifier
+  - audio
+  region: null
+  persona: tech-savvy
+  situation: My Kite Buds 2 Pro say firmware 2.3.0 in the app. When I answer a call the sound takes ages to move
+    from laptop to phone. Is it fixed anywhere?
+  answer: 'Yes: 2.4.1 (2026-11-05, the latest) fixes the Multipoint switch delay, which now takes about 1 second
+    instead of up to 4. Update from the Kite app with the case battery above 30%.'
+  facts:
+  - 2.4.1 is the latest version, released 2026-11-05
+  - it fixes the audio switching delay (up to 4 seconds before, about 1 second after)
+  - keep the case battery above 30% while updating
+  docs:
+  - release-notes-kite-buds-2-pro-firmware
+- id: sit-t105
+  tags:
+  - products
+  - firmware
+  - identifier
+  - wearable
+  region: null
+  persona: sleeps 15 minutes at a time
+  situation: My Kite Watch S is on 1.5.0 and my 15 minute nap isn't in the sleep screen. Bug?
+  answer: 'It is a known issue in 1.5.0: naps shorter than 20 minutes are not recorded as sleep. As a workaround,
+    start a workout of type Rest for a short nap.'
+  facts:
+  - naps shorter than 20 minutes are not recorded as sleep (known issue)
+  - 'workaround: start a Rest workout'
+  docs:
+  - release-notes-kite-watch-s-firmware
+- id: sit-t106
+  tags:
+  - products
+  - firmware
+  - identifier
+  - wearable
+  region: null
+  persona: unsure whether to update
+  situation: My Kite Watch S shows 1.4.2. Should I bother with the update? What's the latest and what changed?
+  answer: The latest is 1.5.0 (2026-10-27). It fixes a sleep-tracking problem and starts GPS faster. Updating is
+    free, cannot be reversed and does not change your warranty.
+  facts:
+  - latest version is 1.5.0, released 2026-10-27
+  - it fixes a sleep tracking problem and speeds up GPS
+  - updates cannot be reversed
+  docs:
+  - release-notes-kite-watch-s-firmware
+- id: sit-t107
+  tags:
+  - products
+  - firmware
+  - identifier
+  - smart-home
+  region: null
+  persona: camera owner
+  situation: My Kite Cam Indoor 2K went offline in the app right after updating to 3.4.0.
+  answer: 'Known issue: for up to 2 minutes after an update the camera may show as offline. Wait; if it does not
+    come back, unplug it for 10 seconds.'
+  facts:
+  - offline for up to 2 minutes after an update is a known issue
+  - if it doesn't return, unplug for 10 seconds
+  docs:
+  - release-notes-kite-cam-indoor-2k-firmware
+- id: sit-t108
+  tags:
+  - products
+  - firmware
+  - identifier
+  - laptop
+  region: null
+  persona: wide-screen worker
+  situation: My Kite Book 14 Pro is on firmware 2.1.0 and when I wake it, my third screen takes forever to come
+    back.
+  answer: 'Known issue in 2.1.0: with three external displays the third display may take 10 seconds to appear after
+    waking. Wait, or press Fn + F7.'
+  facts:
+  - third display taking about 10 seconds after waking is a known issue in 2.1.0
+  - wait or press Fn + F7
+  docs:
+  - release-notes-kite-book-firmware
+- id: sit-t109
+  tags:
+  - products
+  - firmware
+  - identifier
+  - laptop
+  region: null
+  persona: tries to install the wrong file
+  situation: My Kite Book 14 Pro is on 2.0.1. Can I install the 1.8.0 update I see on the page?
+  answer: No. The Kite Book 14 and the Kite Book 14 Pro have separate version lines (1.x vs 2.x) and a Pro version
+    never installs on the Kite Book 14 and vice versa. Pro's latest is 2.1.0.
+  facts:
+  - 1.x is the Kite Book 14 line, 2.x the Pro line
+  - the Pro's latest version is 2.1.0
+  docs:
+  - release-notes-kite-book-firmware
+- id: sit-t110
+  tags:
+  - products
+  - firmware
+  - identifier
+  - audio
+  region: null
+  persona: party host
+  situation: Four of my Kite Speaker Max are on 1.3.2 and one is stuck on 1.2.1 and won't join. Why?
+  answer: Speakers in Party mode must run the same firmware version. Update the 1.2.1 speaker (Kite app > Device
+    info > Update, above 30% battery or on a charger) and link again; otherwise AU-150 shows.
+  facts:
+  - all speakers need the same firmware version
+  - update the old speaker in the Kite app
+  docs:
+  - release-notes-kite-speaker-max-firmware
+  - troubleshoot-kite-audio-sound
+- id: sit-t111
+  tags:
+  - products
+  - firmware
+  - identifier
+  - smart-home
+  region: us
+  persona: afraid of plugs overheating
+  situation: Does the plug now turn back on by itself after an overheat? I'm on Kite Plug firmware 1.3.2.
+  answer: No. Since 1.3.2, after an overload makes the plug overheat (E07) it restarts its output only when you
+    switch it on again.
+  facts:
+  - since 1.3.2 the plug does not switch back on by itself after E07
+  - you must switch it on again
+  docs:
+  - release-notes-kite-plug-firmware
+  - troubleshoot-kite-home
+- id: sit-t112
+  tags:
+  - products
+  - firmware
+  - identifier
+  - monitor
+  region: null
+  persona: sees random flicker
+  situation: My Arcwell 27Q says V1.04 in the menu and the screen flickers in game loading screens. Anything I can
+    do?
+  answer: 'Update: V1.05 (with Adaptive sync flicker fixed) and the latest V1.06 fix this. To test meanwhile, turn
+    Adaptive sync off.'
+  facts:
+  - V1.05 fixes the Adaptive sync flicker; latest is V1.06
+  - turn Adaptive sync off to test
+  docs:
+  - release-notes-arcwell-monitor-firmware
+  - troubleshoot-monitors-no-signal-flicker
+- id: sit-t113
+  tags:
+  - products
+  - firmware
+  - identifier
+  - smart-home
+  - multi-hop
+  region: null
+  persona: app out of date
+  situation: My outdoor camera app doesn't show the Detection type setting for People or Vehicles. My Kite Home
+    app is 3.7.0.
+  answer: Detection type needs the camera firmware 1.2.0 or later and Kite Home app 3.8.0 or later. Update the Kite
+    Home app (latest 3.9.2) and the camera firmware (latest 1.2.3).
+  facts:
+  - Detection type needs camera firmware 1.2.0 or later
+  - it also needs Kite Home app 3.8.0 or later
+  docs:
+  - release-notes-kite-cam-outdoor-2k-firmware
+  - release-notes-kite-home-app
+- id: sit-t114
+  tags:
+  - products
+  - firmware
+  - identifier
+  - network
+  region: null
+  persona: update seems stuck
+  situation: My Novaro router update has been at 99% for a while. Should I unplug it?
+  answer: Wait 5 minutes first. If the router does not restart, unplug it for 10 seconds; the status light should
+    turn solid white. (A normal update restarts after about 4 minutes.)
+  facts:
+  - wait 5 minutes at 99%
+  - then unplug for 10 seconds
+  - status light should turn solid white
+  docs:
+  - release-notes-novaro-ax3000-firmware
+- id: sit-t115
+  tags:
+  - products
+  - firmware
+  - identifier
+  region: null
+  persona: can't find the menu
+  situation: People say there's a Diagnostics screen with error codes in the Kite app for my earbuds but I don't
+    see it. My app is version 6.1.0.
+  answer: Device info > Diagnostics (last 10 events with AU- and WR- codes) arrived in Kite app 6.2.0, so update
+    the app from your app store (latest 6.2.1).
+  facts:
+  - Diagnostics was added in app version 6.2.0
+  - update the Kite app (latest 6.2.1)
+  docs:
+  - release-notes-kite-app
+  - troubleshoot-kite-audio-sound
+- id: sit-t116
+  tags:
+  - products
+  - firmware
+  - laptop
+  - multi-hop
+  region: null
+  persona: tried to update on 30% battery
+  situation: The Kite Book update won't start. Battery is at 35% and not plugged in.
+  answer: Laptops and tablets need a charger or battery above 40% to install firmware, so plug in the charger. An
+    update takes about 15 minutes.
+  facts:
+  - laptop firmware needs the charger or battery above 40%
+  - update takes about 15 minutes
+  docs:
+  - release-notes-kite-book-firmware
+  - firmware-updates-general
+- id: sit-t117
+  tags:
+  - products
+  - recall
+  - identifier
+  region: null
+  persona: worried parent
+  situation: The label on the bottom of my white Kite phone charger says DC 2523. Is that one of the dangerous ones?
+  answer: Yes. Kite Charge 30 chargers with a date code from 2519 to 2528 are affected, and DC 2523 means week 23
+    of 2025. Stop using it and ask for a free replacement.
+  facts:
+  - 2523 is inside the affected range 2519 to 2528
+  - stop using the charger and ask for a free replacement
+  docs:
+  - recall-kite-charge-30
+  - news-recall-kite-charge-30
+- id: sit-t118
+  tags:
+  - products
+  - recall
+  - identifier
+  region: null
+  persona: relieved
+  situation: My Kite Charge 30 has DC 2530 printed on it. Do I need to do anything about the recall?
+  answer: No. Only date codes 2519 to 2528 are affected, so 2530 is not.
+  facts:
+  - only date codes 2519 to 2528 are affected
+  - 2530 is outside the range
+  docs:
+  - recall-kite-charge-30
+- id: sit-t119
+  tags:
+  - products
+  - recall
+  - identifier
+  region: null
+  persona: checks edge cases
+  situation: My charger says DC 2528. Is that in or out? And what about 2518?
+  answer: 2528 is affected because the range 2519 to 2528 includes both ends; 2518 is not affected.
+  facts:
+  - 2528 is affected (both ends included)
+  - 2518 is not affected
+  docs:
+  - recall-kite-charge-30
+- id: sit-t120
+  tags:
+  - products
+  - recall
+  region: null
+  persona: can't see well
+  situation: I can't read the tiny label on my white 30 watt Kite charger, it's worn off. Is it safe?
+  answer: 'If you cannot read the label, treat the charger as affected: stop using it and contact us.'
+  facts:
+  - treat a charger with an unreadable label as affected
+  - stop using it and contact us
+  docs:
+  - recall-kite-charge-30
+- id: sit-t121
+  tags:
+  - products
+  - recall
+  region: us
+  persona: got it as a present
+  situation: The charger from the recall was a gift in a bundle so I don't have an order number. Can I still get
+    a replacement?
+  answer: Yes. Without an order number, or for a gift or bundle, a photo of the label showing the date code is enough.
+    Write to recall@kitebox.example, use chat, or go to Orders in your account.
+  facts:
+  - a photo of the date-code label is enough without an order number
+  - contact recall@kitebox.example, chat or the Orders page
+  docs:
+  - recall-kite-charge-30
+  - news-recall-kite-charge-30
+- id: sit-t122
+  tags:
+  - products
+  - recall
+  - identifier
+  region: null
+  persona: waiting for the new one
+  situation: My charger code is DC 2521 and I asked for the free replacement. When does it come and what date code
+    will the new one have?
+  answer: A replacement ships within 3 business days of confirming your date code, free by Standard shipping, with
+    a date code of 2640 or later.
+  facts:
+  - ships within 3 business days of confirming the code
+  - replacement date code is 2640 or later
+  - free by Standard shipping
+  docs:
+  - recall-kite-charge-30
+- id: sit-t123
+  tags:
+  - products
+  - recall
+  region: eu
+  persona: prefers money
+  situation: I'd rather just have my money back than a new Kite Charge 30. Is that allowed?
+  answer: Yes. Write to recall@kitebox.example and ask for a refund; the price you paid is refunded to the original
+    payment method.
+  facts:
+  - a refund is possible instead of a replacement
+  - ask at recall@kitebox.example
+  - refund goes to the original payment method
+  docs:
+  - recall-kite-charge-30
+- id: sit-t124
+  tags:
+  - products
+  - recall
+  - half-remembered
+  region: null
+  persona: owns several chargers
+  situation: I've got the Kite 65 Duo and a MagPad plugged into it, plus a power bank. I heard a Kite charger recall.
+    Do I need to check all of these?
+  answer: No. The recall covers only the Kite Charge 30 (white, one USB-C port) with date codes 2519 to 2528. The
+    Charge 65 Duo, MagPad 15 and Kite Bank power banks are not affected.
+  facts:
+  - only the Kite Charge 30 is recalled
+  - Kite Charge 65 Duo, MagPad 15 and Kite Bank power banks are not affected
+  docs:
+  - recall-kite-charge-30
+  - news-recall-kite-charge-30
+- id: sit-t125
+  tags:
+  - products
+  - recall
+  region: null
+  persona: procrastinator
+  situation: Until when can I still get my Kite Charge 30 swapped for free?
+  answer: The remedy is available until June 30, 2027.
+  facts:
+  - remedy available until June 30, 2027
+  docs:
+  - recall-kite-charge-30
+- id: sit-t126
+  tags:
+  - products
+  - recall
+  - multi-hop
+  region: null
+  persona: emailed by the store
+  situation: I got an email about the Kite Charge 30 from Kitebox. Does that mean mine is definitely a bad one?
+  answer: No. The email goes to everyone who bought a Kite Charge 30 between May 2025 and September 2026, so you
+    still need to check the date code on the charger.
+  facts:
+  - the email goes to everyone who bought the charger
+  - you still need to check the date code
+  docs:
+  - recall-kite-charge-30
+  - news-kite-charge-30-email-reminder
+- id: sit-t127
+  tags:
+  - products
+  - recall
+  - multi-hop
+  region: null
+  persona: wants to use the old charger meanwhile
+  situation: My Kite Charge 30 has DC 2524. While I wait for the replacement, can I keep using it overnight for
+    my phone? And will contacting you hurt my warranty?
+  answer: 'No: stop using it and unplug it; don''t charge overnight or leave it unattended. Any other Kite charger
+    works. Contacting us about the recall does not reduce your warranty.'
+  facts:
+  - stop using it and do not charge overnight or leave it unattended
+  - any other Kite charger works
+  - contacting about the recall does not reduce the warranty
+  docs:
+  - recall-kite-charge-30
+  - charger-compatibility
+- id: sit-t128
+  tags:
+  - products
+  - troubleshooting
+  - keyboard
+  region: null
+  persona: has the receiver
+  situation: My Kite Keys won't connect to the third computer. I use all three slots. How do I pair it again?
+  answer: Press F1, F2 or F3 for the slot, then hold Fn + that key for 3 seconds until the light above it flashes
+    white and pair again (remove 'Kite Keys' from the computer's Bluetooth list first). The USB receiver uses slot
+    F3.
+  facts:
+  - hold Fn + F1/F2/F3 for 3 seconds to pair a slot
+  - light above the key flashes white
+  - the receiver uses slot F3
+  docs:
+  - troubleshoot-keyboards-and-mice
+  - guide-kite-keys-and-mouse
+- id: sit-t129
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - storage
+  region: null
+  persona: photographer
+  situation: I tried my 512 GB memory card in a Kite camera and the notice I got says ST-621.
+  answer: ST-621 means the card is larger than 256 GB. Use a card of up to 256 GB in Kite cameras.
+  facts:
+  - ST-621 means a card above 256 GB
+  - Kite cameras take cards up to 256 GB
+  docs:
+  - troubleshoot-storage-ssd-microsd
+- id: sit-t130
+  tags:
+  - products
+  - troubleshooting
+  - identifier
+  - storage
+  region: null
+  persona: careful
+  situation: My Torvik SSD says ST-611 and wants to format it, but my holiday photos are on it.
+  answer: 'Do not format it: formatting erases everything. ST-611 means the drive needs formatting; try it on another
+    computer first and back up the files if it is readable.'
+  facts:
+  - ST-611 means the drive needs formatting
+  - do not format a drive that has files
+  - try another computer first
+  docs:
+  - troubleshoot-storage-ssd-microsd
+- id: sit-t131
+  tags:
+  - products
+  - troubleshooting
+  - storage
+  region: null
+  persona: drive keeps dropping out
+  situation: My portable SSD keeps disconnecting and reconnecting while I copy. It's on a cheap USB hub.
+  answer: Connect the drive directly to the computer with the short 0.3 m cable from the box, plug in the laptop's
+    charger and turn off USB power saving. A hub without its own power can cut it (ST-602).
+  facts:
+  - use the 0.3 m cable from the box and connect directly (no hub)
+  - plug in the laptop charger and turn off USB power saving
+  docs:
+  - troubleshoot-storage-ssd-microsd
+- id: sit-t132
+  tags:
+  - products
+  - box
+  - multi-hop
+  region: us
+  persona: gift buyer
+  situation: I want to give the Kite Buds Sport as a present but the person might have sweaty runs. Can they wear
+    them in the rain, and what if they don't like them after opening?
+  answer: The Kite Buds Sport are IPX5 (sweat and rain). In the US earbuds can only be returned unopened with the
+    factory seal intact, unless they are defective.
+  facts:
+  - Kite Buds Sport are IPX5 (sweat and rain)
+  - in the US earbuds can only be returned unopened unless defective
+  docs:
+  - product-kbs
+  - returns-us
+- id: sit-t133
+  tags:
+  - products
+  - box
+  - multi-hop
+  - numeric
+  region: null
+  persona: warranty comparer
+  situation: I use my Kite Bank 20K Pro every day. For how long is it under warranty compared with the plain 20K?
+    And what happens when capacity drops?
+  answer: The 20K Pro has a 2-year warranty and the Kite Bank 20K has 1 year. The battery is covered if its capacity
+    falls below 70% within the warranty.
+  facts:
+  - '20K Pro: 2 years; 20K: 1 year'
+  - capacity below 70% within warranty is covered
+  docs:
+  - troubleshoot-kite-power-banks
+  - warranty-kite
+- id: sit-t134
+  tags:
+  - products
+  - multi-hop
+  - accessories
+  region: us
+  persona: camera accessory shopper
+  situation: My cable frayed at the end after 8 months. It's a Kite one. Is that a warranty thing?
+  answer: 'No: frayed or bent connectors from use are normal wear and not covered, even within the 1-year warranty.
+    Stop using a cable with exposed wires. A cable that stopped working without damage can be claimed.'
+  facts:
+  - frayed or bent connectors from use are normal wear
+  - not covered by the warranty for accessories
+  docs:
+  - warranty-accessories
+  - troubleshoot-charging-and-cables

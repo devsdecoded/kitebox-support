@@ -1,0 +1,533 @@
+# Customer-phrased multi-turn conversations (step 3). Same format as conversations.yaml.
+
+- id: conv-p001
+  region: eu
+  turns:
+    - {role: user, content: "how much does it cost to send something back if i just changed my mind?"}
+    - {role: assistant, content: "In the US a change-of-mind return has a $6.95 return shipping fee, deducted from your refund. It is free if the item is defective, damaged or not what you ordered, and Plus members never pay it."}
+    - {role: user, content: "ok and what if i lived in spain, same thing?"}
+  a: "In the EU you pay the direct cost of sending the item back, and the prepaid return label costs EUR 4.95, deducted from your refund. It is free for defective, damaged or wrong items, and Plus members never pay for labels."
+  facts: ["EU prepaid return label EUR 4.95 deducted from the refund", "free if defective, damaged or wrong", "Plus members never pay"]
+  ev:
+    - [returns-eu, "We offer a prepaid return label for €4.95, which we deduct from your refund."]
+    - [returns-eu, "Return shipping is free if the item is defective, damaged in transit or not what you ordered."]
+    - [returns-eu, "Kitebox Plus members never pay for return labels."]
+
+- id: conv-p002
+  region: eu
+  turns:
+    - {role: user, content: "hi, from what order total is the normal delivery free?"}
+    - {role: assistant, content: "In the US, Standard shipping is free on orders of $35 or more (calculated on the product total after discounts, before tax). Below that it costs $4.99."}
+    - {role: user, content: "thanks. and for my mum in France, is it the same amount?"}
+  a: "In the EU, Standard shipping is free from EUR 40, otherwise it costs EUR 4.95. Delivery takes 2 to 5 business days after the order ships."
+  facts: ["EU Standard free from EUR 40", "otherwise EUR 4.95", "2 to 5 business days"]
+  ev:
+    - [shipping-eu, "Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95"]
+
+- id: conv-p003
+  region: eu
+  turns:
+    - {role: user, content: "How does paying in installments work for an order?"}
+    - {role: assistant, content: "In the US you can use SplitPay: 4 payments, one every 2 weeks, for orders between $50 and $1,500. The first payment is taken when the order ships."}
+    - {role: user, content: "Ok. Does it work the same way in Germany?"}
+  a: "Almost. In the EU SplitPay is 3 monthly payments for orders between EUR 50 and EUR 1,500, and the first payment is also taken when the order ships."
+  facts: ["EU SplitPay: 3 monthly payments", "EUR 50 to EUR 1,500", "first payment when the order ships"]
+  ev:
+    - [payment-methods, "In the US you pay in 4 payments, every 2 weeks; in the EU you pay in 3 monthly payments."]
+    - [payment-methods, "SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU."]
+    - [payment-methods, "The first payment is taken when the order ships."]
+
+- id: conv-p004
+  region: eu
+  turns:
+    - {role: user, content: "does a gift card expire?"}
+    - {role: assistant, content: "US Kitebox gift cards never expire and have no fees."}
+    - {role: user, content: "Sorry, I should have said, I actually bought the card on the Irish version of the site for my cousin. Does that change anything?"}
+  a: "EU gift cards are valid for 5 years from the date of purchase, and they work only on the EU website."
+  facts: ["EU gift cards valid 5 years from purchase", "EU gift cards work only on the EU store"]
+  ev:
+    - [gift-cards, "Kitebox gift cards are valid for 5 years from the date of purchase."]
+    - [gift-cards, "US gift cards only work on the US store, and EU gift cards only work on the EU store."]
+
+- id: conv-p005
+  region: eu
+  turns:
+    - {role: user, content: "can I return earbuds I already opened?"}
+    - {role: assistant, content: "In the US, earbuds and in-ear headphones can only be returned unopened with the factory seal intact, unless they are defective."}
+    - {role: user, content: "ok thanks. My sister lives in Italy, what would apply to her?"}
+  a: "In the EU earbuds can be returned even if opened, within the 14-day withdrawal period or the 30-day Kitebox policy (60 days for Plus members)."
+  facts: ["EU: opened earbuds can be returned", "within the withdrawal period or the 30-day policy", "60 days for Plus"]
+  ev:
+    - [returns-eu, "In the EU you can return earbuds and in-ear headphones even if you have opened them, within the withdrawal period or the 30-day policy."]
+    - [returns-eu, "You can use your legal right of withdrawal, which gives you 14 days, or the longer Kitebox 30-day return policy."]
+    - [returns-eu, "On top of the legal right, EU customers can return most items within 30 days of delivery, and Kitebox Plus members within 60 days."]
+
+- id: conv-p006
+  region: eu
+  turns:
+    - {role: user, content: "Is a fee taken if I return a laptop that's already opened?"}
+    - {role: assistant, content: "In the US, a 15% fee applies to opened laptops and tablets that are not defective, and they must come back within 15 days of delivery. Unopened ones follow the normal 30-day window with no fee."}
+    - {role: user, content: "Is it the same in the Netherlands?"}
+  a: "No. The 15% fee is a US policy and is never charged in the EU. For an opened laptop the store window is 15 days, and in the first 14 days your legal right of withdrawal applies in full."
+  facts: ["no restocking fee in the EU", "opened laptops: 15 days under the store policy", "14-day legal withdrawal applies in full"]
+  ev:
+    - [returns-eu, "The 15% restocking fee is a United States policy and is never charged to EU customers."]
+    - [returns-eu, "Opened laptops and tablets can be returned within 15 days of delivery under the store policy."]
+    - [returns-eu, "Within the first 14 days, your right of withdrawal always applies in full."]
+
+- id: conv-p007
+  region: eu
+  turns:
+    - {role: user, content: "How much is the fast delivery and how quick is it?"}
+    - {role: assistant, content: "In the US, Express costs $12.99 and takes 1 to 3 business days after shipping. It is free for Plus members."}
+    - {role: user, content: "and what would that be for a friend in Belgium?"}
+  a: "In the EU, Express costs EUR 11.95 and takes 1 to 2 business days after shipping. It is free for Plus members, and not available for islands and remote areas."
+  facts: ["EU Express EUR 11.95", "1 to 2 business days", "free for Plus", "not available to islands"]
+  ev:
+    - [shipping-eu, "Express | 1 to 2 business days | €11.95, free for Kitebox Plus members"]
+    - [shipping-eu, "Deliveries to islands, such as the Greek islands, the Canary Islands, Madeira and the Azores, can take 2 to 6 extra business days. Express is not available for these addresses."]
+
+- id: conv-p008
+  region: null
+  turns:
+    - {role: user, content: "oh no lost one earbud of my kite buds 2. how much for a single replacement?"}
+    - {role: assistant, content: "A single Kite Buds 2 earbud costs $39 / EUR 39, and the charging case costs $49 / EUR 49. You order through chat and need the serial number of the part you still have."}
+    - {role: user, content: "and what about the Pro one?"}
+  a: "For the Kite Buds 2 Pro a single earbud costs $59 / EUR 59, and the charging case costs $69 / EUR 69."
+  facts: ["Kite Buds 2 Pro earbud $59 / EUR 59", "Kite Buds 2 Pro case $69 / EUR 69"]
+  ev:
+    - [warranty-kite, "Kite Buds 2 Pro | $59 / €59 | $69 / €69"]
+    - [warranty-kite, "Order replacements through chat. You will need the serial number of the part you still have."]
+
+- id: conv-p009
+  region: null
+  turns:
+    - {role: user, content: "How long is the guarantee on the Kite Buds 2?"}
+    - {role: assistant, content: "Kite Buds 2 have the standard Kite warranty of 1 year from the delivery date."}
+    - {role: user, content: "And the Pro version?"}
+    - {role: assistant, content: "Kite products with Pro in the name, like the Kite Buds 2 Pro, have a 2-year warranty."}
+    - {role: user, content: "so if I lose one of those earbuds, is that covered, and what would a new one cost?"}
+  a: "No. The warranty does not cover lost or stolen parts. A replacement Kite Buds 2 Pro earbud costs $59 / EUR 59 (the case $69 / EUR 69), ordered through chat with the serial number of the part you still have."
+  facts: ["lost parts are not covered by the warranty", "Kite Buds 2 Pro earbud $59 / EUR 59", "order through chat with the serial number"]
+  ev:
+    - [warranty-kite, "Lost or stolen products, including a single lost earbud or a lost charging case."]
+    - [warranty-kite, "The warranty does not cover lost parts, but you can buy a replacement:"]
+    - [warranty-kite, "Kite Buds 2 Pro | $59 / €59 | $69 / €69"]
+    - [warranty-kite, "Order replacements through chat. You will need the serial number of the part you still have."]
+
+- id: conv-p010
+  region: null
+  turns:
+    - {role: user, content: "how do I force restart a frozen Kite Book 14?"}
+    - {role: assistant, content: "Hold the power button for 15 seconds on the Kite Book 14."}
+    - {role: user, content: "is the Pro one the same?"}
+  a: "Almost. On the Kite Book 14 Pro, hold the power button for 10 seconds (15 seconds on the Kite Book 14)."
+  facts: ["Kite Book 14 Pro: 10 seconds", "Kite Book 14: 15 seconds"]
+  ev:
+    - [troubleshoot-kite-laptops-tablets, "Kite Book 14 | 15 seconds | Kite Book 14 Pro | 10 seconds"]
+    - [guide-kite-book-14-pro, "Hold the power button for 10 seconds to force a restart, then press it once to turn the laptop on."]
+
+- id: conv-p011
+  region: null
+  turns:
+    - {role: user, content: "how many devices can the Kite Buds 2 remember?"}
+    - {role: assistant, content: "Kite Buds 2 remember 4 devices."}
+    - {role: user, content: "and the over-ear headphones?"}
+  a: "The Kite Over-Ear 700 remember 8 devices."
+  facts: ["Kite Over-Ear 700 remembers 8 devices"]
+  ev:
+    - [guide-kite-over-ear-700, "The headphones remember up to 8 devices, but connect to two at the same time."]
+
+- id: conv-p012
+  region: us
+  turns:
+    - {role: user, content: "Can the Kite Bank 20K power bank be sent with the fast delivery?"}
+    - {role: assistant, content: "Yes. The Kite Bank 20K holds 74 Wh, which is below 100 Wh, so it can ship by any method including Express and Next Day."}
+    - {role: user, content: "And the 30K one?"}
+  a: "No. The Kite Bank 30K holds 111 Wh, above 100 Wh, so it ships by ground (Standard shipping) only."
+  facts: ["Kite Bank 30K holds 111 Wh", "batteries over 100 Wh ship Standard (ground) only"]
+  ev:
+    - [power-banks-guide, "The Kite Bank 30K holds 111 Wh, above the 100 Wh level at which many airlines ask you to get approval before you carry a power bank."]
+    - [battery-shipping, "More than 100 Wh, up to 160 Wh | Ground or road only, by Standard shipping"]
+
+- id: conv-p013
+  region: null
+  turns:
+    - {role: user, content: "how long does the Kite Buds 2 case take to charge?"}
+    - {role: assistant, content: "The Kite Buds 2 case charges in about 2 hours with a USB-C cable. It does not charge wirelessly."}
+    - {role: user, content: "ok and the Pro case if I put it on a wireless charging pad?"}
+  a: "The Kite Buds 2 Pro case takes about 3.5 hours on a wireless charger (about 2 hours over USB-C)."
+  facts: ["Kite Buds 2 Pro case wireless charging takes about 3.5 hours", "USB-C takes about 2 hours"]
+  ev:
+    - [guide-kite-buds-2-pro, "Case on a wireless charger, from empty | About 3.5 hours"]
+    - [guide-kite-buds-2-pro, "Case with the USB-C cable, from empty | About 2 hours"]
+
+- id: conv-p014
+  region: null
+  turns:
+    - {role: user, content: "How long does a Kite Bank 20K take to recharge from empty?"}
+    - {role: assistant, content: "About 3 hours with a charger that gives the full input power."}
+    - {role: user, content: "and the 20K Pro?"}
+  a: "The Kite Bank 20K Pro recharges in about 2 hours with a charger of 65 W or more."
+  facts: ["Kite Bank 20K Pro recharges in about 2 hours", "needs a charger of 65 W or more"]
+  ev:
+    - [guide-kite-bank-20k-pro, "The power bank recharges at up to 65 W, so an empty Kite Bank 20K Pro is full in about 2 hours with a charger of 65 W or more."]
+    - [guide-kite-bank-20k-pro, "To recharge the power bank at the full 65 W you need a charger of 65 W or more, such as the Kite Charge 65 Duo"]
+
+- id: conv-p015
+  region: us
+  turns:
+    - {role: user, content: "How long do I have to return a Kite Speaker Max?"}
+    - {role: assistant, content: "Within 30 days of the delivery date (the day the carrier marks it delivered)."}
+    - {role: user, content: "And if I have the paid membership?"}
+    - {role: assistant, content: "Kitebox Plus members get 60 days instead of 30, plus free return shipping for change-of-mind returns."}
+    - {role: user, content: "does the same apply to the laptop I'm also buying?"}
+  a: "Not for an opened laptop. Opened laptops and tablets can be returned within 15 days of delivery, and Plus does not extend that window. An unopened laptop follows the normal window (30 days, 60 for Plus)."
+  facts: ["opened laptops: 15 days, Plus does not extend it", "unopened laptops follow the normal window", "60 days for Plus members for unopened items"]
+  ev:
+    - [returns-us, "Opened laptops and tablets can be returned within 15 days of delivery."]
+    - [returns-us, "Unopened laptops and tablets follow the normal 30-day window with no fee. Kitebox Plus does not extend the 15-day window."]
+    - [kitebox-plus, "60-day returns instead of 30 days (opened laptops and tablets keep their 15-day window)"]
+
+- id: conv-p016
+  region: us
+  turns:
+    - {role: user, content: "how long till a refund shows up if I paid with a credit card?"}
+    - {role: assistant, content: "After the refund is issued, 5 to 10 business days, depending on your bank. Inspection of the return takes 3 to 5 business days before that."}
+    - {role: user, content: "and if I paid with PayPal?"}
+    - {role: assistant, content: "PayPal, Apple Pay and Google Pay refunds show up in 3 to 5 business days."}
+    - {role: user, content: "ok. And the part of the order that I paid with a gift card?"}
+  a: "That part is refunded immediately as a new gift card, which you receive by email right away."
+  facts: ["gift card amount is refunded immediately as a new gift card", "delivered by email"]
+  ev:
+    - [gift-cards, "If you return an item you paid for with a gift card, we refund that amount to a new gift card, which you receive by email right away."]
+    - [refunds, "Kitebox gift card | Immediately, as a new gift card"]
+
+- id: conv-p017
+  region: us
+  turns:
+    - {role: user, content: "I placed an order 30 minutes ago, can I still cancel it?"}
+    - {role: assistant, content: "Yes. You can cancel until the order is Packed, which is about 1 hour after you order. Open the order and select Cancel order."}
+    - {role: user, content: "Thanks. Could I change the address instead?"}
+    - {role: assistant, content: "Yes, but only before the order is Packed, and only to an address in the same country. Contact us through chat with your order number and the new address."}
+    - {role: user, content: "Actually the gift is going to my brother in Canada, so would that work?"}
+  a: "We cannot do that. The address can only change to another address in the same country, and Kitebox only delivers to the United States and the EU, so Canada is not possible. You can cancel the order while it is not Packed and ship to a US address instead."
+  facts: ["address can only be changed within the same country", "Kitebox delivers only to the US and EU", "Canada is not a delivery destination"]
+  ev:
+    - [cancel-or-change-order, "We can change the address only before the order is Packed, and only to an address in the same country."]
+    - [international-orders, "We deliver only to the United States and the EU."]
+    - [international-orders, "Other countries, including the United Kingdom, Switzerland, Norway, Canada and Mexico, are not on the list."]
+
+- id: conv-p018
+  region: us
+  turns:
+    - {role: user, content: "What does the paid membership cost?"}
+    - {role: assistant, content: "Kitebox Plus is $59 per year or $6.99 per month in the US."}
+    - {role: user, content: "Is there a free trial?"}
+    - {role: assistant, content: "Yes, new members can try Plus free for 30 days, once per account, and we email a reminder 3 days before the trial ends."}
+    - {role: user, content: "Does it include free Next Day delivery too?"}
+  a: "No. Plus includes free Express shipping. Next Day costs $24.99 for everyone."
+  facts: ["Plus includes free Express shipping", "Next Day costs $24.99 for everyone"]
+  ev:
+    - [kitebox-plus, "Plus includes free Express shipping. Next Day delivery costs $24.99 for everyone."]
+
+- id: conv-p019
+  region: us
+  turns:
+    - {role: user, content: "The speaker I got 10 days ago has dropped in price. Do I get the difference?"}
+    - {role: assistant, content: "Yes, if the Kitebox price dropped within 14 days of delivery we refund the difference. Ask through chat or with Request price adjustment on the order page. You get one adjustment per item."}
+    - {role: user, content: "What if the lower price was a Flash Deal?"}
+    - {role: assistant, content: "Then no. Flash Deals are not eligible for price adjustments."}
+    - {role: user, content: "And would you match a cheaper price in another store?"}
+  a: "In the US only, we match the price of an identical new item sold and shipped by a major authorized retailer's own website, at the time you buy or within 14 days of delivery. Marketplace sellers are not matched, and price matching is paused during the Holiday Event, November 26 to December 1, 2026."
+  facts: ["price match is US only", "identical new item from a major authorized retailer's own website", "not marketplace sellers", "paused November 26 to December 1, 2026"]
+  ev:
+    - [price-adjustment-and-match, "We match the price of an identical, new item sold and shipped by a major authorized retailer's own website, at the time you buy or within 14 days of delivery."]
+    - [price-adjustment-and-match, "prices during our Holiday Event, November 26 to December 1, 2026"]
+    - [price-adjustment-and-match, "marketplace sellers on a retailer's site (items sold by a third party, not the retailer itself)"]
+    - [price-adjustment-and-match, "Price match is not available in the EU."]
+
+- id: conv-p020
+  region: us
+  turns:
+    - {role: user, content: "What does the student discount give?"}
+    - {role: assistant, content: "10% off Kite-brand products. You verify with a school email or student ID, and verification lasts 12 months."}
+    - {role: user, content: "does it work on the Arcwell monitor?"}
+    - {role: assistant, content: "No. The discount applies to Kite-brand products only, not to other brands such as Arcwell."}
+    - {role: user, content: "What about a Kite Book, can I add a promo code to that order too?"}
+  a: "No. The student discount cannot be combined with promo codes or Flash Deals. It can be combined with Kitebox Rewards."
+  facts: ["student discount cannot be combined with promo codes", "can be combined with Rewards"]
+  ev:
+    - [student-discount, "The student discount cannot be combined with promo codes or Flash Deals. It can be combined with Kitebox Rewards."]
+
+- id: conv-p021
+  region: us
+  turns:
+    - {role: user, content: "What is Kitebox Care and when do I have to buy it?"}
+    - {role: assistant, content: "An optional protection plan (2 or 3 years) for products bought in the US. It covers accidental damage, mechanical and electrical failures after the manufacturer's warranty, and battery replacement. You must buy it within 30 days of buying the product."}
+    - {role: user, content: "What's the deductible on a 349 dollar tablet?"}
+    - {role: assistant, content: "A $200 to $999.99 product has a $49 deductible per accidental damage claim."}
+    - {role: user, content: "And for 79 dollar earbuds?"}
+  a: "Products under $200 have a $19 deductible per accidental damage claim (up to 2 such claims in any 12 months)."
+  facts: ["under $200: $19 deductible", "up to 2 accidental damage claims in 12 months"]
+  ev:
+    - [kitebox-care, "Under $200 | $19 | $200 to $999.99 | $49"]
+    - [kitebox-care, "You can make up to 2 accidental damage claims in any 12 months."]
+
+- id: conv-p022
+  region: eu
+  turns:
+    - {role: user, content: "how long is the warranty on the Kite Cam Outdoor 2K?"}
+    - {role: assistant, content: "A Kite product has a 1-year Kite warranty from the delivery date; the Kite Cam Outdoor 2K is not a Pro model."}
+    - {role: user, content: "do I get anything extra since I live in the EU?"}
+  a: "Yes. In the EU every product also has the 2-year legal guarantee, which is separate from the Kite warranty. A defect that shows up within the first year is presumed to have been there at delivery. You can use whichever gives you more."
+  facts: ["EU legal guarantee lasts 2 years", "defects within 1 year presumed to exist at delivery", "separate from the Kite warranty"]
+  ev:
+    - [eu-legal-guarantee, "The legal guarantee lasts 2 years for every product and covers any defect that existed at delivery."]
+    - [eu-legal-guarantee, "If a defect shows up within 1 year of delivery, the law presumes it was already there at delivery"]
+    - [eu-legal-guarantee, "It is free, it is set by EU law, and it is separate from any commercial warranty, such as the Kite warranty or a manufacturer's warranty."]
+
+- id: conv-p023
+  region: us
+  turns:
+    - {role: user, content: "tracking says delivered but I have no parcel"}
+    - {role: assistant, content: "Wait 48 hours after the delivered scan and check around your home, with neighbors and in the carrier's delivery photo. If it still has not turned up, contact us."}
+    - {role: user, content: "ok I waited and it's still not here. Until when can I report it?"}
+    - {role: assistant, content: "Contact us within 14 days of the delivery date. We open an investigation with the carrier, which takes up to 5 business days."}
+    - {role: user, content: "and what happens if the carrier can't find it?"}
+  a: "We send a replacement or refund you, whichever you prefer."
+  facts: ["if the carrier cannot find the package, replacement or refund", "customer chooses"]
+  ev:
+    - [delivery-problems, "If the carrier cannot find the package, we send a replacement or refund you, whichever you prefer."]
+
+- id: conv-p024
+  region: us
+  turns:
+    - {role: user, content: "The box and the speaker arrived damaged. What do I do?"}
+    - {role: assistant, content: "Report it within 48 hours of delivery: open the order, select Report a problem, and add photos of the damage, the outer box and the shipping label. Keep the packaging."}
+    - {role: user, content: "Thanks. Also a wrong item arrived in a different order, what about that?"}
+    - {role: assistant, content: "Tell us within 30 days of delivery. We send a prepaid label and ship the right item as soon as the carrier scans the return."}
+    - {role: user, content: "Do I pay anything for sending these back?"}
+  a: "No. In every damaged, defective or wrong-item case return shipping is free and no restocking fee is charged."
+  facts: ["return shipping is free for damaged, defective or wrong items", "no restocking fee in these cases"]
+  ev:
+    - [damaged-or-wrong-item, "In every case below, return shipping is free and you are never charged a restocking fee."]
+
+- id: conv-p025
+  region: us
+  turns:
+    - {role: user, content: "Which chargers are part of the recall?"}
+    - {role: assistant, content: "The Kite Charge 30 (white, one USB-C port) with a date code from 2519 to 2528, printed as DC on the underside label. They were sold from May 2025 to September 2026."}
+    - {role: user, content: "Mine shows 2603."}
+    - {role: assistant, content: "A date code of 2603 is outside 2519 to 2528, so that charger is not affected."}
+    - {role: user, content: "What about my Kite Charge 65 Duo?"}
+  a: "The Kite Charge 65 Duo is not affected by the recall, which covers only the Kite Charge 30 with date codes 2519 to 2528."
+  facts: ["recall is only for Kite Charge 30", "Kite Charge 65 Duo is not affected"]
+  ev:
+    - [recall-kite-charge-30, "Kite Charge 30, the white 30 W charger with one USB-C port."]
+    - [recall-kite-charge-30, "Kite Charge 65 Duo, Kite Charge 100 Quad, Kite MagPad 15, Kite Bank power banks, Kite cables, and Kite Charge 30 chargers with a date code outside 2519 to 2528."]
+    - [recall-kite-charge-30, "Date codes: chargers with a date code from 2519 to 2528 (both numbers included)."]
+
+- id: conv-p026
+  region: us
+  turns:
+    - {role: user, content: "How long does the password reset link work?"}
+    - {role: assistant, content: "The reset link works for 60 minutes and can be used once. If it expires, request a new one."}
+    - {role: user, content: "I also typed the wrong password 5 times and now I'm locked out"}
+    - {role: assistant, content: "After 5 failed sign-in attempts the account is locked for 30 minutes. You can wait, or reset your password to unlock it straight away."}
+    - {role: user, content: "thanks. How can I make my account safer afterwards?"}
+  a: "Turn on two-step verification under Account > Security. An authenticator app is recommended, and text messages also work."
+  facts: ["two-step verification under Account > Security", "authenticator app recommended", "text messages also possible"]
+  ev:
+    - [account-and-security, "Turn on two-step verification under Account > Security."]
+    - [account-and-security, "You can use an authenticator app or text messages. We recommend an authenticator app."]
+
+- id: conv-p027
+  region: us
+  turns:
+    - {role: user, content: "When is my card charged for a pre-order?"}
+    - {role: assistant, content: "We authorize the payment when you pre-order and charge it when the item ships."}
+    - {role: user, content: "And what happens if the price drops before it ships?"}
+    - {role: assistant, content: "With the Pre-order Price Guarantee you pay the lower price. It is applied automatically."}
+    - {role: user, content: "Can I cancel it?"}
+  a: "Yes, at any time before it ships, from the order page."
+  facts: ["pre-orders can be cancelled any time before they ship", "from the order page"]
+  ev:
+    - [preorders, "You can cancel a pre-order at any time before it ships, from the order page."]
+
+- id: conv-p028
+  region: us
+  turns:
+    - {role: user, content: "how many gift cards can I use to pay for one order?"}
+    - {role: assistant, content: "Up to 5 gift cards plus one card or wallet. Gift cards are applied first and the remainder goes to the card or wallet."}
+    - {role: user, content: "Can the rest go on installments?"}
+    - {role: assistant, content: "No. SplitPay cannot be used in the same order as a gift card."}
+    - {role: user, content: "And can I still add a coupon to that order?"}
+  a: "Yes. A gift card is a payment method, not a discount, so one promo code per order still works."
+  facts: ["gift cards and a promo code can be used together", "one promo code per order"]
+  ev:
+    - [split-payments-and-gift-cards, "Gift cards are a payment method, not a discount, so one promo code per order still works."]
+    - [promo-codes, "One promo code per order. Codes cannot be combined with each other."]
+
+- id: conv-p029
+  region: us
+  turns:
+    - {role: user, content: "How does the trade-in work?"}
+    - {role: assistant, content: "Get a quote on the Trade-in page (valid 30 days), ship the device within 14 days with the free label, and we inspect it within 5 business days of receiving it."}
+    - {role: user, content: "So will I get cash?"}
+    - {role: assistant, content: "No. We pay trade-in credit as a Kitebox gift card within 2 business days of the inspection."}
+    - {role: user, content: "What if I forgot to mention a cracked screen?"}
+  a: "We send a revised quote. You can accept it, or decline it and we send the device back free of charge."
+  facts: ["different condition leads to a revised quote", "decline and the device is returned free of charge"]
+  ev:
+    - [trade-in, "If the device's condition is different from what you told us, for example a cracked screen you did not mention, we send you a revised quote."]
+    - [trade-in, "You can accept it, or decline it and we will send the device back to you free of charge."]
+
+- id: conv-p030
+  region: us
+  turns:
+    - {role: user, content: "How are rewards points earned?"}
+    - {role: assistant, content: "1 point for every $1 or EUR 1 spent on products, not on shipping, taxes, gift cards or Kitebox Care."}
+    - {role: user, content: "I have the paid membership, does that change it?"}
+    - {role: assistant, content: "Yes, Kitebox Plus members earn 2 points per dollar or euro."}
+    - {role: user, content: "When do the five dollar rewards run out?"}
+  a: "Each reward expires 60 days after it is issued. Points that have not yet become a reward expire 12 months after the end of the month in which you earned them."
+  facts: ["a reward expires 60 days after it is issued", "points expire 12 months after the end of the earning month"]
+  ev:
+    - [rewards, "A reward expires 60 days after we issue it."]
+    - [rewards, "Points expire 12 months after the end of the month in which you earned them."]
+
+- id: conv-p031
+  region: us
+  turns:
+    - {role: user, content: "How long does normal delivery take in the US?"}
+    - {role: assistant, content: "Standard shipping takes 3 to 7 business days after your order ships, and it is free from $35, otherwise $4.99."}
+    - {role: user, content: "What about Alaska?"}
+    - {role: assistant, content: "Alaska and Hawaii receive Standard shipping only, and you add 2 to 4 business days to the delivery time."}
+    - {role: user, content: "Could a PO box get the fast option?"}
+  a: "No. PO boxes and APO/FPO addresses can only receive Standard shipping."
+  facts: ["PO boxes and APO/FPO: Standard shipping only"]
+  ev:
+    - [shipping-us, "PO boxes and APO/FPO addresses can only receive Standard shipping."]
+
+- id: conv-p032
+  region: us
+  turns:
+    - {role: user, content: "I got a present delivered today. Until when can I return it?"}
+    - {role: assistant, content: "Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027."}
+    - {role: user, content: "What about the laptop I opened?"}
+    - {role: assistant, content: "An opened laptop keeps its 15-day return window; the holiday extension does not apply to opened laptops and tablets."}
+    - {role: user, content: "Does my paid membership give me more time?"}
+  a: "No. Plus does not extend the 15-day window for opened laptops and tablets, and neither does the holiday window."
+  facts: ["Plus does not extend the 15-day window", "the holiday window does not extend it either"]
+  ev:
+    - [returns-us, "Kitebox Plus does not extend the 15-day window."]
+    - [holiday-returns-2026, "Opened laptops and tablets keep their 15-day return window."]
+
+- id: conv-p033
+  region: null
+  turns:
+    - {role: user, content: "Which charger gives the Kite Book 14 Pro its full charging speed?"}
+    - {role: assistant, content: "The Kite Charge 100 Quad: a laptop on port C1 or C2 on its own gets up to 100 W."}
+    - {role: user, content: "How long does a full charge take?"}
+    - {role: assistant, content: "About 1.5 hours for a full charge, and about 30 minutes for 50%."}
+    - {role: user, content: "And the Kite Charge 65 Duo?"}
+  a: "With a Kite Charge 65 Duo the Kite Book 14 Pro charges at 65 W."
+  facts: ["Kite Charge 65 Duo charges the Kite Book 14 Pro at 65 W"]
+  ev:
+    - [guide-kite-book-14-pro, "The Kite Charge 65 Duo charges the Pro at up to 65 W."]
+    - [guide-kite-book-14-pro, "A 65 W charger, such as the Kite Charge 65 Duo, also charges the Pro, at 65 W at most."]
+
+- id: conv-p034
+  region: null
+  turns:
+    - {role: user, content: "how do I put the Kite Over-Ear 700 into pairing mode?"}
+    - {role: assistant, content: "Hold the power button for 5 seconds."}
+    - {role: user, content: "and how do I reset it?"}
+    - {role: assistant, content: "Hold the power and noise cancelling buttons for 10 seconds, until the light flashes red twice."}
+    - {role: user, content: "Does the microphone work if I use the audio cable?"}
+  a: "Not over the 3.5 mm cable. The microphone works over USB-C audio, not over the 3.5 mm cable."
+  facts: ["microphone works over USB-C audio", "not over the 3.5 mm cable"]
+  ev:
+    - [guide-kite-over-ear-700, "The microphone is used for calls over USB-C, but not with the 3.5 mm cable."]
+
+- id: conv-p035
+  region: null
+  turns:
+    - {role: user, content: "What address do I type in the browser for the admin page of the Novaro AX3000 router?"}
+    - {role: assistant, content: "192.168.8.1."}
+    - {role: user, content: "and how do I reset it?"}
+    - {role: assistant, content: "Hold the reset button for 10 seconds until the status light pulses white."}
+    - {role: user, content: "How can I give visitors their own network?"}
+  a: "Under Wi-Fi > Guest network you can create one. You can set a time limit from 1 hour to 7 days."
+  facts: ["guest network under Wi-Fi > Guest network", "time limit from 1 hour to 7 days"]
+  ev:
+    - [guide-novaro-ax3000-quick-start, "Under Wi-Fi > Guest network you can create a separate network for visitors."]
+    - [guide-novaro-ax3000-quick-start, "Set a different password, and choose a time limit of 1 hour to 7 days, if you wish."]
+
+- id: conv-p036
+  region: null
+  turns:
+    - {role: user, content: "What refresh rate does the Arcwell 27Q reach over HDMI?"}
+    - {role: assistant, content: "Up to 144 Hz at 2560 x 1440 over HDMI 2.0."}
+    - {role: user, content: "And with DisplayPort?"}
+    - {role: assistant, content: "Up to 165 Hz over DisplayPort 1.4."}
+    - {role: user, content: "Does it fit a wall arm?"}
+  a: "Yes, it has a VESA 100 x 100 mm mount that uses M4 screws."
+  facts: ["VESA 100 x 100 mm", "M4 screws"]
+  ev:
+    - [guide-arcwell-27q-on-screen-menu, "The monitor has a 100 x 100 mm VESA mounting pattern if you want to use a monitor arm instead; use M4 screws."]
+
+- id: conv-p037
+  region: eu
+  turns:
+    - {role: user, content: "How long is the warranty on the Kite Watch S?"}
+    - {role: assistant, content: "1 year from the Kite warranty, and in the EU the 2-year legal guarantee also applies."}
+    - {role: user, content: "Can I swim with it?"}
+    - {role: assistant, content: "Yes. It is rated 5 ATM, which covers swimming in a pool."}
+    - {role: user, content: "And how long does the battery last?"}
+  a: "Up to 7 days."
+  facts: ["Kite Watch S battery lasts up to 7 days"]
+  ev:
+    - [product-kws1, "A fitness smartwatch with GPS, heart-rate tracking and a 7-day battery."]
+    - [product-kws1, "Battery | Up to 7 days | Water resistance | 5 ATM (swimming in a pool)"]
+
+- id: conv-p038
+  region: us
+  turns:
+    - {role: user, content: "How much is Kite Cloud?"}
+    - {role: assistant, content: "$2.99 per month (EUR 2.99 in the EU), one plan per camera, billed monthly on the day you subscribed."}
+    - {role: user, content: "How many days of video are kept?"}
+    - {role: assistant, content: "Kite Cloud keeps 30 days of history."}
+    - {role: user, content: "If I cancel, do I get money back for the rest of the month?"}
+  a: "No. If you cancel, access continues until the end of the paid month and there is no partial refund."
+  facts: ["access continues until the end of the paid month", "no partial refund"]
+  ev:
+    - [kite-cloud-billing-and-cancellation, "Cancelling does not refund the month you already paid."]
+    - [kite-cloud-billing-and-cancellation, "the plan stays active until the end of the month you have paid for,"]
+
+- id: conv-p039
+  region: null
+  turns:
+    - {role: user, content: "How many people can share one Kite Home camera?"}
+    - {role: assistant, content: "Up to 5 people per device."}
+    - {role: user, content: "And can those people delete recordings?"}
+    - {role: assistant, content: "No. Only the owner can delete recordings."}
+    - {role: user, content: "What about firmware updates?"}
+  a: "Only the owner can update the firmware (and also remove the device or manage billing)."
+  facts: ["only the owner can update firmware", "owner also removes the device and manages billing"]
+  ev:
+    - [kite-app-account-and-device-sharing, "Only the owner can remove the device, update firmware, delete recordings or manage Kite Cloud billing."]
+
+- id: conv-p040
+  region: null
+  turns:
+    - {role: user, content: "Can the Kite Strip Light 2 m be cut shorter?"}
+    - {role: assistant, content: "Yes, but only at the marked points, which are every 10 cm on the 2 m strip."}
+    - {role: user, content: "Can I still use the piece I cut off?"}
+    - {role: assistant, content: "No. The cut-off piece does not light and cannot be reconnected."}
+    - {role: user, content: "How do I factory reset the controller?"}
+  a: "Hold the controller button for 6 seconds."
+  facts: ["hold the controller button for 6 seconds to factory reset"]
+  ev:
+    - [guide-kite-strip-light, "Hold the button on the controller for 6 seconds, until the light flashes red quickly."]

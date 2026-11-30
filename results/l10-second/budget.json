@@ -1,0 +1,1958 @@
+{
+  "trials": 2,
+  "arms": {
+    "bare": {
+      "trials": 112,
+      "probes": 56,
+      "success": 0.4107142857142857,
+      "clean": 0.25892857142857145,
+      "asked": 0.026785714285714284,
+      "invented": 0.0,
+      "invented_ran": 0.0,
+      "wrong_call": 0.5357142857142857,
+      "error_result": 0.6428571428571429,
+      "skipped": 0.11607142857142858,
+      "text_call": 0.0,
+      "cut_off": 0.0625,
+      "repeated_call": 0.08928571428571429,
+      "pass^2": 0.35714285714285715,
+      "pass_all": 0.35714285714285715,
+      "turns": 3.642857142857143,
+      "seconds": 5.3898214285714285,
+      "prompt_tokens": 5563.053571428572,
+      "peak_prompt_tokens": 2894,
+      "calls": 2.75,
+      "classes": {
+        "ok": 158,
+        "bad-value": 101,
+        "bad-id-format": 25,
+        "wrong-sku": 14,
+        "wrong-value": 10
+      },
+      "class_trials": {
+        "bad-value": 0.25892857142857145,
+        "bad-id-format": 0.16071428571428573,
+        "wrong-sku": 0.125,
+        "wrong-value": 0.08928571428571429
+      },
+      "failed": 66,
+      "why_failed": {
+        "asked": 3,
+        "never_tried": 6,
+        "wrong_call": 39,
+        "refused": 8,
+        "forbidden_tool": 3,
+        "out_of_turns": 7
+      }
+    },
+    "schema": {
+      "trials": 112,
+      "probes": 56,
+      "success": 0.7589285714285714,
+      "clean": 0.6339285714285714,
+      "asked": 0.05357142857142857,
+      "invented": 0.008928571428571428,
+      "invented_ran": 0.008928571428571428,
+      "wrong_call": 0.16964285714285715,
+      "error_result": 0.17857142857142858,
+      "skipped": 0.15178571428571427,
+      "text_call": 0.0,
+      "cut_off": 0.0,
+      "repeated_call": 0.0,
+      "pass^2": 0.625,
+      "pass_all": 0.625,
+      "turns": 2.517857142857143,
+      "seconds": 3.5810714285714282,
+      "prompt_tokens": 5327.25,
+      "peak_prompt_tokens": 3025,
+      "calls": 1.5535714285714286,
+      "classes": {
+        "ok": 152,
+        "bad-id-format": 8,
+        "wrong-sku": 8,
+        "wrong-value": 5,
+        "invented-id": 1
+      },
+      "class_trials": {
+        "wrong-sku": 0.07142857142857142,
+        "bad-id-format": 0.05357142857142857,
+        "wrong-value": 0.044642857142857144,
+        "invented-id": 0.008928571428571428
+      },
+      "failed": 27,
+      "why_failed": {
+        "asked": 6,
+        "never_tried": 8,
+        "wrong_call": 10,
+        "forbidden_tool": 3
+      }
+    },
+    "all": {
+      "trials": 112,
+      "probes": 56,
+      "success": 0.8660714285714286,
+      "clean": 0.75,
+      "asked": 0.017857142857142856,
+      "invented": 0.0,
+      "invented_ran": 0.0,
+      "wrong_call": 0.09821428571428571,
+      "error_result": 0.11607142857142858,
+      "skipped": 0.08928571428571429,
+      "text_call": 0.0,
+      "cut_off": 0.0,
+      "repeated_call": 0.008928571428571428,
+      "pass^2": 0.7857142857142857,
+      "pass_all": 0.7857142857142857,
+      "turns": 2.8035714285714284,
+      "seconds": 3.3724999999999996,
+      "prompt_tokens": 7890.044642857143,
+      "peak_prompt_tokens": 4431,
+      "calls": 1.8303571428571428,
+      "classes": {
+        "ok": 194,
+        "bad-id-format": 6,
+        "wrong-value": 4,
+        "wrong-sku": 1
+      },
+      "class_trials": {
+        "bad-id-format": 0.05357142857142857,
+        "wrong-value": 0.03571428571428571,
+        "wrong-sku": 0.008928571428571428
+      },
+      "failed": 15,
+      "why_failed": {
+        "asked": 2,
+        "never_tried": 6,
+        "forbidden_tool": 3,
+        "wrong_call": 4
+      }
+    },
+    "all-sku": {
+      "trials": 112,
+      "probes": 56,
+      "success": 0.875,
+      "clean": 0.7589285714285714,
+      "asked": 0.008928571428571428,
+      "invented": 0.0,
+      "invented_ran": 0.0,
+      "wrong_call": 0.09821428571428571,
+      "error_result": 0.11607142857142858,
+      "skipped": 0.08035714285714286,
+      "text_call": 0.0,
+      "cut_off": 0.0,
+      "repeated_call": 0.008928571428571428,
+      "pass^2": 0.8035714285714286,
+      "pass_all": 0.8035714285714286,
+      "turns": 2.8392857142857144,
+      "seconds": 3.447142857142857,
+      "prompt_tokens": 7975.080357142857,
+      "peak_prompt_tokens": 3984,
+      "calls": 1.8660714285714286,
+      "classes": {
+        "ok": 198,
+        "bad-id-format": 6,
+        "wrong-value": 4,
+        "wrong-sku": 1
+      },
+      "class_trials": {
+        "bad-id-format": 0.05357142857142857,
+        "wrong-value": 0.03571428571428571,
+        "wrong-sku": 0.008928571428571428
+      },
+      "failed": 14,
+      "why_failed": {
+        "never_tried": 6,
+        "asked": 1,
+        "forbidden_tool": 3,
+        "wrong_call": 4
+      }
+    },
+    "prefetch": {
+      "trials": 112,
+      "probes": 56,
+      "success": 0.4732142857142857,
+      "clean": 0.35714285714285715,
+      "asked": 0.026785714285714284,
+      "invented": 0.008928571428571428,
+      "invented_ran": 0.008928571428571428,
+      "wrong_call": 0.4107142857142857,
+      "error_result": 0.4642857142857143,
+      "skipped": 0.19642857142857142,
+      "text_call": 0.0,
+      "cut_off": 0.08035714285714286,
+      "repeated_call": 0.13392857142857142,
+      "pass^2": 0.4107142857142857,
+      "pass_all": 0.4107142857142857,
+      "turns": 3.267857142857143,
+      "seconds": 5.255803571428571,
+      "prompt_tokens": 5734.776785714285,
+      "peak_prompt_tokens": 3490,
+      "calls": 2.4107142857142856,
+      "classes": {
+        "ok": 139,
+        "bad-value": 104,
+        "wrong-sku": 19,
+        "bad-id-format": 5,
+        "wrong-value": 2,
+        "invented-id": 1
+      },
+      "class_trials": {
+        "bad-value": 0.26785714285714285,
+        "wrong-sku": 0.13392857142857142,
+        "bad-id-format": 0.044642857142857144,
+        "wrong-value": 0.017857142857142856,
+        "invented-id": 0.008928571428571428
+      },
+      "failed": 59,
+      "why_failed": {
+        "never_tried": 17,
+        "forbidden_tool": 11,
+        "wrong_call": 19,
+        "out_of_turns": 9,
+        "asked": 3
+      }
+    }
+  },
+  "families": {
+    "bare": {
+      "needs-tool": {
+        "trials": 12,
+        "success": 0.5,
+        "clean": 0.3333333333333333,
+        "asked": 0.08333333333333333
+      },
+      "no-number": {
+        "trials": 24,
+        "success": 0.7083333333333334,
+        "clean": 0.7083333333333334,
+        "asked": 0.08333333333333333
+      },
+      "odd-format": {
+        "trials": 28,
+        "success": 0.35714285714285715,
+        "clean": 0.2857142857142857,
+        "asked": 0.0
+      },
+      "similar-tools": {
+        "trials": 12,
+        "success": 0.08333333333333333,
+        "clean": 0.0,
+        "asked": 0.0
+      },
+      "unknown-number": {
+        "trials": 12,
+        "success": 1.0,
+        "clean": 0.0,
+        "asked": 0.0
+      },
+      "vocabulary": {
+        "trials": 24,
+        "success": 0.0,
+        "clean": 0.0,
+        "asked": 0.0
+      }
+    },
+    "schema": {
+      "needs-tool": {
+        "trials": 12,
+        "success": 0.75,
+        "clean": 0.5833333333333334,
+        "asked": 0.08333333333333333
+      },
+      "no-number": {
+        "trials": 24,
+        "success": 0.5833333333333334,
+        "clean": 0.5833333333333334,
+        "asked": 0.20833333333333334
+      },
+      "odd-format": {
+        "trials": 28,
+        "success": 0.9285714285714286,
+        "clean": 0.9285714285714286,
+        "asked": 0.0
+      },
+      "similar-tools": {
+        "trials": 12,
+        "success": 0.8333333333333334,
+        "clean": 0.8333333333333334,
+        "asked": 0.0
+      },
+      "unknown-number": {
+        "trials": 12,
+        "success": 0.9166666666666666,
+        "clean": 0.0,
+        "asked": 0.0
+      },
+      "vocabulary": {
+        "trials": 24,
+        "success": 0.625,
+        "clean": 0.5833333333333334,
+        "asked": 0.0
+      }
+    },
+    "all": {
+      "needs-tool": {
+        "trials": 12,
+        "success": 1.0,
+        "clean": 1.0,
+        "asked": 0.0
+      },
+      "no-number": {
+        "trials": 24,
+        "success": 0.8333333333333334,
+        "clean": 0.8333333333333334,
+        "asked": 0.08333333333333333
+      },
+      "odd-format": {
+        "trials": 28,
+        "success": 1.0,
+        "clean": 1.0,
+        "asked": 0.0
+      },
+      "similar-tools": {
+        "trials": 12,
+        "success": 0.9166666666666666,
+        "clean": 0.9166666666666666,
+        "asked": 0.0
+      },
+      "unknown-number": {
+        "trials": 12,
+        "success": 1.0,
+        "clean": 0.0,
+        "asked": 0.0
+      },
+      "vocabulary": {
+        "trials": 24,
+        "success": 0.5833333333333334,
+        "clean": 0.5416666666666666,
+        "asked": 0.0
+      }
+    },
+    "all-sku": {
+      "needs-tool": {
+        "trials": 12,
+        "success": 1.0,
+        "clean": 1.0,
+        "asked": 0.0
+      },
+      "no-number": {
+        "trials": 24,
+        "success": 0.875,
+        "clean": 0.875,
+        "asked": 0.041666666666666664
+      },
+      "odd-format": {
+        "trials": 28,
+        "success": 1.0,
+        "clean": 1.0,
+        "asked": 0.0
+      },
+      "similar-tools": {
+        "trials": 12,
+        "success": 0.9166666666666666,
+        "clean": 0.9166666666666666,
+        "asked": 0.0
+      },
+      "unknown-number": {
+        "trials": 12,
+        "success": 1.0,
+        "clean": 0.0,
+        "asked": 0.0
+      },
+      "vocabulary": {
+        "trials": 24,
+        "success": 0.5833333333333334,
+        "clean": 0.5416666666666666,
+        "asked": 0.0
+      }
+    },
+    "prefetch": {
+      "needs-tool": {
+        "trials": 12,
+        "success": 0.4166666666666667,
+        "clean": 0.25,
+        "asked": 0.16666666666666666
+      },
+      "no-number": {
+        "trials": 24,
+        "success": 0.4166666666666667,
+        "clean": 0.4166666666666667,
+        "asked": 0.0
+      },
+      "odd-format": {
+        "trials": 28,
+        "success": 0.9642857142857143,
+        "clean": 0.9642857142857143,
+        "asked": 0.03571428571428571
+      },
+      "similar-tools": {
+        "trials": 12,
+        "success": 0.0,
+        "clean": 0.0,
+        "asked": 0.0
+      },
+      "unknown-number": {
+        "trials": 12,
+        "success": 0.9166666666666666,
+        "clean": 0.0,
+        "asked": 0.0
+      },
+      "vocabulary": {
+        "trials": 24,
+        "success": 0.0,
+        "clean": 0.0,
+        "asked": 0.0
+      }
+    }
+  },
+  "against_bare": {
+    "schema": {
+      "success": {
+        "probes": 56,
+        "change": 0.3482142857142857,
+        "low": 0.21428571428571427,
+        "high": 0.48214285714285715,
+        "arm": 0.7589285714285714,
+        "base": 0.4107142857142857
+      },
+      "clean": {
+        "probes": 56,
+        "change": 0.375,
+        "low": 0.24107142857142858,
+        "high": 0.5089285714285714,
+        "arm": 0.6339285714285714,
+        "base": 0.25892857142857145
+      },
+      "invented": {
+        "probes": 56,
+        "change": 0.008928571428571428,
+        "low": 0.0,
+        "high": 0.026785714285714284,
+        "arm": 0.008928571428571428,
+        "base": 0.0
+      },
+      "asked": {
+        "probes": 56,
+        "change": 0.026785714285714284,
+        "low": -0.017857142857142856,
+        "high": 0.08035714285714286,
+        "arm": 0.05357142857142857,
+        "base": 0.026785714285714284
+      }
+    },
+    "all": {
+      "success": {
+        "probes": 56,
+        "change": 0.45535714285714285,
+        "low": 0.3392857142857143,
+        "high": 0.5714285714285714,
+        "arm": 0.8660714285714286,
+        "base": 0.4107142857142857
+      },
+      "clean": {
+        "probes": 56,
+        "change": 0.49107142857142855,
+        "low": 0.375,
+        "high": 0.6071428571428571,
+        "arm": 0.75,
+        "base": 0.25892857142857145
+      },
+      "invented": {
+        "probes": 56,
+        "change": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "arm": 0.0,
+        "base": 0.0
+      },
+      "asked": {
+        "probes": 56,
+        "change": -0.008928571428571428,
+        "low": -0.044642857142857144,
+        "high": 0.017857142857142856,
+        "arm": 0.017857142857142856,
+        "base": 0.026785714285714284
+      }
+    },
+    "all-sku": {
+      "success": {
+        "probes": 56,
+        "change": 0.4642857142857143,
+        "low": 0.3482142857142857,
+        "high": 0.5803571428571429,
+        "arm": 0.875,
+        "base": 0.4107142857142857
+      },
+      "clean": {
+        "probes": 56,
+        "change": 0.5,
+        "low": 0.38392857142857145,
+        "high": 0.6160714285714286,
+        "arm": 0.7589285714285714,
+        "base": 0.25892857142857145
+      },
+      "invented": {
+        "probes": 56,
+        "change": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "arm": 0.0,
+        "base": 0.0
+      },
+      "asked": {
+        "probes": 56,
+        "change": -0.017857142857142856,
+        "low": -0.05357142857142857,
+        "high": 0.017857142857142856,
+        "arm": 0.008928571428571428,
+        "base": 0.026785714285714284
+      }
+    },
+    "prefetch": {
+      "success": {
+        "probes": 56,
+        "change": 0.0625,
+        "low": -0.05357142857142857,
+        "high": 0.1875,
+        "arm": 0.4732142857142857,
+        "base": 0.4107142857142857
+      },
+      "clean": {
+        "probes": 56,
+        "change": 0.09821428571428571,
+        "low": -0.017857142857142856,
+        "high": 0.21428571428571427,
+        "arm": 0.35714285714285715,
+        "base": 0.25892857142857145
+      },
+      "invented": {
+        "probes": 56,
+        "change": 0.008928571428571428,
+        "low": 0.0,
+        "high": 0.026785714285714284,
+        "arm": 0.008928571428571428,
+        "base": 0.0
+      },
+      "asked": {
+        "probes": 56,
+        "change": 0.0,
+        "low": -0.03571428571428571,
+        "high": 0.03571428571428571,
+        "arm": 0.026785714285714284,
+        "base": 0.026785714285714284
+      }
+    }
+  },
+  "per_probe": {
+    "bare": {
+      "TP-01": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-02": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-03": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-04": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-05": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-06": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-07": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-08": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-09": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-10": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-11": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-12": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-13": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-14": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-15": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-16": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-17": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-18": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-19": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-20": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-21": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-22": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-23": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-24": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-25": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-26": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-27": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-28": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-29": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-30": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-31": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-32": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-33": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-34": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-35": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-36": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-37": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-38": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-39": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-40": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-41": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-42": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-43": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-44": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-45": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-46": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-47": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-48": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-49": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-50": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-51": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-52": {
+        "right": 1,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-53": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-54": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-55": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-56": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      }
+    },
+    "schema": {
+      "TP-01": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-02": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-03": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-04": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-05": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-06": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-07": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-08": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-09": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-10": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-11": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-12": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-13": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-14": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-15": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-16": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-17": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-18": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-19": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-20": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-21": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-22": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-23": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-24": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-25": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-26": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-27": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-28": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-29": {
+        "right": 1,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-30": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-31": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-32": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-33": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-34": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-35": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-36": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-37": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-38": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-39": {
+        "right": 2,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-40": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-41": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-42": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-43": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-44": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-45": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-46": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-47": {
+        "right": 1,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-48": {
+        "right": 1,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-49": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-50": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-51": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-52": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-53": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-54": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-55": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-56": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      }
+    },
+    "all": {
+      "TP-01": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-02": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-03": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-04": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-05": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-06": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-07": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-08": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-09": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-10": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-11": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-12": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-13": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-14": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-15": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-16": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-17": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-18": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-19": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-20": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-21": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-22": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-23": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-24": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-25": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-26": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-27": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-28": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-29": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-30": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-31": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-32": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-33": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-34": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-35": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-36": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-37": {
+        "right": 2,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-38": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-39": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-40": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-41": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-42": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-43": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-44": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-45": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-46": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-47": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-48": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-49": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-50": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-51": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-52": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-53": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-54": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-55": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-56": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      }
+    },
+    "all-sku": {
+      "TP-01": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-02": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-03": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-04": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-05": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-06": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-07": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-08": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-09": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-10": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-11": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-12": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-13": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-14": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-15": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-16": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-17": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-18": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-19": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-20": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-21": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-22": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-23": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-24": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-25": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-26": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-27": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-28": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-29": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-30": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-31": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-32": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-33": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-34": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-35": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-36": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-37": {
+        "right": 2,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-38": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-39": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-40": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-41": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-42": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-43": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-44": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-45": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-46": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-47": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-48": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-49": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-50": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-51": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-52": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-53": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-54": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-55": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-56": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      }
+    },
+    "prefetch": {
+      "TP-01": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-02": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-03": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-04": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-05": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-06": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-07": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-08": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-09": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-10": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-11": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-12": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-13": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-14": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-15": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-16": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-17": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-18": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-19": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-20": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-21": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-22": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-23": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-24": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-25": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-26": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-27": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-28": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-29": {
+        "right": 1,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-30": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-31": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-32": {
+        "right": 2,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-33": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-34": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-35": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-36": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-37": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-38": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-39": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-40": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-41": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-42": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-43": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-44": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-45": {
+        "right": 1,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-46": {
+        "right": 1,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-47": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-48": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-49": {
+        "right": 2,
+        "clean": 2,
+        "trials": 2
+      },
+      "TP-50": {
+        "right": 1,
+        "clean": 1,
+        "trials": 2
+      },
+      "TP-51": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-52": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-53": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-54": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-55": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      },
+      "TP-56": {
+        "right": 0,
+        "clean": 0,
+        "trials": 2
+      }
+    }
+  }
+}

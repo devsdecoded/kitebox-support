@@ -1,0 +1,70 @@
+sit-p095
+  split-payments-and-gift-cards: SplitPay cannot be used in the same order as a gift card
+  split-payments-and-gift-cards: If you want to use the gift cards, choose another payment method for the remaining amount
+sit-p096
+  payment-methods: You can pay with one card or wallet per order, plus up to five Kitebox gift cards
+  split-payments-and-gift-cards: Gift cards are a payment method, not a discount, so one promo code per order still works
+sit-p097
+  change-payment-method: Once you have placed an order, you cannot switch it to a different card, wallet or SplitPay
+  change-payment-method: Cancel the order before it is Packed and order again
+sit-p098
+  change-payment-method: you cannot cancel it, and you cannot change how it is paid
+  change-payment-method: The refund always goes back to the original payment method
+  change-payment-method: Installments are taken by the SplitPay provider, so to change the card used for installments, contact the SplitPay provider
+sit-p100
+  international-orders: Yes, if the delivery address is in the US
+  payment-methods: US orders are charged in US dollars and EU orders in euros
+  payment-methods: We do not charge foreign transaction fees, but your bank might if your card is in a different currency
+sit-p101
+  gift-cards: United States: Kitebox gift cards never expire and have no fees
+sit-p102
+  gift-cards: European Union: Kitebox gift cards are valid for 5 years from the date of purchase
+sit-p103
+  gift-cards: United States: Kitebox gift cards never expire and have no fees
+  gift-cards: European Union: Kitebox gift cards are valid for 5 years from the date of purchase
+sit-p104
+  international-orders: A US gift card works only on the US website, and an EU gift card only on the EU website
+  gift-cards: US gift cards only work on the US store, and EU gift cards only work on the EU store
+sit-p106
+  price-adjustment-and-match: If the Kitebox price of an item you bought drops within 14 days of delivery, we refund the difference
+  price-adjustment-and-match: If it has been 14 days or less since delivery and the new price is not a Flash Deal, you get $30 back
+  price-adjustment-and-match: Ask through chat or the order page with Request price adjustment
+sit-p107
+  Q: my Kite Tab 11 was delivered 2026-11-03, still sealed in the box, and the price dropped on 2026-11-19. I want the difference back
+  NOTE: q gained "still sealed" because the holiday-return advice in the answer needs an unopened tablet (opened tablets keep 15 days)
+  price-adjustment-and-match: If the Kitebox price of an item you bought drops within 14 days of delivery, we refund the difference
+  price-adjustment-and-match: After 14 days, we cannot adjust the price
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+  price-adjustment-and-match: If you are still inside the return window, you can return the item and buy it again at the new price
+sit-p108
+  price-adjustment-and-match: Flash Deals, which are limited-time prices shown with a countdown timer
+sit-p109
+  price-adjustment-and-match: A lower price that comes from a promo code or a member-only price
+  promo-codes: Codes cannot be added after you place an order
+sit-p110
+  price-adjustment-and-match: We match the price of an identical, new item sold and shipped by a major authorized retailer's own website
+  price-adjustment-and-match: marketplace sellers on a retailer's site
+sit-p111
+  news-holiday-event-2026: Price matching is paused during the event, November 26 to December 1, 2026
+sit-p112
+  price-adjustment-and-match: Price match is not available in the EU
+  price-adjustment-and-match: Price adjustments are available to customers in the US and the EU
+sit-p113
+  price-adjustment-and-match: "Price match (United States only)"
+  price-adjustment-and-match: Price match is not available in the EU
+sit-p114
+  promo-codes: One promo code per order
+  split-payments-and-gift-cards: Gift cards are a payment method, not a discount, so one promo code per order still works
+sit-p115
+  promo-codes: Promo codes cannot be used on gift cards, Kitebox Care plans, or Kitebox Plus memberships
+sit-p116
+  promo-codes: If a code has a minimum spend, such as "$20 off $100", the minimum is the product total before tax and shipping
+sit-p118
+  terms-of-sale: The order confirmation email is not acceptance of your order
+  price-errors-and-order-cancellation-by-kitebox: The contract forms when we send the dispatch email
+  price-errors-and-order-cancellation-by-kitebox: the price was obviously wrong
+  price-errors-and-order-cancellation-by-kitebox: Always: you get a full refund of everything you paid for a cancelled order, including shipping
+  price-errors-and-order-cancellation-by-kitebox: We do not pay anything on top of the refund
+sit-p119
+  price-errors-and-order-cancellation-by-kitebox: Pricing error found after dispatch: we ask you to refuse the delivery or return the product at our cost
+  price-errors-and-order-cancellation-by-kitebox: We never ask you to pay the difference

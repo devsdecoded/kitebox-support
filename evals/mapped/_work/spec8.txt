@@ -1,0 +1,89 @@
+sit-x013
+  policy-updates: Free Standard shipping in the US now starts at $35, up from $25
+  shipping-us: The $35 free-shipping threshold is calculated on the product total after discounts, before tax
+  shipping-us: Standard | 3 to 7 business days | Free on orders of $35 or more, otherwise $4.99
+sit-x014
+  policy-updates: In the EU it now starts at €40, up from €35
+  shipping-eu: Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95
+sit-x015
+  policy-updates: In the EU it now starts at €40, up from €35
+  shipping-eu: Standard | 2 to 5 business days | Free on orders of €40 or more, otherwise €4.95
+  holiday-shipping-cutoffs-2026: Standard | Monday, December 14 | Arrives by December 23
+sit-x016
+  holiday-returns-2026: Opened laptops and tablets keep their 15-day return window
+  holiday-returns-2026: The holiday extension does not apply to them
+  returns-us: Opened laptops and tablets can be returned within 15 days of delivery
+sit-x017
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+sit-x018
+  holiday-shipping-cutoffs-2026: Standard | Thursday, December 10 | Arrives by December 22 at the latest
+  holiday-shipping-cutoffs-2026: it is not a guarantee of a specific date
+sit-x019
+  holiday-shipping-cutoffs-2026: Express | Friday, December 18, 3 p.m. ET | Arrives by December 23
+  kitebox-plus: Plus includes free Express shipping
+sit-x020
+  holiday-shipping-cutoffs-2026: Standard | Monday, December 14 | Arrives by December 23
+sit-x021
+  holiday-shipping-cutoffs-2026: Express | Monday, December 21, 15:00 CET | Arrives by December 23
+sit-x022
+  holiday-shipping-cutoffs-2026: Standard to Alaska, Hawaii and APO/FPO addresses | Monday, December 7 | 2 to 4 extra business days included
+  shipping-us: Alaska and Hawaii receive Standard shipping only
+sit-x023
+  holiday-shipping-cutoffs-2026: Islands and remote areas (Standard only) | Monday, December 7 | 2 to 6 extra business days included
+  shipping-eu: Express is not available for these addresses
+sit-x024
+  payment-methods: In the US you pay in 4 payments, every 2 weeks; in the EU you pay in 3 monthly payments
+  payment-methods: SplitPay is available for orders between $50 and $1,500 in the US and between €50 and €1,500 in the EU
+  split-payments-and-gift-cards: SplitPay cannot be used in the same order as a gift card
+  payment-methods: The first payment is taken when the order ships
+sit-x025
+  returns-us: Opened laptops and tablets can be returned within 15 days of delivery
+  returns-us: A 15% restocking fee applies to opened laptops and tablets that are not defective
+  returns-us: For any other return, a $6.95 return shipping fee is deducted from your refund
+sit-x026
+  policy-updates: The US return shipping fee for change-of-mind returns is now $6.95, up from $5.95
+  returns-us: Kitebox Plus members never pay return shipping
+sit-x027
+  returns-us: For hygiene reasons
+  returns-us: If your earbuds are defective
+sit-x028
+  returns-us: Opened laptops and tablets can be returned within 15 days of delivery
+  policy-updates: Orders delivered before October 1, 2026 keep the 30-day window
+  policy-updates: Opened laptops and tablets can now be returned within 15 days of delivery, down from 30 days
+sit-x029
+  returns-eu: The 15% restocking fee is a United States policy and is never charged to EU customers
+  returns-eu: There is no restocking fee for customers in the EU
+  returns-eu: prepaid return label for
+sit-x030
+  returns-us: The return window is counted from the delivery date shown in your order
+  returns-us: Most items bought from Kitebox can be returned within 30 days of the delivery date
+  returns-us: Kitebox Plus members get 60 days
+sit-x031
+  returns-us: Bundles must be returned complete
+sit-x032
+  cancel-or-change-order: You can cancel an order yourself until its status changes to Packed
+  cancel-or-change-order: For most orders, that is about 1 hour after you place it
+  cancel-or-change-order: When it comes back to us, we refund you in full, including shipping
+  cancel-or-change-order: Return it after it arrives
+sit-x033
+  kitebox-care: Kitebox Care is an optional protection plan for products bought from Kitebox in the United States
+  kitebox-care: It is not available to customers in the EU
+sit-x034
+  recall-kite-charge-30: Date codes: chargers with a date code from 2519 to 2528 (both numbers included)
+  recall-kite-charge-30: These products are not affected
+sit-x035
+  recall-kite-charge-30: Some Kite Charge 30 chargers can overheat
+  recall-kite-charge-30: These products are not affected
+sit-x036
+  gift-cards: United States: Kitebox gift cards never expire and have no fees
+sit-x037
+  holiday-returns-2026: Items delivered between November 1 and December 24, 2026 can be returned until January 31, 2027
+sit-x038
+  renewed-and-open-box: Warranty: Kite Renewed products have a 1-year warranty
+  renewed-and-open-box: Renewed products from other brands have a 90-day warranty from Kitebox
+sit-x039
+  account-and-security: After 5 failed sign-in attempts, your account is locked for 30 minutes to protect it
+  account-and-security: Wait 30 minutes, or reset your password to unlock it straight away
+sit-x040
+  account-and-security: We send a reset link that works for 60 minutes and can be used once
+  account-and-security: If it expires, request a new one

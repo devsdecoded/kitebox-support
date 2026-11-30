@@ -1,0 +1,482 @@
+situations:
+  - {id: sit-p001, q: "bought kite buds 2 ten days ago, took the seal off and wore them on two runs. they hurt my ears. im in texas, i want my money back"}
+  - {id: sit-p002, q: "Hello, I live in the Netherlands and I opened my new Kite Buds 2 a week ago. They were delivered 10 days ago and I find them uncomfortable. May I still send them back for a refund?"}
+  - {id: sit-p003, q: "hi, tried my new kite buds 2 for 3 days, the fit is bad. can i send them back?"}
+  - {id: sit-p004, q: "I'm a Plus member in Ohio. My Kite Book 14 arrived 2026-11-08, I've set it up and used it but I really don't like the keyboard. I want to send it back today, I assume I have 60 days with Plus?"}
+  - {id: sit-p005, q: "got my Kite Tab 11 on 2026-11-02, been using it, today i want to return it cause i changed my mind. i read holiday purchases can be returned till end of january so that should be fine right"}
+  - {id: sit-p006, q: "Hello. I am in Germany. I get my Kite Book 14 on 2026-11-03, I open and use it. Now I dont like. Can I return, it is 17 days after delivery?"}
+  - {id: sit-p007, q: "Hello dear. My grandson gave me a Kite Tab 11 and it came on 2026-11-06. It is still sealed in the box and I don't want it. Can I send it back, and will it cost me anything?"}
+  - {id: sit-p008, q: "Good morning. I am a Plus member living in Oregon. My Kite Over-Ear 700 headphones were delivered on 2026-10-05. I have used them for a month and I would like my money back today, 2026-11-20. Is that still possible?"}
+  - {id: sit-p009, q: "got over-ear headphones delivered 2026-10-15. wanna return them today 2026-11-20. i saw the holiday return news so im covered right. not plus btw"}
+  - {id: sit-p010, q: "Hi, I'm buying a Kite Speaker Max today as a Christmas present for my brother, it should get to him around December 1. If he doesn't like it, how long will he have to send it back? I'm not a Plus member."}
+  - {id: sit-p011, q: "I'm a Plus member and my Kite Speaker Max should be delivered on 2026-12-12. What's the last day I can return it?"}
+  - {id: sit-p012, q: "Hi! My Kite Speaker Max arrived in France on 2026-11-12. Today is the 20th and I'd like to send it back, the bass is not what I expected. I'm not a Plus member. Is it too late?"}
+  - {id: sit-p013, q: "bought a cheap kite cable, product page said final sale. it works fine but i ordered the wrong length lol. can i send it back for a refund?"}
+  - {id: sit-p014, q: "Hola, I live in Spain. I received a cable on 2026-11-11, the shop page said final sale. Now 9 days later I changed my mind. Can I return it?"}
+  - {id: sit-p015, q: "oh no i bought a 100 dollar gift card by accident, for the wrong person. can i send it back for a refund??"}
+  - {id: sit-p016, q: "Good day. I bought a digital gift card in Italy. I opened the email and looked at the code, then I decided I did not want it. Can I get a refund if I ask within a few days?"}
+  - {id: sit-p017, q: "I got my initials engraved on my Kite thing and the engraving looks great but honestly I regret buying it. can I return it?"}
+  - {id: sit-p018, q: "I bought a Kite Tab 11 together with the protection plan two weeks ago. I'm sending the tablet back. What happens to the protection plan I paid for?"}
+  - {id: sit-p019, q: "I bought the laptop bundle that comes with a sleeve. love the laptop but I just want to send back the sleeve and keep the rest, is that ok?"}
+  - {id: sit-p020, q: "Hello, I'm not very good with this. I'm sending back my Kite Watch S and the package left yesterday but I forgot to remove it from my phone app and to turn off Kite Find. What do I do now?"}
+  - {id: sit-p021, q: "I want to return a speaker but I dont have a printer at home. How can I send it back? Thank you"}
+  - {id: sit-p022, q: "I bought a Kite Charge 65 Duo without making an account and now I cant find a Return items button anywhere. I want to send it back"}
+  - {id: sit-p023, q: "i ordered something 2 days ago, it says shipped but hasnt arrived and theres no button to return it?? why not and what can i do"}
+  - {id: sit-p024, q: "I started a return online on 2026-11-03 for a speaker that came on 2026-10-28 but I never dropped the package off. Now it's 2026-11-20 and the label doesn't work anymore. Not a Plus member. What can I do?"}
+  - {id: sit-p026, q: "Hi. I got a Kite Speaker Max for my birthday and I don't want it. I'd rather the person who gave it to me doesn't find out I'm sending it back. Is that possible?"}
+  - {id: sit-p028, q: "Hello, I bought a Renewed Kite Book 14 and used it for ten days. I changed my mind and want to return it. Since it's opened, will there be a restocking charge?"}
+  - {id: sit-p029, q: "Plus member here. I bought an open-box Kite Tab 11 on sale, it was delivered 2026-11-10 and I want to return it now. I think Plus gives me 60 days and the holiday window gives me until January. Right?"}
+  - {id: sit-p030, q: "Hi, I'm the office manager. Our company bought 3 opened laptops on a business account and one was delivered 12 days ago, I need to return it. I heard Plus gives 60 days and business orders get 30 days. Which is it?"}
+  - {id: sit-p031, q: "I returned my headphones but since then I replaced the card I paid with. can the refund go to my new card instead? this is annoying"}
+  - {id: sit-p032, q: "The order page says Refund issued on Friday 2026-11-13 and I paid with PayPal. It's 2026-11-20 and no money. Is something wrong?"}
+  - {id: sit-p033, q: "ORDER PAGE SAID REFUND ISSUED ON MONDAY 2026-10-26, I PAID BY CARD. ITS 2026-11-20 AND MY STATEMENT SHOWS NOTHING!! WHAT IS GOING ON"}
+  - {id: sit-p034, q: "I bought a 600 dollar laptop with SplitPay in the US and I paid the first two installments. I'm returning it now, how does the refund work?"}
+  - {id: sit-p035, q: "I paid a 300 dollar order with a 100 dollar gift card and the rest with my Visa, and I returned the whole thing. Where does each part of the money go?"}
+  - {id: sit-p036, q: "I spent 500 dollars on stuff, my points turned into a 5 dollar reward which I already used, and now I'm returning a 100 dollar item from that order. Do the points matter for my refund?"}
+  - {id: sit-p037, q: "I'm not a Plus member. I bought a 60 dollar item with no promo code and I'm returning it because I changed my mind. Ignoring sales tax, how much do I get back?"}
+  - {id: sit-p038, q: "Hello, I'm in the EU. I bought headphones for 120 euros, no code, I am not Plus, and I am sending them back on day 20 because I changed my mind. How much will arrive in my account?"}
+  - {id: sit-p039, q: "Hi, I ordered in Belgium a 32 euro item with Express delivery, which was 11.95 euros. Within a week I'm cancelling the whole order. Does the Express fee come back to me as well?"}
+  - {id: sit-p040, q: "Hello, I ordered three things in Austria and paid standard delivery. I only want to return one of them. Will I get the delivery cost back?"}
+  - {id: sit-p041, q: "Nobody was home for my order, the carrier tried twice and then left it at a pickup point and I didn't go get it. Now it went back to Kitebox. I expect ALL my money back, right?"}
+  - {id: sit-p042, q: "Plus member. My order was a 150 dollar speaker and a 50 dollar charger, with code SAVE20 for 20 dollars off orders of 100 or more. I'm returning just the speaker. How much do I get back, ignoring tax?"}
+  - {id: sit-p043, q: "I bought 200 dollar headphones and a 40 dollar cable with a promo code for 24 dollars off orders of 150 or more. I only want to return the cable, changed my mind. How much do I get back, not counting sales tax?"}
+  - {id: sit-p045, q: "got white kite buds 2 but id like black ones instead. how does that work and how long does it take?"}
+  - {id: sit-p046, q: "hi, i want to swap my opened kite buds 2 for another color, theyre not broken. where do you even ship from, not sure how this works"}
+  - {id: sit-p047, q: "so I bought the Kite Tab 11 with 128 GB and I want the 256 GB one instead, its more expensive. what would I pay?"}
+  - {id: sit-p048, q: "I'm swapping my speaker for another color but the color sold out before the replacement shipped. What happens now?"}
+  - {id: sit-p050, q: "Tracking says delivered 2026-11-17 but there is nothing at my door. Its 2026-11-20 now. I checked the porch, the mailbox and asked the neighbors. Where is my order"}
+  - {id: sit-p051, q: "HELP the carrier marked my package delivered 3 hours ago and I'm home and there's nothing outside. should I call support right now??"}
+  - {id: sit-p052, q: "my standard shipment hasnt moved in tracking for 8 business days. a friend said just wait till the carrier investigation finishes. is that right? this is ridiculous"}
+  - {id: sit-p053, q: "Delivery guy just handed me my Kite Book box and the corner is crushed and wet. I'm still at the door, haven't taken it. What should I do?"}
+  - {id: sit-p054, q: "Sorry to bother you. My Kite Speaker Max was delivered on 2026-11-12 and the box looked fine, but I only opened it today, 2026-11-20, and the speaker casing is cracked. Can you help?"}
+  - {id: sit-p055, q: "Hi, I ordered a Kite Charge 100 Quad but I received a Kite Charge 65 Duo. It was delivered on 2026-10-30 and today is 2026-11-20. What can I do?"}
+  - {id: sit-p057, q: "my kite buds 2 just stopped working, I bought them 5 months ago. I want to return them as defective"}
+  - {id: sit-p058, q: "My mistake, I typed my old apartment number in the delivery address and the carrier left the package at the old address. Tracking says delivered. Can you treat it as lost and send me a new one?"}
+  - {id: sit-p059, q: "I placed an order 20 minutes ago and the Cancel button is gone, why? Can I at least refuse the package when it arrives?"}
+  - {id: sit-p060, q: "Hi! I ordered from Germany but then realized I want it sent to my sister in France instead. It hasn't been packed yet, can you change it?"}
+  - {id: sit-p061, q: "hey I placed an order this morning and want to add a charger to it. it hasnt been packed yet. is that possible? thanks!"}
+  - {id: sit-p063, q: "My order says Payment authorized but my bank shows a pending charge. Have I been charged yet or not?"}
+  - {id: sit-p064, q: "my order has said Placed for more than 3 hours and nothing is happening. is it stuck?"}
+  - {id: sit-p065, q: "Something I ordered was backordered and I got an email saying the estimated ship date moved by 45 days. I'm not sure what to do about it."}
+  - {id: sit-p066, q: "I pre-ordered a Kite product at 249 dollars and before it shipped the price dropped to 219! Do I have to ask for the difference?"}
+  - {id: sit-p067, q: "Hi, my order was held for a security check and on 2026-11-18 I got an email asking me to confirm the delivery address. I haven't answered yet and it's now 2026-11-20. Is that a problem?"}
+  - {id: sit-p069, q: "I pre-ordered a Kite Watch S2 as a present but I changed my mind before it shipped. can I still cancel it?"}
+  - {id: sit-p070, q: "my cart is 38 dollars of products and I have a 5 dollar off promo code. I thought shipping would be free since 38 is over the free shipping limit?? why is it charging me"}
+  - {id: sit-p071, q: "if i have 38 in my cart is shipping free?"}
+  - {id: sit-p072, q: "Hi, I'm a Plus member in Georgia. Is my fast shipping free? And is the next-day option free too?"}
+  - {id: sit-p073, q: "I need next-day delivery. If I order at 2 p.m. Eastern on a Friday, when will it arrive? It's a gift and I'm in a hurry"}
+  - {id: sit-p074, q: "I live in Honolulu and I want a speaker with Express shipping. Is that possible?"}
+  - {id: sit-p075, q: "I have a PO box and I'd like to order a Kite Watch S with Next Day delivery. Can I?"}
+  - {id: sit-p076, q: "I'm ordering a 32-inch Arcwell monitor to my house in Michigan. I work days and nobody is home. How does delivery work with a big monitor like that?"}
+  - {id: sit-p077, q: "Bonjour, I live in an apartment block in Lyon and I want the carrier to get a signature. Is there also another way to keep the package safe?"}
+  - {id: sit-p078, q: "I want to send a big 32-inch Arcwell monitor to a parcel locker near my office in Belgium. Is that possible?"}
+  - {id: sit-p079, q: "Hello, I live in the Canary Islands and want to order with Express. Will delivery take the usual time?"}
+  - {id: sit-p080, q: "I'd like Next Day delivery to Spain for an order I make today. Is it possible?"}
+  - {id: sit-p081, q: "I want a power bank with 30,000 mAh and 3.7 volt cells and I plan to pay for Next Day delivery to Boston. Can that ship Next Day?"}
+  - {id: sit-p083, q: "my kite power bank has started to swell!! can i just send it back in a normal return box? im scared of it"}
+  - {id: sit-p084, q: "I want my Christmas gift speaker to arrive by December 24. I chose Standard shipping to Ohio. Today is November 20. Will it make it?"}
+  - {id: sit-p085, q: "I live in Anchorage and I need a gift to arrive by December 24 with the cheapest shipping. Is that doable?"}
+  - {id: sit-p086, q: "Hello, I live in Poland and I want a gift to arrive before Christmas with Express. When is the last chance to order?"}
+  - {id: sit-p087, q: "Hi, I'd like to get a big power bank of 150 Wh for my sister in Sweden for Christmas. Can you send that?"}
+  - {id: sit-p089, q: "I live in Canada and I want to order a Kite Speaker Max. Do you ship here?"}
+  - {id: sit-p090, q: "I live in the UK, but a friend in Germany can receive the package. Can Kitebox ship there? And can I return it from the UK afterwards?"}
+  - {id: sit-p092, q: "do you take american express? i want to pay with my amex"}
+  - {id: sit-p093, q: "can i pay in installments? how many payments are there and how often"}
+  - {id: sit-p094, q: "Hi, I'd like to pay for a 1,800 dollar order in installments. Can I do that?"}
+  - {id: sit-p095, q: "I have two gift cards and I want to pay the rest of a 700 dollar order in installments. Can I?"}
+  - {id: sit-p096, q: "My relatives gave me six Kitebox gift cards and I want to use all of them on one order. Also can I add a promo code on top?"}
+  - {id: sit-p097, q: "I placed an order 10 minutes ago with the wrong card!! can I swap the card?"}
+  - {id: sit-p098, q: "my order already shipped and I want to pay with another card instead. I also paid with SplitPay. please help"}
+  - {id: sit-p100, q: "Hi, I live in the US but my card is from a European bank. Can I still order, and in which currency would I pay?"}
+  - {id: sit-p101, q: "My aunt gave me a Kitebox gift card two years ago and I just found it in a drawer. I'm in the US. Did it expire?"}
+  - {id: sit-p102, q: "Hello, I bought a gift card in Ireland on 2024-03-10 and I haven't used it yet. Will it expire, and when?"}
+  - {id: sit-p103, q: "I have an old Kitebox gift card, can it expire?"}
+  - {id: sit-p104, q: "I bought a gift card on the US site while visiting New York, but I live in Germany. Can I use it for my German order?"}
+  - {id: sit-p106, q: "I bought a Kite Speaker Max for 149 dollars, it got here 5 days ago, and now I see it at 119. It's not a flash deal. Can I get the difference?"}
+  - {id: sit-p107, q: "my Kite Tab 11 was delivered 2026-11-03 and the price dropped on 2026-11-19. I want the difference back"}
+  - {id: sit-p108, q: "I bought a flash deal item with a countdown timer and a few days later the normal price went even lower. I want a price adjustment, this is annoying"}
+  - {id: sit-p109, q: "I bought a speaker at the normal price and a week later I saw a coupon code that makes it cheaper. Can I get a price adjustment for that price?"}
+  - {id: sit-p110, q: "I found the Kite Book 14 for less on a big electronics chain's own website and also from a marketplace seller on that same site. Which price will Kitebox match?"}
+  - {id: sit-p111, q: "I plan to buy on November 28 and I'll ask for a price match with another store's cheaper page. Will that work?"}
+  - {id: sit-p112, q: "Hello, I found a Kite product cheaper in another store in Italy. Can Kitebox match that price?"}
+  - {id: sit-p113, q: "saw a lower price at another shop, will you match it?"}
+  - {id: sit-p114, q: "I have two promo codes, 10 off and 20 off, can I use both on the same order? I also plan to use a gift card"}
+  - {id: sit-p115, q: "I have a 15 percent promo code. Can I use it to buy the yearly Kitebox Plus membership?"}
+  - {id: sit-p116, q: "My cart has 90 dollars of products plus 12 dollars shipping, so 102 total. I have a code for 20 dollars off 100 dollars and it won't apply. Why?"}
+  - {id: sit-p118, q: "I got an email confirming a 4K monitor at one tenth of its normal price! I assume the deal is locked in, right?"}
+  - {id: sit-p119, q: "A laptop I ordered at a mistaken price already shipped and Kitebox emailed me that it was an error. Do I have to pay the difference?"}
+  - {id: sit-p120, q: "I want to buy 12 of the same Kite cable on my personal account for my team, and then 3 more of a Holiday Event item, twice in two orders. Any problem with that?"}
+  - {id: sit-p121, q: "I'm thinking about Plus. Does paying monthly for a full year cost more than paying yearly?"}
+  - {id: sit-p122, q: "I bought yearly Plus on 2026-11-10 and used the free Express shipping on one order. Today, 2026-11-20, I want to cancel and get my money back. Can I?"}
+  - {id: sit-p123, q: "I pay 5.99 a month for Plus and now my statement shows 6.99. why? I'm on a budget"}
+  - {id: sit-p124, q: "I'd like my wife to enjoy my Plus benefits when she orders from her own account. Is that possible?"}
+  - {id: sit-p126, q: "Plus member here. Last month I spent 480 dollars on products plus 20 on shipping and I have no other points. How many points do I get?"}
+  - {id: sit-p127, q: "I got a reward on 2026-11-01. When does it expire?"}
+  - {id: sit-p129, q: "I earned points on 2026-11-18, when do they expire? Also can I use a reward to buy a gift card?"}
+  - {id: sit-p130, q: "Hi, I'm a student and I want to buy an Arcwell monitor with the student discount. Does that work?"}
+  - {id: sit-p131, q: "I have a verified student account and a 10 dollar promo code, can I use both on a Kite Book 14?"}
+  - {id: sit-p132, q: "I got verified as a student on 2025-11-15 and today there's no discount at checkout. what happened"}
+  - {id: sit-p133, q: "im 17 and in college, can i get the student discount? and how often can i use it"}
+  - {id: sit-p135, q: "I'd like to trade in my old laptop for cash. How do I do that?"}
+  - {id: sit-p136, q: "I accepted a trade-in quote on 2026-11-06 and haven't shipped the device yet. Today is 2026-11-20. Is that a problem?"}
+  - {id: sit-p137, q: "my old tablet still has a lock tied to my account and I already sent it in for trade-in. what now?"}
+  - {id: sit-p138, q: "You received my trade-in device on Monday 2026-11-16. When should I expect the gift card?"}
+  - {id: sit-p139, q: "I bought a Kite Tab 11 on 2026-10-15 and now, 2026-11-20, I want to add the protection plan. Can I still?"}
+  - {id: sit-p140, q: "I dropped my 400 dollar tablet and cracked the screen. I have a Kitebox Care plan. What do I pay to get it fixed?"}
+  - {id: sit-p142, q: "My 1,100 dollar laptop has a Care plan. I already made two accidental damage claims in the last 12 months and I just dropped it a third time. What happens?"}
+  - {id: sit-p143, q: "Hi, I live in the Netherlands and I want to protect my new laptop from drops with a Kitebox Care plan. Can I get one?"}
+  - {id: sit-p144, q: "can I buy a protection plan against accidental damage for my new tablet?"}
+  - {id: sit-p145, q: "My Kite Buds 2 Pro, which I bought 18 months ago, stopped charging by themselves, no drop or damage. I have a 3-year protection plan. Who covers the repair?"}
+  - {id: sit-p146, q: "I bought a Care plan on 2026-10-25 and I want to cancel it today, 2026-11-20. Do I get everything back?"}
+  - {id: sit-p147, q: "My laptop with a Care plan was stolen from my car. I want to make a claim."}
+  - {id: sit-p148, q: "dropped my tablet 5 weeks ago and only now thought about claiming under my Care plan. is it too late?"}
+  - {id: sit-p150, q: "My Kite Buds 2 Pro was delivered on 2025-09-15 and now the right earbud cuts out. Does the warranty still cover it?"}
+  - {id: sit-p151, q: "my Kite Watch S was delivered 2025-11-04 and the screen stopped responding. today is 2026-11-20. am I covered?"}
+  - {id: sit-p152, q: "my earbuds lost half their battery life after ten months, I think that's a defect. what can I do?"}
+  - {id: sit-p153, q: "Hi, I lost the left earbud of my Kite Buds 2 Pro and I'd like a new one. How much is it and what do I need to give you?"}
+  - {id: sit-p154, q: "I lost one earbud while out running. Could you replace it under warranty please?"}
+  - {id: sit-p155, q: "I wore my Kite Buds 2 Pro in the shower for weeks and now one earbud is dead. Can you fix it?"}
+  - {id: sit-p157, q: "My Arcwell monitor, which I got 3 months ago, has dead pixels. The return window is over for me. Who do I contact and what should I prepare?"}
+  - {id: sit-p158, q: "my kite charging cable frayed near the connector after eight months of daily use. I want a free replacement"}
+  - {id: sit-p159, q: "My 240 watt Kite Cable C-C 2 m, delivered 2025-12-01, stopped carrying data. I assume it has 2 years of warranty like the Pro products. Does it?"}
+  - {id: sit-p160, q: "I live in Spain. My Arcwell monitor, from 20 months ago, started flickering. The manufacturer's contact is not helpful at all. What are my rights?"}
+  - {id: sit-p161, q: "I'm in Italy. My Kite Speaker Max stopped working after 8 months and I was told the Kite warranty covers it anyway. Do I have to prove the problem was already there?"}
+  - {id: sit-p162, q: "I bought a Renewed Kite Book 14 and a Renewed monitor from another brand. How long is each covered?"}
+  - {id: sit-p164, q: "I read the safety notice about the white Kite Charge 30. The line starting with DC on the underside of my charger says 2523. Is mine affected?"}
+  - {id: sit-p165, q: "Hello, I live in Germany and the date code on my Kite Charge 30 is 2530. Do I need to stop using it?"}
+  - {id: sit-p166, q: "I got the white Kite Charge 30 in a bundle as a gift so I have no order number. The label shows a code in the affected range. What do I do?"}
+  - {id: sit-p167, q: "I have an affected Kite Charge 30 and I'd rather get my money back. Also, does contacting you about the recall void my warranty?"}
+  - {id: sit-p168, q: "I have an affected Kite Charge 30 and I'd like to recycle it through the free recycling program instead of mailing it back with a replacement label. Is that ok?"}
+  - {id: sit-p170, q: "my Kite power bank got really hot charging overnight and the case is a bit swollen. do I have to try the usual fixes first or can I go straight to a warranty claim?"}
+  - {id: sit-p171, q: "I typed my password wrong 5 times and now I'm locked out. How long does the lock last? And does the reset email link stay valid?"}
+  - {id: sit-p172, q: "I lost my phone and with it my authenticator app and my text messages, so I can't pass two-step verification. Can you switch it off for me right now in this chat?"}
+  - {id: sit-p173, q: "I got a password reset email I didn't ask for, and then an email about an order I never placed. It hasn't shipped. What's going on?"}
+  - {id: sit-p174, q: "got a text saying my package is held and I have to pay a small fee through a link to get it delivered. is this real?"}
+  - {id: sit-p175, q: "I want to delete my account today (2026-11-20). I have a pending warranty claim. When will everything be gone, and will my purchase records be wiped too?"}
+  - {id: sit-p176, q: "I want a copy of all the data Kitebox has about me. How long does that take?"}
+  - {id: sit-p177, q: "I chatted with your support bot. How long is my conversation stored, and is it used to train the bot?"}
+  - {id: sit-p178, q: "I have a Kite Cam Indoor 2K in my living room. When I call for help, can Kitebox staff watch the live video or my clips? That worries me."}
+  - {id: sit-p179, q: "I cancelled my Kite Cloud plan and I expect my camera clips to disappear immediately. Also, what happens to them if I delete my Kitebox account?"}
+  - {id: sit-p180, q: "Bonjour. I live in France and I want to phone a person about my order on a Sunday. Is that possible?"}
+  - {id: sit-p181, q: "I live in Ohio and I want to talk to someone on the phone at 9 p.m. Eastern on a Saturday. Can I?"}
+  - {id: sit-p182, q: "how do I call Kitebox on the phone about a problem"}
+  - {id: sit-p183, q: "I'm really unhappy with how chat support handled my problem. I want to complain to someone senior."}
+  - {id: sit-p184, q: "I can't make phone calls because I'm deaf. I need help from a real person about a delivery problem. How do I do that?"}
+  - {id: sit-p185, q: "I have an old router from another brand and some chargers I want to get rid of. Does Kitebox take them, and do I get any credit?"}
+  - {id: sit-p188, q: "Hi, my business account wants 12 of the same 20 dollar Kite cable in one order. What's the discount and the final price?"}
+  - {id: sit-p189, q: "I buy 5 chargers and 4 cables for my company and I have a promo code. I expect a bulk discount for 9 items, right?"}
+  - {id: sit-p190, q: "I got a quote for my company on 2026-11-04 and I'm trying to order on 2026-11-20. Is it still good?"}
+  - {id: sit-p191, q: "Hello, my charity has a tax exemption certificate and I want to buy tablets without tax from my personal account. Can I?"}
+  - {id: sit-p192, q: "I received my order on 2026-10-25 and the invoice shows my name instead of my company. Can I correct it today, 2026-11-20?"}
+  - {id: sit-p193, q: "Hallo, I live in Germany and I want my VAT number and company name on the invoice of a monitor I bought. How?"}
+  - {id: sit-p194, q: "I made my first purchase on 2026-10-25 and I want to opt out of the arbitration and class-action rules in the terms. It's 2026-11-20. Am I still in time?"}
+  - {id: sit-p195, q: "I live in Poland and I have a dispute with Kitebox. Where can I sue, and am I bound to arbitration?"}
+  - {id: sit-t001, q: "two laptops on your site look almost identical, the Kite Book 14 and the one with Pro on the end. I want the one that charges faster from the wall and stays under guarantee longer. which one?"}
+  - {id: sit-t002, q: "how much memory and storage do i actually get if i pick the Pro laptop instead of the normal kite book 14? broke student here so need to know"}
+  - {id: sit-t003, q: "If I order the Kite Book 14 will there be a charger in the box or do I have to buy one on top? first laptop I'm buying"}
+  - {id: sit-t004, q: "Hi, what do I get in the package with the Kite Book 14 Pro? I need to know if I have to buy a power adapter separately. Its for work"}
+  - {id: sit-t005, q: "which kite earbuds cancel outside noise AND can sit on a wireless charging pad? the cheap ones or the pro ones"}
+  - {id: sit-t006, q: "I have the Kite Buds Sport from last year and now I see theres a Sport 2. I want to listen on my phone and my laptop at the same time without re-pairing every time. does the new one do that and the old one not?"}
+  - {id: sit-t007, q: "I left the charging case of my Kite Buds Sport 2 on a bus, brilliant. Where do I order just the case?"}
+  - {id: sit-t008, q: "Sorry, this is embarrassing. The right earbud of my Kite Buds 2 Pro fell down a drain. Can I buy just one replacement and what would it cost?"}
+  - {id: sit-t009, q: "Dropped my Kite Buds 2 on the train. The case is gone but I still have both earbuds. How much is a new case?"}
+  - {id: sit-t010, q: "I need a new case for my pro 2 buds, I thought I'd grab the cheap case since they look the same. Will the 49 dollar one work?"}
+  - {id: sit-t011, q: "can i put my kite buds 2 case on a wireless charging pad like my friend does with hers?"}
+  - {id: sit-t012, q: "I put my phone on the Kite MagPad 15 but it charges really slowly. I'm using an old 10 watt wall plug. Why is that and what do I need?"}
+  - {id: sit-t013, q: "you sell that wireless charger that stands up at an angle, the stand one. what size wall charger do I need to get the fastest speed and how fast is that?"}
+  - {id: sit-t014, q: "Will the Kite MagPad Duo charge my Kite Watch S as well as my phone and earbuds?"}
+  - {id: sit-t015, q: "I'm buying the Kite Charge 65 for my laptop and my phone together. I thought 65 meant 65 watts on both plugs. I think mine is the one with two sockets. How much does the laptop really get when the phone is plugged in too?"}
+  - {id: sit-t016, q: "On my Kite Charge 100 Quad I plug the Kite Book 14 Pro into the first USB-C port and my phone into the third one. How many watts does the laptop get?"}
+  - {id: sit-t017, q: "I use a thin 60 W cable on my Kite Charge 100 Quad for my Pro laptop and it never gets to the speed on the box. Is the charger faulty??"}
+  - {id: sit-t018, q: "Which cable do I need for the Kite Charge 140 Trio? Is the cheap 1 m 60 W cable ok?"}
+  - {id: sit-t019, q: "My 2 TB Torvik drive is really slow with the 1 metre Kite cable that says 240 W on it. I thought the strongest cable would be the fastest!"}
+  - {id: sit-t020, q: "I plugged the USB-C to HDMI cable from Kitebox into my laptop to run a TV but my laptop isn't charging through it. Is it broken?"}
+  - {id: sit-t021, q: "I want a big power bank and I need it by next-day shipping. The 30K and the 27K Pro both look big. Which one can I get with the fastest shipping?"}
+  - {id: sit-t022, q: "I'm going to buy the biggest power bank Kite makes, the 40,000 one. How many watt-hours is it and can I just take it on the plane?"}
+  - {id: sit-t023, q: "My Kite Bank 10K is plugged into the wall charging and I also plugged my phone into it at the same time. The phone doesnt charge. Is it broken?"}
+  - {id: sit-t024, q: "is the Kite Bank 5K Mini the same as the Mag 5K? I want one that sticks to the back of my phone"}
+  - {id: sit-t025, q: "whats the real difference between the Kite Bank 20K and the 20K Pro? Both are 20,000 so why pay 20 dollars more?"}
+  - {id: sit-t026, q: "How long will my empty Kite Bank 20K take to fill up with a 30 W charger?"}
+  - {id: sit-t027, q: "my power bank keeps cutting out when I charge my earbuds case. works fine with my phone. why?"}
+  - {id: sit-t028, q: "All four lights on my Kite power bank blink twice and then everything goes dark when I plug my laptop in. What does that mean?"}
+  - {id: sit-t029, q: "the four lights on my power bank are all flashing together and it wont charge anything. I left it in the car in the sun. what do I do"}
+  - {id: sit-t030, q: "my kite power bank is totally dead, I press the button and nothing happens. how do I reset it?"}
+  - {id: sit-t031, q: "I use my Kite Bank 20K Pro for my Kite Book 14 Pro and it charges way slower than at home with the wall charger and sometimes barely gains anything while I work. Is it defective?"}
+  - {id: sit-t032, q: "The Kite Home app shows E03 when I try to add my new smart plug. My router only has one wifi name. What do I do?"}
+  - {id: sit-t033, q: "I bought a Kite Plug from my neighbour and the app says E06 when I try to add it. what does that mean?"}
+  - {id: sit-t034, q: "my Kite Plug switched itself off and the app shows E07. I had a 2000 watt space heater plugged into it. I'm in the US. what's wrong"}
+  - {id: sit-t035, q: "Hi, I live in Germany. Can I use a 2200 watt kettle with the Kite Plug without problems?"}
+  - {id: sit-t036, q: "how do I factory reset my Kite Plug?"}
+  - {id: sit-t037, q: "my colour bulb has no button and no reset hole. how do I wipe it so I can start the setup again?"}
+  - {id: sit-t038, q: "I changed my wifi name and now my indoor camera is offline. How do I reset it?"}
+  - {id: sit-t039, q: "my home internet is only the fast kind of wifi, 5 GHz, and I want to buy the indoor camera. will it work?"}
+  - {id: sit-t040, q: "my university wifi makes me tick a login page in the browser first. can i use the Kite smart plug in my room with it?"}
+  - {id: sit-t041, q: "Does the Kite door sensor need its own special hub box? I only have a Kite plug."}
+  - {id: sit-t042, q: "how many door and motion sensors can I hang off one Kite camera or plug, and how far away can they be?"}
+  - {id: sit-t043, q: "I have a 2 metre strip light and I want a 4 m run. Can I just buy a second 2 m one and join them? Or should I cut the 5 m one to size?"}
+  - {id: sit-t044, q: "How long does my outdoor camera take to charge from empty, and at what battery level does the app start warning me?"}
+  - {id: sit-t045, q: "my outdoor camera diagnostics list shows OD-301 again and again. the camera is at the far end of my garden"}
+  - {id: sit-t046, q: "the camera isn't recording and the app says OD-320. I've got a 128 GB card in it"}
+  - {id: sit-t047, q: "I have a 512 GB microSD from my old phone. Can I use it in my Kite indoor camera?"}
+  - {id: sit-t048, q: "Winters here drop to minus 25 Celsius. Is the Kite outdoor camera ok with that?"}
+  - {id: sit-t049, q: "I pre-ordered the Kite Doorbell 2K but my doorbell transformer says 8 V on the label. Will it work and what can I do?"}
+  - {id: sit-t050, q: "When does the pre-ordered doorbell arrive, and can I use my own SD card in it for recordings?"}
+  - {id: sit-t051, q: "I've got an indoor cam and an outdoor cam and I want the cloud history on both. Is it one subscription for everything? What do I pay a month?"}
+  - {id: sit-t052, q: "my kite buds 2 won't connect to my phone anymore. how do I reset them?"}
+  - {id: sit-t053, q: "how do i reset my kite buds pro 2 i think thats what theyre called, the ones with noise cancelling"}
+  - {id: sit-t054, q: "the left earbud wont charge in the case, it just stays dead. I even tried the big ear tips that I like. what should I check?"}
+  - {id: sit-t055, q: "the light on my earbud case keeps blinking red when I put the buds in. is it broken??"}
+  - {id: sit-t056, q: "My Kite Buds 2 Pro diagnostics show AU-110. My music keeps jumping around between my laptop and my phone."}
+  - {id: sit-t057, q: "my earbuds suddenly stopped noise cancelling and the app says AU-160"}
+  - {id: sit-t058, q: "I plugged my Kite Over-Ear 700 into my laptop with the aux cable and there's no sound, and the diagnostics say AU-140. help"}
+  - {id: sit-t059, q: "I tried to link my speakers for a party and one of them won't join. The app says AU-150."}
+  - {id: sit-t060, q: "people on calls can't hear me when I use my Kite Over-Ear 700 with the little jack cable. It works fine over bluetooth tho"}
+  - {id: sit-t061, q: "how do i reset my big kite headphones? the ones with the two ear cups, the 700"}
+  - {id: sit-t062, q: "I only have ten minutes before I leave and my Over-Ear 700 is empty. How long will music last after a ten minute charge?"}
+  - {id: sit-t063, q: "What's the difference between the Kite Over-Ear 300 and the 700? My cousin said one of them doesn't cancel noise."}
+  - {id: sit-t064, q: "I have a Kite Speaker Max and I want to buy a Kite Speaker Mini so they all play the same song together. Is that possible?"}
+  - {id: sit-t065, q: "I have the old Mini speaker and I just bought the newer Mini 2. Can I make a stereo pair out of one of each?"}
+  - {id: sit-t066, q: "MY KITE SPEAKER MAX FELL INTO THE POOL. is that ok? how deep and for how long can it handle?"}
+  - {id: sit-t067, q: "I'm switching to a new phone. How do I get my Kite Watch S to pair with it?"}
+  - {id: sit-t068, q: "my Kite Watch S wont charge on its puck. the app log says WR-510. I'm a sweaty gym person so maybe that's it?"}
+  - {id: sit-t069, q: "my Kite Watch S says WR-520 before my run. whats wrong"}
+  - {id: sit-t070, q: "I'm using the Kite Band 2 and my rides don't record a route. It says WR-521."}
+  - {id: sit-t071, q: "I'd like to go running without my phone and still get the route on a map. Do both the Kite Watch S and the Kite Band 2 do that?"}
+  - {id: sit-t072, q: "The advert says the Kite Watch S lasts 7 days but mine is dead in 3. I keep the always-on display on. And how long would it last if I turn the battery saver on?"}
+  - {id: sit-t073, q: "I just went swimming and now my Kite Watch S touch screen won't react, and the app log says WR-540."}
+  - {id: sit-t074, q: "Can I put a leather strap from another brand on my Kite Watch S? If not, how much is an official one?"}
+  - {id: sit-t075, q: "Hi, I lost the charging disc of my Kite Watch S while travelling. Does Kitebox sell a new one and for how much?"}
+  - {id: sit-t076, q: "I lost the large ear tip of my pro buds, can I buy just one tip? And which set would I get?"}
+  - {id: sit-t077, q: "My Kite Book 14 Pro froze completely. Settings > About shows KL14P. How long do I hold the power button to force a restart?"}
+  - {id: sit-t078, q: "my kite tab 11 screen is stuck. how long do I hold power to restart it?"}
+  - {id: sit-t079, q: "The light on the side of my Kite Book 14 Pro slowly pulses amber while charging. Is my charger bad?"}
+  - {id: sit-t080, q: "I connected three monitors to my Kite Book 14 and the third one shows nothing and the laptop logs LT-420."}
+  - {id: sit-t081, q: "my Kite Book keeps showing LT-411. what does it want from me? I'm a photographer so my drive is pretty full"}
+  - {id: sit-t082, q: "My Kite Tab 11 charges slowly and Settings > Battery > Charging diagnostics says CH-201. I'm using a 20 watt charger."}
+  - {id: sit-t083, q: "CH-230 appears on my Kite Book when I charge it with the Duo along with my phone"}
+  - {id: sit-t084, q: "I have the small Kite Tab 8 and I want the pen like my sister has. Does the Kite Pen work with it?"}
+  - {id: sit-t085, q: "Can I add a microSD card to the Kite Tab 11 to get more room? Which sizes does it come in?"}
+  - {id: sit-t086, q: "I run my Kite Book 14 through the Kite Dock 9-in-1 with just the 65 W Kite Charge 65 Duo. How much power does the laptop get through the dock?"}
+  - {id: sit-t087, q: "I have a MacBook-style computer and I want to use two different screens through the Kite Dock 9-in-1. Does that work?"}
+  - {id: sit-t088, q: "the status light on my Kite Dock keeps flashing amber. what is it trying to tell me?"}
+  - {id: sit-t089, q: "I need a USB-C hub with a network cable socket. I saw the 7-in-1 and the 9-in-1, which one has Ethernet?"}
+  - {id: sit-t090, q: "My Arcwell 27Q is supposed to do 165 Hz but I only get 144 with my HDMI cable. Is the monitor broken?"}
+  - {id: sit-t091, q: "there are two 27 inch Arcwells at different prices. is the cheaper 27F also a sharp gaming one like the 27Q?"}
+  - {id: sit-t092, q: "my Arcwell monitor says 'No signal' with code AW-10 even though my computer is on"}
+  - {id: sit-t093, q: "my Arcwell went dim and shows AW-20 after a long session with the brightness maxed out"}
+  - {id: sit-t094, q: "the light on my Arcwell monitor is orange and nothing shows on screen"}
+  - {id: sit-t095, q: "Will the Arcwell 32U charge my Kite Book 14 Pro through its USB-C port at full speed?"}
+  - {id: sit-t096, q: "How do I update the firmware on my Arcwell 27Q? I don't see a menu entry to install it."}
+  - {id: sit-t097, q: "just unboxed my Novaro AX3000. what address do I type in the browser to get to the settings?"}
+  - {id: sit-t098, q: "the status light on my Novaro router is solid red"}
+  - {id: sit-t099, q: "my router admin page shows NW-101 under Status. is that bad?"}
+  - {id: sit-t100, q: "one of my mesh units has a solid amber light in the bedroom"}
+  - {id: sit-t101, q: "My house is about 400 square metres. Should I get the Novaro mesh 2-pack or the 3-pack?"}
+  - {id: sit-t102, q: "what's the point of the AX5400 router compared with the AX3000? I thought they were both wifi 6"}
+  - {id: sit-t103, q: "I have a Novaro AX3000 and the Kite Plug setup keeps failing with E03. How do I fix it on this particular router?"}
+  - {id: sit-t104, q: "My Kite Buds 2 Pro say firmware 2.3.0 in the app. When I answer a call the sound takes ages to move from my laptop to my phone. Is it fixed anywhere?"}
+  - {id: sit-t105, q: "my Kite Watch S is on 1.5.0 and my 15 minute nap isn't showing in the sleep screen. is that a bug?"}
+  - {id: sit-t106, q: "My Kite Watch S shows 1.4.2. Should I bother with the update? What's the latest and what changed?"}
+  - {id: sit-t107, q: "my Kite Cam Indoor 2K went offline in the app right after I updated to 3.4.0"}
+  - {id: sit-t108, q: "My Kite Book 14 Pro is on firmware 2.1.0 and when I wake it up, my third screen takes forever to come back."}
+  - {id: sit-t109, q: "My Kite Book 14 Pro is on 2.0.1. Can I install the 1.8.0 update I see on the page?"}
+  - {id: sit-t110, q: "Four of my Kite Speaker Max are on 1.3.2 and one is stuck on 1.2.1 and won't join the others. Why?"}
+  - {id: sit-t111, q: "Does my plug turn back on by itself after an overheat? I'm on Kite Plug firmware 1.3.2. I worry about it overheating"}
+  - {id: sit-t112, q: "My Arcwell 27Q says V1.04 in the menu and the screen flickers during game loading screens. Is there anything I can do?"}
+  - {id: sit-t113, q: "my outdoor camera app doesn't show the Detection type setting for People or Vehicles. my Kite Home app is 3.7.0"}
+  - {id: sit-t114, q: "my Novaro router update has been stuck at 99% for a while. should I unplug it?"}
+  - {id: sit-t115, q: "people say there's a Diagnostics screen with error codes in the Kite app for my earbuds but I can't see it. My app is version 6.1.0."}
+  - {id: sit-t116, q: "The Kite Book update won't start. Battery is at 35% and it's not plugged in."}
+  - {id: sit-t117, q: "The label on the bottom of my white Kite phone charger says DC 2523. Is that one of the dangerous ones?"}
+  - {id: sit-t118, q: "My Kite Charge 30 has DC 2530 printed on it. Do I need to do anything about the recall?"}
+  - {id: sit-t119, q: "my charger says DC 2528. is that in or out of the recall? and what about 2518?"}
+  - {id: sit-t120, q: "I can't read the tiny label on my white 30 watt Kite charger, it's worn off. Is it safe to keep using?"}
+  - {id: sit-t121, q: "The charger from the recall was a gift in a bundle so I don't have an order number. Can I still get a replacement?"}
+  - {id: sit-t122, q: "My charger code is DC 2521 and I asked for the free replacement. When does it come, and what date code will the new one have?"}
+  - {id: sit-t123, q: "I'd rather just have my money back than a new Kite Charge 30. Is that allowed?"}
+  - {id: sit-t124, q: "I've got the Kite 65 Duo with a MagPad plugged into it, plus a power bank. I heard about a Kite charger recall. Do I need to check all of these?"}
+  - {id: sit-t125, q: "Until when can I still get my Kite Charge 30 swapped for free?"}
+  - {id: sit-t126, q: "I got an email about the Kite Charge 30 from Kitebox. Does that mean mine is definitely a bad one?"}
+  - {id: sit-t127, q: "My Kite Charge 30 has DC 2524. While I wait for the replacement, can I keep using it overnight for my phone? And will contacting you hurt my warranty?"}
+  - {id: sit-t128, q: "My Kite Keys won't connect to the third computer. I use all three slots. How do I pair it again?"}
+  - {id: sit-t129, q: "I tried my 512 GB memory card in a Kite camera and the notice I got says ST-621"}
+  - {id: sit-t130, q: "My Torvik SSD says ST-611 and wants to format it, but my holiday photos are on it!! what do I do"}
+  - {id: sit-t131, q: "my portable SSD keeps disconnecting and reconnecting while I copy files. it's on a cheap USB hub"}
+  - {id: sit-t132, q: "I want to give the Kite Buds Sport as a present but the person might have sweaty runs. Can they wear them in the rain, and what if they don't like them after opening?"}
+  - {id: sit-t133, q: "I use my Kite Bank 20K Pro every day. How long is it under warranty compared with the plain 20K? And what happens when the capacity drops?"}
+  - {id: sit-t134, q: "my kite cable frayed at the end after 8 months. Is that covered by warranty?"}
+  - {id: sit-x001, q: "Hello. My Kite Book 14 was delivered 18 days ago. I took it out of the box and used it for a bit but I don't like it. Can I send it back for my money?"}
+  - {id: sit-x002, q: "I have the yearly Plus membership. I bought a Kite Tab 11, it arrived 25 days ago and I've used it a lot. Plus gives 60 days on everything as far as I know, so I'd like to return it now."}
+  - {id: sit-x003, q: "Hello, I live in the Netherlands. I bought a Kite Tab 11, opened and used it, it was delivered 20 days ago. It doesn't fit how I work and I'd like to send it back. Is that possible?"}
+  - {id: sit-x004, q: "Hello, I live in Spain. My Kite Book 14 laptop come 10 days ago and I already start to use it. Can I still send it back? And do you take any fee because the laptop is used?"}
+  - {id: sit-x005, q: "I'm sending back an unopened Kite Speaker Max in the US because the sound isn't what I hoped for. How much gets taken off my refund for the postage? A coworker said about six dollars."}
+  - {id: sit-x006, q: "us here. whats the monthly price for plus if i dont do the yearly one"}
+  - {id: sit-x007, q: "I live in Belgium and want to try the monthly Plus membership. How many euros is it each month?"}
+  - {id: sit-x008, q: "Ciao! I want to buy a 300 euro product and pay it off in parts instead of all at once. A friend told me this option doesn't exist for people in Europe. Is it true?"}
+  - {id: sit-x009, q: "Hi, I live in Germany and I'm going to buy a Kite Book 14 Pro and want to pay in installments. How many payments would there be, how far apart, and when does the first one come out?"}
+  - {id: sit-x010, q: "I bought a Kite Tab 11 with 128 GB but want the 256 GB one instead, and I started a swap online. Is the new one sent right away or only after you get the old one back?"}
+  - {id: sit-x011, q: "im in france, swapping my black Kite Speaker Max for the other color. I post the old one back tomorrow. how long until the new speaker is shipped?"}
+  - {id: sit-x012, q: "I have 30 dollars of cables in my cart, I'm in the US. Is postage free or not?"}
+  - {id: sit-x013, q: "I have 38 dollars of stuff in my cart in the US and a coupon that takes 5 off. An older help page said a lower number so I'm sure shipping will be free. Is it?"}
+  - {id: sit-x014, q: "Hello. I live in Austria and I have 38 euros of items in my basket. Does the delivery cost something?"}
+  - {id: sit-x015, q: "Hi, I live in Ireland and I want a present to arrive before Christmas. My basket is 36 euros. Is postage free, and what is the last day to order with the cheap shipping?"}
+  - {id: sit-x016, q: "I'm giving a Kite Book 14 laptop as a Christmas present and I expect it to be delivered on December 3. I hope the holiday return rule means it can be sent back until the end of January even if it's opened. Is that right?"}
+  - {id: sit-x017, q: "A Kite Speaker Max arrived on November 12 as an early present. I saw a help page saying holiday gifts can be returned until the end of January 2026, so what's the real last day?"}
+  - {id: sit-x018, q: "I live in Pennsylvania and want to order a gift with the normal, cheaper delivery so it's there by Christmas Eve. What's the last day to order?"}
+  - {id: sit-x019, q: "I pay for the membership and want to use the faster free delivery for a present. Until what date and time can I still order for Christmas Eve?"}
+  - {id: sit-x020, q: "Hello, I live in Poland. I want to order presents with the normal postage. What is the last order day so it all arrives before Christmas Eve?"}
+  - {id: sit-x021, q: "Hi, I live in the Netherlands and want the fast delivery option for a Christmas present. Until which day and which hour can I place the order?"}
+  - {id: sit-x022, q: "I live in Anchorage, Alaska, and I'd like a gift to be there before Christmas. What's the last day to order? I know shipping here is always late"}
+  - {id: sit-x023, q: "Hello, I live on Tenerife in the Canary Islands and I want a present to arrive before Christmas. What is the last day to order?"}
+  - {id: sit-x024, q: "Hi, I live in Sweden and I'll spend about 400 euros on Christmas presents. I'd like to pay in several smaller payments. Is that possible and how would it work?"}
+  - {id: sit-x025, q: "I bought a Kite Tab 11 (128 GB, $349) in the US, opened and tried it, it was delivered 12 days ago and I want to send it back because it's too big. Is that still allowed, and about how much money would I get back, ignoring sales tax?"}
+  - {id: sit-x026, q: "someone on the community forum said the return postage in the US is $5.95 and comes out of the refund. I'm sending back an unopened speaker because I changed my mind. What's the right amount?"}
+  - {id: sit-x027, q: "I opened a pair of Kite earbuds in the US. No problem with them, they just feel uncomfortable. A forum comment said earbuds can be returned within 30 days even when opened. I want to return them, ok?"}
+  - {id: sit-x028, q: "I got a Kite Tab 11 20 days ago, opened and used. I read on the forum that the short window is only for tablets that have been turned on and activated, so I think the full 30 days still applies to me. I want to send it back."}
+  - {id: sit-x029, q: "I LIVE IN GERMANY AND I'M ABOUT TO SEND BACK AN OPENED TABLET. SOMEONE ON THE FORUM SAID THEY WERE CHARGED 52 EUROS AS A FEE FOR OPENING IT. WILL THAT FEE BE TAKEN FROM MY MONEY TOO?"}
+  - {id: sit-x030, q: "I ordered a speaker 36 days ago and it was delivered 21 days ago. A forum comment said the time to return counts from the day you order. Is it already too late?"}
+  - {id: sit-x031, q: "I bought a bundle with a speaker and a charger together and I only want to send back the charger. A forum member said that works and that the charger is refunded at its normal separate price. Is that right?"}
+  - {id: sit-x032, q: "I placed an order three hours ago by mistake. A forum member says you can cancel until the delivery company picks the parcel up, so I have a day or two. I want to cancel it now!"}
+  - {id: sit-x033, q: "Hello, I live in Portugal and I want to buy the accident protection plan for a new tablet. I read on the forum that it's sold in the EU too, through the account within 30 days. Is that so?"}
+  - {id: sit-x034, q: "I have three white Kite Charge 30 chargers. I heard on the forum that every one ever sold is recalled and all must be thrown away. One of them has 2603 on the underside label. Is that one affected?"}
+  - {id: sit-x035, q: "I have a Kite Charge 65 Duo with two ports that charges my laptop. Someone on the forum said it's part of the charger recall and I can ask for a free one. Should I stop using it?"}
+  - {id: sit-x036, q: "I'm in the US and I found a Kitebox gift card from 14 months ago in a drawer. A forum post says these cards run out after a year so I assume it's dead. Can I still use it?"}
+  - {id: sit-x037, q: "A big gift arrived on November 18. A forum member said the holiday return period for gifts ends January 15. What's the actual last day to return it?"}
+  - {id: sit-x038, q: "I'm thinking about a Kite Book 14 sold as renewed. I read on the forum that the guarantee on these used-and-checked Kite items is only 90 days. How long is the guarantee really?"}
+  - {id: sit-x039, q: "I typed the wrong password five times and now I can't sign in. A forum member said you're locked for 24 hours. I need to get in sooner. How long does it really take?"}
+  - {id: sit-x040, q: "I asked for a new password email and only opened it after a few hours. The link doesn't work. A forum post said the link lasts a whole day, so I think something else is wrong."}
+  - {id: sit-x041, q: "I pay for the yearly membership. A forum member said you can pick the fastest next-day delivery at checkout for free as a member. Is the next-day option free for me?"}
+  - {id: sit-x042, q: "I get all my mail at a PO box and I want the quicker, paid delivery for a monitor stand. A forum post says choosing a different delivery company makes the faster option show up for PO boxes. Is that true?"}
+  - {id: sit-x043, q: "I live in Honolulu and want the faster 1-3 day delivery. A forum comment said Hawaii gets it like everyone else since it's part of the US. Can I?"}
+  - {id: sit-x044, q: "I want to buy the biggest Kite power bank, the one the size of a brick, and have it in 2 days. A forum post says you can ask in the chat for the fast delivery to be added by hand even for the big batteries. Can you do that?"}
+  - {id: sit-x045, q: "My speaker, bought in the US, dropped in price 20 days after it was delivered. A forum member said the price difference is refunded for 30 days, same as for returns. I want the difference back."}
+  - {id: sit-x046, q: "I plan to order a monitor on November 28, during your big holiday sale, and I see it cheaper on another big retailer's own website. A forum member said price matching still works that week if you send the link in chat. I want a match."}
+  - {id: sit-x047, q: "I'm considering the Kite Buds 2 Pro. A forum comment said Pro models only have the same one-year guarantee as other Kite products. How long is the guarantee on the Pro model?"}
+  - {id: sit-x048, q: "I sent a pair of speakers back and paid by credit card. A forum comment said every refund is back on the card within a day of the warehouse scanning it. It's been 3 days and nothing shows up. Did something go wrong?"}
+  - {id: sit-x049, q: "I had a five dollar reward in my account and now it's gone from checkout. It was created about two months ago. A forum post said such rewards never run out so this must be a bug. is it?"}
+  - {id: sit-x050, q: "I have a $100 Kitebox gift card and I want to put it on a $600 laptop order and pay the rest in four parts. A forum member said that works if the gift card is applied first. True?"}
+  - {id: sit-x051, q: "I'm a verified student and I have a coupon from a newsletter. A forum comment said both can be used together for 25 percent off. Does that work?"}
+  - {id: sit-x052, q: "I returned a laptop that cost $899 plus sales tax. A forum comment said the tax is never given back, only the sticker price, because it was already sent to the state. Is the tax part of my money back or not?"}
+  - {id: sit-x053, q: "Hello, I want to sell my old Kite Book to the company. A forum post said you pay by bank transfer within a week if I give my IBAN in the form. How does it work and when does the money arrive?"}
+  - {id: sit-x054, q: "I have a welcome coupon and a newsletter coupon. A forum member said both work if one is entered at the start and the other at the payment step. I want to use both on one order."}
+  - {id: sit-x055, q: "Hi, I live in Finland and I want a normal-speed order to arrive for Christmas. A forum thread from last year said the last order day is December 12, so I planned to follow the same date this year. Is that right?"}
+  - {id: sit-x056, q: "I'm swapping a Kite Tab 11 for another color. A forum member said you only send the new one after the old one gets to the warehouse, about a week. How long will the swap take?"}
+  - {id: sit-x057, q: "I live in Denver and I'd like to walk into a shop and hold the Kite Book laptop before I pay. Where is the nearest Kitebox shop?"}
+  - {id: sit-x058, q: "Hi, I'm writing a school report about online electronics shops. Who runs Kitebox and who is the boss of the company?"}
+  - {id: sit-x059, q: "I edit video on my laptop and need to plug in a very fast external drive. I'm looking at the Kite Book 14 Pro, does one of its USB-C ports do Thunderbolt?"}
+  - {id: sit-x060, q: "I have a high-end music phone and want to know which high-quality bluetooth audio formats the Kite Over-Ear 700 can receive, like LDAC or aptX"}
+  - {id: sit-x061, q: "My son wants to wear the Kite Over-Ear 700 headphones while playing on his PlayStation 5. Do they connect to it?"}
+  - {id: sit-x062, q: "I want to buy the big Kite Speaker Max for the kitchen and talk to it to ask Alexa for the weather. Does it work with Alexa?"}
+  - {id: sit-x063, q: "iphone user here, thinking of Kite Buds 2 Pro. does saying hey Siri through the earbuds work, so I can control calls and music by voice?"}
+  - {id: sit-x064, q: "I'm comparing portable speakers in a spreadsheet and I have everyone's battery size in mAh except the Kite Speaker Max. How many mAh is its battery?"}
+  - {id: sit-x065, q: "Hi, I'm buying a pair of earbuds as a birthday present and I'd like the box to arrive already wrapped with a card. How do I add that at checkout?"}
+  - {id: sit-x066, q: "I'm a high school teacher and I'd like a cheaper price on a tablet for my classroom. Is there a discount for people who teach?"}
+  - {id: sit-x067, q: "I'm currently serving in the army. Is there a special price for soldiers on a Kite Book laptop?"}
+  - {id: sit-x068, q: "I'm buying a simple tablet for my 72-year-old grandmother. do older people get a cheaper price?"}
+  - {id: sit-x069, q: "I want a Kite Book laptop but my budget is tight right now. I'll wait for the next big sale after the holidays. When does that sale start, January or February?"}
+  - {id: sit-x070, q: "Hello, I'm deciding between buying now or waiting a year. What are the dates of the big end-of-November sale next year, 2027?"}
+  - {id: sit-x071, q: "I want to buy the Kite Watch S and use it to tap and pay at a shop checkout while I'm running, I hate carrying a wallet. Is that possible?"}
+  - {id: sit-x072, q: "Hi, I'm deciding between the over-ear and the in-ear Kite headphones for the noisy train. How many decibels of noise does each of them block?"}
+  - {id: sit-x073, q: "Good day. I would like a paper copy of the full terms and conditions in the mail for my records. How do I order one?"}
+  - {id: sit-x074, q: "I'm about to buy a Kite Book 16 laptop and want to add the accident protection plan. How many dollars does the 2-year plan cost for that laptop?"}
+  - {id: sit-x075, q: "I need 30 Kite Book laptops for new employees and I want each one to arrive with our company's own programs already installed. Does Kitebox do that before shipping?"}
+  - {id: sit-x076, q: "I hold a lot of coins and would like to pay for a monitor with bitcoin. Is that accepted at checkout?"}
+  - {id: sit-x077, q: "I always use Klarna in other shops. Can I choose Klarna or Afterpay to pay for a tablet here?"}
+  - {id: sit-x078, q: "Hello, I love your products and I'd like to work for the company. Where can I see open jobs in the customer support team?"}
+  - {id: sit-x079, q: "I make tech videos with about 20,000 followers and I want to earn a commission when viewers buy through a link. How do I join a program for that?"}
+  - {id: sit-x080, q: "I want to leave my phone at home when I go jogging and still get calls on the Kite Watch S. Can it take a mobile plan of its own?"}
+  - {id: sit-x081, q: "I want to use the Kite Tab 11 on long train rides without wifi. Is there a version with a SIM card slot for mobile internet?"}
+  - {id: sit-x082, q: "I run a home server and want to pull the video stream of the Kite Cam Indoor 2K into it with a standard stream address instead of the app. Does the camera offer that?"}
+  - {id: sit-x083, q: "My whole family uses iPhones and the Home app. Can the Kite Cam Outdoor 2K be added there, or only in the Kite app?"}
+  - {id: sit-x084, q: "I'm a software developer and I want to wipe the Kite Book 14 Pro and install Linux on it. Does the laptop support that?"}
+  - {id: sit-x085, q: "I want the Kite Book 14 Pro but I may want more memory in two years. Can the owner swap the memory or the disk for bigger ones later?"}
+  - {id: sit-x086, q: "I care about the climate. How much carbon is released in making and shipping a Kite Tab 11, and does the company report it?"}
+  - {id: sit-x087, q: "I'm never home on weekdays. Can a package be delivered on a Saturday, or in the evening after 6 p.m.?"}
+  - {id: sit-x088, q: "my Kite Book 14 screen cracked after the guarantee ran out and I have no protection plan. How many dollars would you charge to repair the screen?"}
+  - {id: sit-x089, q: "I have an old 2022 laptop in good condition. How many dollars would you give me for it in the trade-in program? Just want a number before I bother"}
+  - {id: sit-x090, q: "Hallo, I live in Austria and English is difficult for me. Can support staff chat with me in German?"}
+  - {id: sit-x091, q: "I want to listen to local radio stations on the Kite Speaker Max and also plug an old music player into it with a cable. Does it have a radio and a cable input?"}
+  - {id: sit-x092, q: "I live 20 minutes from your Ohio warehouse. Can I drive there and collect my order myself to avoid shipping costs? How do I arrange that?"}
+  - {id: sit-x093, q: "I see the Kite Charge 65 Duo on other big websites. Is the same charger sold on Amazon or in other stores, and does it come with the same guarantee there?"}
+  - {id: sit-x094, q: "I bought a Kite Charge 65 Duo in the US and I'll move to Europe soon. Can I plug it directly into the wall there, or do I need some kind of voltage converter?"}
+conversations:
+  - id: conv-p001
+    user_turns: ["how much does it cost to send something back if i just changed my mind?", "ok and what if i lived in spain, same thing?"]
+  - id: conv-p002
+    user_turns: ["hi, from what order total is the normal delivery free?", "thanks. and for my mum in France, is it the same amount?"]
+  - id: conv-p003
+    user_turns: ["How does paying in installments work for an order?", "Ok. Does it work the same way in Germany?"]
+  - id: conv-p004
+    user_turns: ["does a gift card expire?", "Sorry, I should have said, I actually bought the card on the Irish version of the site for my cousin. Does that change anything?"]
+  - id: conv-p005
+    user_turns: ["can I return earbuds I already opened?", "ok thanks. My sister lives in Italy, what would apply to her?"]
+  - id: conv-p006
+    user_turns: ["Is a fee taken if I return a laptop that's already opened?", "Is it the same in the Netherlands?"]
+  - id: conv-p007
+    user_turns: ["How much is the fast delivery and how quick is it?", "and what would that be for a friend in Belgium?"]
+  - id: conv-p008
+    user_turns: ["oh no lost one earbud of my kite buds 2. how much for a single replacement?", "and what about the Pro one?"]
+  - id: conv-p009
+    user_turns: ["How long is the guarantee on the Kite Buds 2?", "And the Pro version?", "so if I lose one of those earbuds, is that covered, and what would a new one cost?"]
+  - id: conv-p010
+    user_turns: ["how do I force restart a frozen Kite Book 14?", "is the Pro one the same?"]
+  - id: conv-p011
+    user_turns: ["how many devices can the Kite Buds 2 remember?", "and the over-ear headphones?"]
+  - id: conv-p012
+    user_turns: ["Can the Kite Bank 20K power bank be sent with the fast delivery?", "And the 30K one?"]
+  - id: conv-p013
+    user_turns: ["how long does the Kite Buds 2 case take to charge?", "ok and the Pro case if I put it on a wireless charging pad?"]
+  - id: conv-p014
+    user_turns: ["How long does a Kite Bank 20K take to recharge from empty?", "and the 20K Pro?"]
+  - id: conv-p015
+    user_turns: ["How long do I have to return a Kite Speaker Max?", "And if I have the paid membership?", "does the same apply to the laptop I'm also buying?"]
+  - id: conv-p016
+    user_turns: ["how long till a refund shows up if I paid with a credit card?", "and if I paid with PayPal?", "ok. And the part of the order that I paid with a gift card?"]
+  - id: conv-p017
+    user_turns: ["I placed an order 30 minutes ago, can I still cancel it?", "Thanks. Could I change the address instead?", "Actually the gift is going to my brother in Canada, so would that work?"]
+  - id: conv-p018
+    user_turns: ["What does the paid membership cost?", "Is there a free trial?", "Does it include free Next Day delivery too?"]
+  - id: conv-p019
+    user_turns: ["The speaker I got 10 days ago has dropped in price. Do I get the difference?", "What if the lower price was a Flash Deal?", "And would you match a cheaper price in another store?"]
+  - id: conv-p020
+    user_turns: ["What does the student discount give?", "does it work on the Arcwell monitor?", "What about a Kite Book, can I add a promo code to that order too?"]
+  - id: conv-p021
+    user_turns: ["What is Kitebox Care and when do I have to buy it?", "What's the deductible on a 349 dollar tablet?", "And for 79 dollar earbuds?"]
+  - id: conv-p022
+    user_turns: ["how long is the warranty on the Kite Cam Outdoor 2K?", "do I get anything extra since I live in the EU?"]
+  - id: conv-p023
+    user_turns: ["tracking says delivered but I have no parcel", "ok I waited and it's still not here. Until when can I report it?", "and what happens if the carrier can't find it?"]
+  - id: conv-p024
+    user_turns: ["The box and the speaker arrived damaged. What do I do?", "Thanks. Also a wrong item arrived in a different order, what about that?", "Do I pay anything for sending these back?"]
+  - id: conv-p025
+    user_turns: ["Which chargers are part of the recall?", "Mine shows 2603.", "What about my Kite Charge 65 Duo?"]
+  - id: conv-p026
+    user_turns: ["How long does the password reset link work?", "I also typed the wrong password 5 times and now I'm locked out", "thanks. How can I make my account safer afterwards?"]
+  - id: conv-p027
+    user_turns: ["When is my card charged for a pre-order?", "And what happens if the price drops before it ships?", "Can I cancel it?"]
+  - id: conv-p028
+    user_turns: ["how many gift cards can I use to pay for one order?", "Can the rest go on installments?", "And can I still add a coupon to that order?"]
+  - id: conv-p029
+    user_turns: ["How does the trade-in work?", "So will I get cash?", "What if I forgot to mention a cracked screen?"]
+  - id: conv-p030
+    user_turns: ["How are rewards points earned?", "I have the paid membership, does that change it?", "When do the five dollar rewards run out?"]
+  - id: conv-p031
+    user_turns: ["How long does normal delivery take in the US?", "What about Alaska?", "Could a PO box get the fast option?"]
+  - id: conv-p032
+    user_turns: ["I got a present delivered today. Until when can I return it?", "What about the laptop I opened?", "Does my paid membership give me more time?"]
+  - id: conv-p033
+    user_turns: ["Which charger gives the Kite Book 14 Pro its full charging speed?", "How long does a full charge take?", "And the Kite Charge 65 Duo?"]
+  - id: conv-p034
+    user_turns: ["how do I put the Kite Over-Ear 700 into pairing mode?", "and how do I reset it?", "Does the microphone work if I use the audio cable?"]
+  - id: conv-p035
+    user_turns: ["What address do I type in the browser for the admin page of the Novaro AX3000 router?", "and how do I reset it?", "How can I give visitors their own network?"]
+  - id: conv-p036
+    user_turns: ["What refresh rate does the Arcwell 27Q reach over HDMI?", "And with DisplayPort?", "Does it fit a wall arm?"]
+  - id: conv-p037
+    user_turns: ["How long is the warranty on the Kite Watch S?", "Can I swim with it?", "And how long does the battery last?"]
+  - id: conv-p038
+    user_turns: ["How much is Kite Cloud?", "How many days of video are kept?", "If I cancel, do I get money back for the rest of the month?"]
+  - id: conv-p039
+    user_turns: ["How many people can share one Kite Home camera?", "And can those people delete recordings?", "What about firmware updates?"]
+  - id: conv-p040
+    user_turns: ["Can the Kite Strip Light 2 m be cut shorter?", "Can I still use the piece I cut off?", "How do I factory reset the controller?"]

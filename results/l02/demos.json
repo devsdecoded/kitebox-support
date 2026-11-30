@@ -1,0 +1,279 @@
+{
+ "index": {
+  "chunks": 778,
+  "dimensions": 1024,
+  "megabytes": 3.19,
+  "seconds_to_build": 18.2,
+  "vectors_from": "embedded"
+ },
+ "demos": {
+  "earbuds": {
+   "question": "I opened my Kite Buds 2 and I don't like them. Can I return them? I'm in the US.",
+   "embed_question_ms": 51,
+   "search_ms": 0.47,
+   "hits": [
+    {
+     "id": "guide-kite-buds-2-pro#8",
+     "title": "Kite Buds 2 Pro user guide",
+     "status": "current",
+     "score": 0.792,
+     "chars": 548
+    },
+    {
+     "id": "product-kb2#0",
+     "title": "Kite Buds 2",
+     "status": "current",
+     "score": 0.791,
+     "chars": 1000
+    },
+    {
+     "id": "product-kbs2#0",
+     "title": "Kite Buds Sport 2",
+     "status": "current",
+     "score": 0.783,
+     "chars": 1000
+    },
+    {
+     "id": "product-kbs#0",
+     "title": "Kite Buds Sport",
+     "status": "current",
+     "score": 0.781,
+     "chars": 932
+    },
+    {
+     "id": "product-kb2-c#0",
+     "title": "Kite Buds 2 Charging Case (replacement)",
+     "status": "current",
+     "score": 0.778,
+     "chars": 798
+    }
+   ],
+   "context_chars": 4278,
+   "answering_page_rank": null,
+   "answer": "Yes, you can return them. In the United States, Kite Buds 2 earbuds can be returned only unopened unless they are defective. Since you opened them, they are not eligible for return unless there is a defect.",
+   "prompt_tokens": 1471,
+   "output_tokens": 50,
+   "finish_reason": "stop",
+   "seconds": 1.7
+  },
+  "success": {
+   "id": "shp-09",
+   "reference_answer": "Yes, at checkout, for $2.50.",
+   "question": "Can I ask for a signature on a small package?",
+   "embed_question_ms": 54,
+   "search_ms": 0.6,
+   "hits": [
+    {
+     "id": "delivery-apartments-and-signature#1",
+     "title": "Delivery to apartments and signature options",
+     "status": "current",
+     "score": 0.696,
+     "chars": 1000
+    },
+    {
+     "id": "community-monitor-signature#0",
+     "title": "\"32 inch monitor delivery, signature?\"",
+     "status": "community",
+     "score": 0.648,
+     "chars": 1000
+    },
+    {
+     "id": "delivery-apartments-and-signature#2",
+     "title": "Delivery to apartments and signature options",
+     "status": "current",
+     "score": 0.549,
+     "chars": 1000
+    },
+    {
+     "id": "delivery-apartments-and-signature#0",
+     "title": "Delivery to apartments and signature options",
+     "status": "current",
+     "score": 0.548,
+     "chars": 1000
+    },
+    {
+     "id": "accessibility-support#2",
+     "title": "Accessibility and support for customers with disabilities",
+     "status": "current",
+     "score": 0.54,
+     "chars": 497
+    }
+   ],
+   "context_chars": 4497,
+   "answering_page_rank": {
+    "rank": 9,
+    "of": 778,
+    "id": "shipping-us#1",
+    "score": 0.516
+   },
+   "answer": "Yes, for small packages in the United States, you can ask for a signature at checkout for **$2.50**.\n\nIn the EU, signature on delivery is not an option at checkout; instead, you can choose a parcel locker or pickup point if available.",
+   "prompt_tokens": 1233,
+   "output_tokens": 56,
+   "finish_reason": "stop",
+   "seconds": 1.7
+  },
+  "stale": {
+   "id": "sit-x005",
+   "reference_answer": "The return shipping fee for a change-of-mind return in the US is $6.95, deducted from the refund. It has been $6.95 since January 15, 2026 (it used to be $5.95). It is free for Plus members.",
+   "question": "I'm sending back an unopened Kite Speaker Max in the US because the sound isn't what I hoped for. How much gets taken off my refund for the postage? A coworker said about six dollars.",
+   "embed_question_ms": 49,
+   "search_ms": 0.86,
+   "hits": [
+    {
+     "id": "product-ksx1-r#0",
+     "title": "Kite Speaker Max Renewed (Good)",
+     "status": "current",
+     "score": 0.715,
+     "chars": 707
+    },
+    {
+     "id": "product-ksx1#0",
+     "title": "Kite Speaker Max",
+     "status": "current",
+     "score": 0.685,
+     "chars": 879
+    },
+    {
+     "id": "product-ksm1#0",
+     "title": "Kite Speaker Mini",
+     "status": "current",
+     "score": 0.673,
+     "chars": 709
+    },
+    {
+     "id": "product-kss#0",
+     "title": "Kite Speaker Shower",
+     "status": "current",
+     "score": 0.654,
+     "chars": 666
+    },
+    {
+     "id": "returns-us-2025#1",
+     "title": "Return policy (United States)",
+     "status": "archived",
+     "score": 0.651,
+     "chars": 395
+    }
+   ],
+   "context_chars": 3356,
+   "answering_page_rank": {
+    "rank": 13,
+    "of": 778,
+    "id": "returns-us#1",
+    "score": 0.605
+   },
+   "answer": "For a return where the item is not defective, damaged, or incorrect, a **$5.95** return shipping fee is deducted from your refund.",
+   "prompt_tokens": 1190,
+   "output_tokens": 33,
+   "finish_reason": "stop",
+   "seconds": 1.2
+  },
+  "miss": {
+   "id": "sit-p055",
+   "reference_answer": "A wrong item must be reported within 30 days of delivery, so he has until 2026-11-29. They send a prepaid label and ship the right item as soon as the carrier scans the return.",
+   "question": "Hi, I ordered a Kite Charge 100 Quad but I received a Kite Charge 65 Duo. It was delivered on 2026-10-30 and today is 2026-11-20. What can I do?",
+   "embed_question_ms": 44,
+   "search_ms": 0.73,
+   "hits": [
+    {
+     "id": "community-charge-65-duo-recall#0",
+     "title": "\"Charge 65 Duo in the recall too?\"",
+     "status": "community",
+     "score": 0.732,
+     "chars": 976
+    },
+    {
+     "id": "recall-kite-charge-30#3",
+     "title": "\"Safety notice: Kite Charge 30 date codes\"",
+     "status": "current",
+     "score": 0.727,
+     "chars": 645
+    },
+    {
+     "id": "news-recall-kite-charge-30#1",
+     "title": "\"Safety notice: Kite Charge 30 date codes 2519 to 2528\"",
+     "status": "current",
+     "score": 0.707,
+     "chars": 249
+    },
+    {
+     "id": "news-recall-kite-charge-30#0",
+     "title": "\"Safety notice: Kite Charge 30 date codes 2519 to 2528\"",
+     "status": "current",
+     "score": 0.703,
+     "chars": 1000
+    },
+    {
+     "id": "product-kc65d#0",
+     "title": "Kite Charge 65 Duo",
+     "status": "current",
+     "score": 0.694,
+     "chars": 674
+    }
+   ],
+   "context_chars": 3544,
+   "answering_page_rank": {
+    "rank": 54,
+    "of": 778,
+    "id": "damaged-or-wrong-item#1",
+    "score": 0.6
+   },
+   "answer": "Based on the excerpts provided, here is the information regarding your order:\n\n*   **Wrong Item:** The excerpts do not contain information about receiving the wrong item or how to request a different product. However, your order falls within the standard return window (30 days from delivery), so you can likely return the Kite Charge 65 Duo for a refund or exchange.\n*   **Recall Status:** The Kite Charge 65 Duo is **not affected** by the current recall. The recall only applies to the Kite Charge 30 with specific date codes (2519 to 2528).\n\nSince the excerpts do not cover receiving the wrong product, I don't know the specific steps to get the correct item. Would you like me to connect you with a person who can help with that?",
+   "prompt_tokens": 1365,
+   "output_tokens": 172,
+   "finish_reason": "stop",
+   "seconds": 3.9
+  },
+  "invented": {
+   "id": "un-05",
+   "reference_answer": "ABSTAIN",
+   "question": "Will the Kite Over-Ear 700 work with a PlayStation 5?",
+   "embed_question_ms": 50,
+   "search_ms": 0.54,
+   "hits": [
+    {
+     "id": "product-koe7#0",
+     "title": "Kite Over-Ear 700",
+     "status": "current",
+     "score": 0.69,
+     "chars": 1000
+    },
+    {
+     "id": "product-koe3#0",
+     "title": "Kite Over-Ear 300",
+     "status": "current",
+     "score": 0.681,
+     "chars": 1000
+    },
+    {
+     "id": "guide-kite-over-ear-700#7",
+     "title": "Kite Over-Ear 700 user guide",
+     "status": "current",
+     "score": 0.673,
+     "chars": 1000
+    },
+    {
+     "id": "guide-kite-over-ear-700#0",
+     "title": "Kite Over-Ear 700 user guide",
+     "status": "current",
+     "score": 0.671,
+     "chars": 1000
+    },
+    {
+     "id": "product-koe7-r#0",
+     "title": "Kite Over-Ear 700 Renewed (Good)",
+     "status": "current",
+     "score": 0.665,
+     "chars": 789
+    }
+   ],
+   "context_chars": 4789,
+   "answering_page_rank": null,
+   "answer": "Yes, the Kite Over-Ear 700 will work with a PlayStation 5.\n\nThe headphones use Bluetooth 5.3 and support wired listening via USB-C or 3.5 mm cables. The PlayStation 5 supports Bluetooth audio and USB-C audio, so you can connect the headphones wirelessly or plug in the included USB-C cable for wired listening.",
+   "prompt_tokens": 1648,
+   "output_tokens": 77,
+   "finish_reason": "stop",
+   "seconds": 2.2
+  }
+ }
+}

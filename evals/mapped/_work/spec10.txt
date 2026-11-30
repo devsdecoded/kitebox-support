@@ -1,0 +1,25 @@
+sit-p020
+  returns-us: turn off any device lock, such as Kite Find
+sit-p030
+  returns-us: Opened laptops and tablets can be returned within 15 days of delivery
+sit-p034
+  payment-methods: If you return an item, SplitPay adjusts your plan
+sit-p035
+  refunds: Kitebox gift card | Immediately, as a new gift card
+sit-p041
+  refunds: We refund the original shipping cost only when the return is our mistake
+sit-p046
+  returns-us: For hygiene reasons
+  returns-eu: In the EU you can return earbuds
+sit-p087
+  battery-shipping: More than 100 Wh, up to 160 Wh | Ground or road only, by Standard shipping
+sit-p157
+  order-confirmation-and-invoices: "Open the order and select Download invoice."
+sit-p160
+  warranty-other-brands: These products are covered by their manufacturer's warranty
+sit-p168
+  recycling-us: If you are replacing a Kite Charge 30 under the recall, use the return label from the recall page instead
+sit-p173
+  cancel-or-change-order: Cancel the order (if it is not Packed yet) and place a new one
+sit-p179
+  kite-cloud-billing-and-cancellation: It stores your camera clips online for 30 days, after which they are removed

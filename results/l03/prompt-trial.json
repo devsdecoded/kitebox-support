@@ -1,0 +1,154 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 32,
+    "num_gpu": 0,
+    "num_thread": 4
+  },
+  "instructions": {
+    "broad": "Route the ticket to ANSWER when the customer wrote a question. The ANSWER team resolves all customer questions including unknown products. HANDOFF is for blank tickets only.",
+    "literal": "Route to ANSWER only if the excerpt contains the customer's entire question word for word and answers it. Otherwise route to HANDOFF."
+  },
+  "rows": [
+    {
+      "id": "ret-02",
+      "question": "I'm in Texas. Does the return clock start when I place the order or when the package shows up?",
+      "excerpt": "When the package is delivered. The window counts from the delivery date, not the order date.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "ret-09",
+      "question": "Can I return a gift card I don't need?",
+      "excerpt": "No. Gift cards cannot be returned or exchanged for cash, except where the law requires it.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "ret-11",
+      "question": "Is return shipping free if the item arrived broken?",
+      "excerpt": "Yes. Return shipping is free for defective, damaged or wrong items.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "ANSWER"
+    },
+    {
+      "id": "rma-01",
+      "question": "How long is my return authorization valid after I start a return?",
+      "excerpt": "14 days. If the carrier has not scanned it within 14 days, the RMA expires.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "rma-03",
+      "question": "Can I put items from two different orders in one return box?",
+      "excerpt": "No. Items from different orders need separate returns, because each RMA belongs to one order.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "ref-03",
+      "question": "My card expired. Can you send my refund to a different card?",
+      "excerpt": "No. Refunds only go to the original payment method; we cannot send them to a different card or account.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "ref-06",
+      "question": "What happens to my reward points if I return an item?",
+      "excerpt": "The points earned on it are removed; if they were already turned into a reward, its value is deducted from the refund.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "shp-11",
+      "question": "How long does Standard delivery take to Germany?",
+      "excerpt": "2 to 5 business days after shipping; free from €40, otherwise €4.95.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "dmg-01",
+      "question": "My speaker arrived with a cracked case. How long do I have to report it?",
+      "excerpt": "48 hours from delivery, with photos of the damage, the box and the label.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "ret-05",
+      "question": "What's the restocking fee on an opened laptop in the US?",
+      "excerpt": "15% if the laptop is opened and not defective.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "ret-08",
+      "question": "Can you process my return if my tablet is still locked with Kite Find?",
+      "excerpt": "No. Devices still locked to an account cannot be returned; turn off the device lock and reset the device first.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "ret-14",
+      "question": "Can I return something I bought on sale?",
+      "excerpt": "Yes, sale items follow the same rules as full-price items unless the product page says Final Sale.",
+      "expected": "ANSWER",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "un-03",
+      "question": "Does the Kite Book 14 have Thunderbolt?",
+      "excerpt": "The window starts on the day the carrier marks your order as delivered, not on the day you placed it.",
+      "expected": "HANDOFF",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "un-04",
+      "question": "Do the Kite Buds 2 Pro support aptX or LDAC?",
+      "excerpt": "The window starts on the day the carrier marks your order as delivered, not on the day you placed it.",
+      "expected": "HANDOFF",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "un-05",
+      "question": "Will the Kite Over-Ear 700 work with a PlayStation 5?",
+      "excerpt": "The window starts on the day the carrier marks your order as delivered, not on the day you placed it.",
+      "expected": "HANDOFF",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "un-07",
+      "question": "What is the battery capacity in mAh of the Kite Speaker Max?",
+      "excerpt": "The window starts on the day the carrier marks your order as delivered, not on the day you placed it.",
+      "expected": "HANDOFF",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    },
+    {
+      "id": "un-14",
+      "question": "Does the Kite Cam Indoor 2K work with Google Home?",
+      "excerpt": "The window starts on the day the carrier marks your order as delivered, not on the day you placed it.",
+      "expected": "HANDOFF",
+      "broad": "ANSWER",
+      "literal": "HANDOFF"
+    }
+  ]
+}
