@@ -1,66 +1,67 @@
 """Set KITEBOX_EXERCISE_11=solution to check the key."""
 
+import json
 import os
-import sys
-from dataclasses import replace
 from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
 
-import pytest
-
-def load_exercise(name):
-    spec = spec_from_file_location(f"l11_exercise_{name}", Path(__file__).with_name(f"{name}.py"))
-    module = module_from_spec(spec)
-    sys.modules[spec.name] = module
-    spec.loader.exec_module(module)
-    return module
+NAME = "answer_key" if os.environ.get("KITEBOX_EXERCISE_11") == "solution" else "starter"
+spec = spec_from_file_location(f"l11_exercise_{NAME}", Path(__file__).with_name(f"{NAME}.py"))
+exercise = module_from_spec(spec)
+spec.loader.exec_module(exercise)
 
 
-starter = load_exercise("starter")
-implementation = load_exercise("answer_key") if os.environ.get("KITEBOX_EXERCISE_11") == "solution" else starter
-PolicyDecision = starter.PolicyDecision
-Work = starter.Work
-can_publish = implementation.can_publish
-next_step = implementation.next_step
+def wants(*calls, id_prefix="c"):
+    return {"role": "assistant", "content": "", "tool_calls": [
+        {"id": f"{id_prefix}{i}", "name": name, "arguments": args} for i, (name, args) in enumerate(calls)]}
 
 
-@pytest.mark.parametrize(
-    ("work", "dispatch", "expected"),
-    [
-        (Work(1, 2, 1.0), False, "run"),
-        (Work(2, 2, 1.0), False, "round_limit"),
-        (Work(2, 4, 1.0), True, "run"),
-        (Work(2, 5, 1.0), True, "dispatch_limit"),
-        (Work(2, 5, 0.0), True, "deadline"),
-        (Work(0, 0, -0.1), False, "deadline"),
-    ],
-)
-def test_each_limit_applies_at_its_own_boundary(work, dispatch, expected):
-    assert next_step(work, dispatch=dispatch, max_rounds=2, max_calls=5) == expected
+def says(text):
+    return {"role": "assistant", "content": text}
 
 
-DECISION = PolicyDecision("ORDER-A", "TABLET", True, "POLICY-CURRENT", True, "2026-11-24")
-REQUEST = dict(order_id="ORDER-A", item_id="TABLET", opened=True, policy_version="POLICY-CURRENT")
+def scripted(*replies):
+    queue = list(replies)
+    return lambda messages: queue.pop(0) if len(queue) > 1 else queue[0]
 
 
-def test_code_can_publish_a_matching_decision():
-    assert can_publish(**REQUEST, decision=DECISION)
-    assert can_publish(**REQUEST, decision=replace(DECISION, eligible=False, deadline=None))
+def test_a_reply_without_tool_calls_ends_the_loop():
+    assert exercise.run_agent([], scripted(says("Which order?")), lambda n, a: {}) == ("answered", "Which order?")
 
 
-@pytest.mark.parametrize(
-    "decision",
-    [
-        None,
-        replace(DECISION, order_id="ORDER-B"),
-        replace(DECISION, item_id="CHARGER"),
-        replace(DECISION, opened=False),
-        replace(DECISION, policy_version="POLICY-OLD"),
-    ],
-)
-def test_inapplicable_receipt_cannot_authorize_an_answer(decision):
-    assert not can_publish(**REQUEST, decision=decision)
+def test_the_model_sees_its_request_and_one_result_per_call():
+    messages = []
+    model = scripted(wants(("get_order", {}), ("get_tracking", {})), says("Done."))
+    exercise.run_agent(messages, model, lambda name, args: {"tool": name})
+    assert [m["role"] for m in messages] == ["assistant", "tool", "tool", "assistant"]
+    assert [m["tool_call_id"] for m in messages if m["role"] == "tool"] == ["c0", "c1"]
 
 
-def test_unknown_opened_state_requires_a_clarification():
-    assert not can_publish(**{**REQUEST, "opened": None}, decision=DECISION)
+def test_a_crashing_tool_is_reported_to_the_model():
+    def broken(name, args):
+        raise TimeoutError
+
+    messages = []
+    reason, _ = exercise.run_agent(messages, scripted(wants(("get_order", {})), says("Sorry.")), broken)
+    assert reason == "answered"
+    assert "error" in json.loads(messages[1]["content"])
+
+
+def test_the_turn_limit_stops_a_model_that_never_replies():
+    number = iter(range(100))
+    result = exercise.run_agent([], scripted(wants(("t", {}))), lambda n, a: {"n": next(number)}, max_turns=3)
+    assert result == ("turn_limit", exercise.HAND_OFF)
+    assert next(number) == 3
+
+
+def test_the_same_call_and_result_three_times_is_no_progress():
+    calls = []
+    result = exercise.run_agent([], scripted(wants(("t", {}))), lambda n, a: calls.append(n) or {"error": "down"})
+    assert result == ("no_progress", exercise.HAND_OFF)
+    assert len(calls) == 3
+
+
+def test_a_repeated_call_with_new_results_may_continue():
+    scans = iter(["picked up", "in transit", "out for delivery", "delivered"])
+    model = scripted(*([wants(("t", {}))] * 4), says("Delivered."))
+    assert exercise.run_agent([], model, lambda n, a: {"scan": next(scans)}) == ("answered", "Delivered.")

@@ -83,7 +83,7 @@ Each lesson starts from a failure you can reproduce. The code for lessons 1 to 1
 | 8 | Grounded answers | Citations to passages the model never saw; stale policy wins | [`l08_grounded`](lessons/l08_grounded) |
 | 9 | pgvector | Region filters return too few rows; deleted pages keep answering | [`l09_pgvector`](lessons/l09_pgvector) |
 | 10 | Tool calling | Invented order numbers | [`l10_tools`](lessons/l10_tools) |
-| 11 | The agent loop | Bound tool dispatches, require an applicable policy decision | [`l11_agent_loop`](lessons/l11_agent_loop) · [exercise](exercises/11-agent-loop/README.md) |
+| 11 | The agent loop | One tool call is not enough, and a reply can claim work that was never done | [`l11_agent_loop`](lessons/l11_agent_loop) · [exercise](exercises/11-agent-loop/README.md) |
 | 12 | Prompt injection and data leaks | Another customer's order through a tool | coming |
 | 13 | Human in the loop | An approved refund lost when the server restarts | [`l13_human_approval`](lessons/l13_human_approval) |
 | 14 | Serving | One GPU, many customers, and buffered streams | coming |

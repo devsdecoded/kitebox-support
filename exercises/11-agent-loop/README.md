@@ -1,25 +1,25 @@
-# Exercise 11 · Stop on the right boundary
+# Exercise 11 · The agent loop
 
-Fill in the two functions in **starter.py**. The fixture uses an already authorized order and an in-memory decision. It needs no model, database, GPU or API key.
+Write `run_agent` in **starter.py**. It needs no model, database, GPU or API key: the tests play the model with scripted replies.
 
-1. Before a model call, enforce the model-round limit and deadline. Before **each** tool call, enforce the tool-dispatch limit and deadline. Work already proposed in the last model call can run if its own limits permit it. Count it just before actual dispatch.
-2. Before an eligibility reply, require a typed policy decision matching the order, item, effective policy version and confirmed opened status. A negative decision from the correct scope is still a valid decision. An unknown condition requires clarification.
+Your loop has to do five things.
 
-From the course repo, run:
+1. Ask the model. A reply with no tool calls ends the loop with the reason `answered`.
+2. Keep the history whole: append the model's request, then exactly one result for every call, under the same id.
+3. Turn a crashing tool into a result with an `error` field, so the model still gets an answer to its call.
+4. Stop after `max_turns` model calls with `turn_limit`.
+5. Stop with `no_progress` when the same call has returned the same result three times. The same call with a new result is progress.
+
+From the course repo:
 
 ```text
 python -m pytest exercises/11-agent-loop -q
 ```
 
-The tests fail initially. Write your solution in **starter.py**. The worked solution can be checked separately by setting the environment variable **KITEBOX_EXERCISE_11** to **solution** and rerunning the same command.
+The tests fail at the start. To run them against the worked solution, set the environment variable `KITEBOX_EXERCISE_11` to `solution`.
 
-The full Kitebox exercise uses the application-owned user identity as well. A matching receipt lets the app publish its exact eligibility status and deadline. The receipt does not grant authorization for writes. The deadline check in this exercise controls admission only. An actual tool timeout or uncertain result has to be handled at its call boundary.
-
-Run the saved store probe from the repo root:
+The lesson's own version, with a time budget and typed results, is `lessons/l11_agent_loop/agent.py`. Run it against a local model with:
 
 ```text
-python -m lessons.l11_agent_loop.probe
+python -m lessons.l11_agent_loop.runs main --seeds 5
 ```
-
-The probe reproduces the two-model-call and six-dispatch case and the November tablet example without calling a model or modifying the store.
-

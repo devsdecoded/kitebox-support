@@ -1,37 +1,22 @@
-"""The two checks to place inside the runner. These functions never call a model."""
+"""Exercise 11: write the agent loop. Read README.md first, then make the tests pass."""
 
-from dataclasses import dataclass
+from __future__ import annotations
 
+from collections.abc import Callable
+from typing import Any
 
-@dataclass(frozen=True)
-class Work:
-    model_calls: int
-    tool_calls: int
-    seconds_left: float
-
-
-@dataclass(frozen=True)
-class PolicyDecision:
-    order_id: str
-    item_id: str
-    opened: bool
-    policy_version: str
-    eligible: bool
-    deadline: str | None
+HAND_OFF = "I couldn't finish this, so I'm passing your case to a person."
+SAME_RESULT_LIMIT = 3
 
 
-def next_step(work: Work, *, dispatch: bool, max_rounds: int, max_calls: int) -> str:
-    """Return 'run', 'deadline', 'round_limit' or 'dispatch_limit'."""
-    raise NotImplementedError
+def run_agent(messages: list[dict], model: Callable[[list[dict]], dict], run_tool: Callable[[str, dict], Any],
+              max_turns: int = 8) -> tuple[str, str]:
+    """Return ``(reason, text)``. ``messages`` grows in place.
 
+    ``model(messages)`` returns an assistant message:
+    ``{"role": "assistant", "content": str, "tool_calls": [{"id", "name", "arguments"}]}``
+    (``tool_calls`` is missing or empty when the model is replying).
 
-def can_publish(
-    *,
-    order_id: str,
-    item_id: str,
-    opened: bool | None,
-    policy_version: str,
-    decision: PolicyDecision | None,
-) -> bool:
-    """Check whether the runner may publish an eligibility decision for this exact case."""
-    raise NotImplementedError
+    reason is "answered", "turn_limit" or "no_progress". The last two use HAND_OFF as the text.
+    """
+    raise NotImplementedError("write the loop")
